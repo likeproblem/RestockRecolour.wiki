@@ -22,6 +22,12 @@ I don't recommend using that for consistency, but you can if model has insane am
 
 ## Engines
 
-All engines in ideal should have 3 switches: Engine(bell with main color, secondary "pipes" and blue additional details, but no machinery above bell), Mount(red main, green bottom, blue pistons), and Shroud(red outside, green inside, blue details)
+All engines in ideal should have 3 switches: Engine(bell with main color, secondary "pipes" and blue additional details, but no machinery above bell), Mount(red main, green bottom, blue pistons), and Shroud(red outside, green inside, blue details).
+
+# TLDR
+
+Try to follow guidelines, but don't restrict yourself!
+
+If you have no ideas, you can also look at stock's TURD recoloring
 
 todo: add pic examples
