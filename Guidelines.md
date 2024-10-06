@@ -22,11 +22,11 @@ I don't recommend using that for consistency, but you can if model has insane am
 
 ## Engines
 
-All engines in ideal should have 3 switches: Engine(bell with main color, secondary "pipes" and blue additional details, but no machinery above bell), Mount(red main, green bottom, blue pistons), and Shroud(red outside, green inside, blue details).
+All engines in ideal should have 3 switches: Engine(bell with main color, secondary "pipes" and blue additional details, but no machinery above bell), Mount(red main, green pistons, blue stripes/bottom), and Shroud(red outside, green inside, blue details).
 
 ## Red, Green, Blue
 
-Red for most area, green for second color, and blue for details or stripes if they exist
+Red for most area, green for second color or second most area, and blue for details or stripes if they exist
 
 # TLDR
 
