@@ -22,7 +22,7 @@ I don't recommend using that for consistency, but you can if model has insane am
 
 ## Engines
 
-All engines in ideal should have 3 switches: Engine(bell with main color, secondary "pipes" and blue additional details, but no machinery above bell), Mount(red main, green pistons, blue stripes/bottom), and Fairing(red outside, green inside, blue details).
+All engines in ideal should have 3 switches: Mount(red main, green pistons, blue stripes/bottom), Engine(bell with main color, secondary "pipes" and blue additional details, but no machinery above bell), and Fairing(red outside, green inside, blue details).
 
 ## Red, Green, Blue
 
