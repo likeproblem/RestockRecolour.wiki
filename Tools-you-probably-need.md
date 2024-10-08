@@ -1,0 +1,18 @@
+# External Tools:
+
+* Python, used for built in config maker
+* Paint.net, for coloring(also used to save _PROJECT files)
+* Blender, for veryfing what is what in texture file, https://forum.kerbalspaceprogram.com/topic/225485-112x-recolour-collection/?do=findComment&comment=4424769
+* Github Desktop, just silly gui for git, useful for checking what you changed, pushing etc
+* Notepad++, I hope you know what is it, anyways it has good utilities and coloring
+* CKAN for mods, what you thought?
+
+# Mods
+
+* TU
+* LazyPainter
+* Part info in PAW
+* Restock
+* Restock+
+* (my mod)
+* TURD
