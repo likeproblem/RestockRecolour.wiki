@@ -32,6 +32,7 @@ Red for most area, green for second color or second most area, and blue for deta
 
 * If it has one texture switch, name Appearance, if more, Base, and Base is always first
 * For the love of god, do NOT name shrouds SHROUD, name them FAIRING instead(im sowwy)
+* If you need to remove TURD's false recoloring(like dart for example), use zzzzz_000_TU_Restock_000 instead of 000_TU_Restock_000, and zzzzz_999_TU_Restock_Recolour_000 for another one respectively
 
 # TLDR
 
