@@ -28,9 +28,10 @@ All engines in ideal should have 3 switches: Mount(red main, green pistons, blue
 
 Red for most area, green for second color or second most area, and blue for details or stripes if they exist
 
-## Misc
+# Misc
 
 * If it has one texture switch, name Appearance, if more, Base, and Base is always first
+* For the love of god, do NOT name shrouds SHROUD, name them FAIRING instead(im sowwy)
 
 # TLDR
 
