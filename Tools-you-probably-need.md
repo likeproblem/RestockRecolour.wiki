@@ -7,6 +7,7 @@
 * Notepad++, I hope you know what is it, anyways it has good utilities and coloring
 * CKAN for mods, what you thought?
 * https://text-compare.com/ - I use this website to make sure all parts are in order etc, each one in correct category
+* https://www.messletters.com/en/big-text/ - text creator I use for category names
 
 # Mods
 
