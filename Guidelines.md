@@ -1,7 +1,7 @@
 # What and what not coloring
 ## Stack Connections
 
-Ideally, you don't want to color inner connections between parts, for example endcaps for fuel tanks, exception for inner part of shrouds(look at Vector's one, green/secondary)
+Ideally, you don't want to color inner connections between parts, for example endcaps for fuel tanks, exception for inner part of shrouds(look at Vector's one, green/secondary), and for hatches
 
 ## Inner Machinery
 
