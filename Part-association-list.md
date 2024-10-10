@@ -1,8 +1,10 @@
 # likeproblem
 
-* 2.5m engine plate
-* mk1 pod hatch
-* I beam
+* Cupola
+* Rest of 1.25m fuel tanks
+* RA-100 antenna
+* I beam bigger brother
+* Will try to conquer fairings(im very screwed)
 
 # UncleMateo
 
