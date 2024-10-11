@@ -15,21 +15,21 @@
 
 ✔️[mk1-3pod]
 
-[seatExternalCmd]
+✔️[seatExternalCmd]
 
 [landerCabinSmall]
 
 ✔️[cupola]
 
-[probeStackSmall]
+✔️[probeStackSmall]
 
-[probeStackLarge]
+✔️[probeStackLarge]
 
-[restock-drone-core-1875-1]
+✔️[restock-drone-core-1875-1]
 
-[restock-drone-core-375-1]
+✔️[restock-drone-core-375-1]
 
-[restock-drone-core-0625-1]
+✔️[restock-drone-core-0625-1]
 
 ✔️[mk1pod_v2]ᵛ
 
