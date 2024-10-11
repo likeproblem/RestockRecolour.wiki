@@ -1,12 +1,9 @@
 # 35/318
 
-# ALBUM REQUEST FOR: [cupola], [fuelTankSmallFlat], [fuelTankSmall], [fuelTank_long], [structuralIBeam2], [structuralIBeam1]
-# WILL ALSO ADD: [seatExternalCmd], [probeStackSmall], [probeStackLarge], [restock-drone-core-1875-1], [restock-drone-core-375-1], [restock-drone-core-0625-1]
-
 <details>
 <summary>Command</summary>
 
-### 6/22 [album](https://imgur.com/a/qKnU0Tc)
+### 12/22 [album](https://imgur.com/a/qKnU0Tc)
 
 ✔️[kv1Pod]
 
