@@ -1,9 +1,11 @@
-# 20/318
+# 26/318
+
+# ALBUM REQUEST FOR: [cupola], [fuelTankSmallFlat], [fuelTankSmall], [fuelTank_long], [structuralIBeam2], [structuralIBeam1]
 
 <details>
 <summary>Command</summary>
 
-### 5/22 [album](https://imgur.com/a/qKnU0Tc)
+### 6/22 [album](https://imgur.com/a/qKnU0Tc)
 
 ✔️[kv1Pod]
 
@@ -17,7 +19,7 @@
 
 [landerCabinSmall]
 
-[cupola]
+✔️[cupola]
 
 [probeStackSmall]
 
@@ -52,7 +54,7 @@
 <details>
 <summary>FuelTank</summary>
 
-### 5/59 [album](https://imgur.com/a/3gXVMj4)
+### 8/59 [album](https://imgur.com/a/3gXVMj4)
 
 [Size1p5_Size0_Adapter_01]ᵛ
 
@@ -74,15 +76,15 @@
 
 [restock-fuel-tank-rcs-375-1]
 
-[fuelTankSmallFlat]ᵛ
+✔️[fuelTankSmallFlat]ᵛ
 
-[fuelTankSmall]ᵛ
+✔️[fuelTankSmall]ᵛ
 
 ✔️[fuelTank]ᵛ
 
 [restock-fueltank-sphere-125-1]ᵛ
 
-[fuelTank_long]ᵛ
+✔️[fuelTank_long]ᵛ
 
 [Size1p5_Tank_04]ᵛ
 
@@ -295,7 +297,7 @@
 <details>
 <summary>Structural</summary>
 
-### 1/50 [album](https://imgur.com/a/4l6JZEO)
+### 3/50 [album](https://imgur.com/a/4l6JZEO)
 
 [restock-node-625-1]
 
@@ -321,11 +323,11 @@
 
 [structuralPanel2]ᵛ
 
-[structuralIBeam2]ᵛ
+✔️[structuralIBeam2]ᵛ
 
 ✔️[structuralIBeam3]ᵛ
 
-[structuralIBeam1]ᵛ
+✔️[structuralIBeam1]ᵛ
 
 [trussAdapter]
 
