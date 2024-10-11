@@ -1,7 +1,7 @@
 # likeproblem
 
 * RA-100 antenna
-* Will try to conquer fairings(im very screwed)
+* Mainsail
 
 # UncleMateo
 
