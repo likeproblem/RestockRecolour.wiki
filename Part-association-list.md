@@ -1,7 +1,9 @@
 # likeproblem
 
-* RA-100 antenna
-* Mainsail
+* RA-100 antenna(done, needs commit)
+* Mainsail(almost)
+* Flea
+* Hammer
 
 # UncleMateo
 
