@@ -6,9 +6,9 @@
 
 # UncleMateo
 
-* External Command Seat
-* probeStackLarge
-* probeStackSmall
-* Restock Drone Core 1875
-* Restock Drone Core 375
-* Restock Drone Core 0625
+* Z-4K Rechargeable Battery Bank
+* Z-2.5K Rechargeable Battery Bank
+* Z-1K Rechargeable Battery Bank
+* Z-200 Rechargeable Battery Bank
+* Z-400 Rechargeable Battery Pack
+* Z-100 Rechargeable Battery Pack
