@@ -1,7 +1,6 @@
 # likeproblem
 
-* RA-100 antenna(done, needs commit)
-* Mainsail(almost)
+* Mainsail fairing
 * Flea
 * Hammer
 
