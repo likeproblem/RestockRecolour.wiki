@@ -1,4 +1,4 @@
-# 37/319
+# 44/319
 
 # ALBUM REQUEST FOR [RelayAntenna100], [liquidEngineMainsail_v2]
 
@@ -561,21 +561,21 @@
 <details>
 <summary>Electrical</summary>
 
-### 0/21
+### 7/21
 
-[batteryBankMini]
+✔️[batteryBankMini]
 
-[batteryBank]
+✔️[batteryBank]
 
-[restock-battery-1875-1]
+✔️[restock-battery-1875-1]
 
-[batteryBankLarge]
+✔️[batteryBankLarge]
 
-[restock-battery-375-1]
+✔️[restock-battery-375-1]
 
-[batteryPack]
+✔️[batteryPack]
 
-[ksp_r_largeBatteryPack]
+✔️[ksp_r_largeBatteryPack]
 
 [solarPanelSP10L]
 
