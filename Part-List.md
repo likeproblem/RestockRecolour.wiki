@@ -1,6 +1,6 @@
-# 44/319
+# 61/320
 
-# ALBUM REQUEST FOR [RelayAntenna100], [liquidEngineMainsail_v2]
+# albums are obsolete now with so much parts :[, it will need major overhaul
 
 <details>
 <summary>Command</summary>
@@ -54,7 +54,7 @@
 <details>
 <summary>FuelTank</summary>
 
-### 8/59 [album](https://imgur.com/a/3gXVMj4)
+### 9/59 [album](https://imgur.com/a/3gXVMj4)
 
 [Size1p5_Size0_Adapter_01]ᵛ
 
@@ -130,7 +130,7 @@
 
 [restock-fuel-tank-0625-5]ᵛ
 
-[miniFuelTank]ᵛ
+✔️[miniFuelTank]ᵛ
 
 [restock-fuel-tank-0625-3]ᵛ
 
@@ -177,7 +177,7 @@
 <details>
 <summary>Engine</summary>
 
-### 3/43 [album](https://imgur.com/a/iimZZ1O)
+### 4/43 [album](https://imgur.com/a/iimZZ1O)
 
 ✔️[SSME]ᵛ
 
@@ -257,7 +257,7 @@
 
 [Shrimp]
 
-[RAPIER]
+✔️[RAPIER]
 
 [solidBooster1-1]
 
@@ -297,7 +297,7 @@
 <details>
 <summary>Structural</summary>
 
-### 3/50 [album](https://imgur.com/a/4l6JZEO)
+### 16/50 [album](https://imgur.com/a/4l6JZEO)
 
 [restock-node-625-1]
 
@@ -305,7 +305,7 @@
 
 [restock-node-1875-1]
 
-[strutCube]
+✔️[strutCube]
 
 [strutConnector]ᵛ
 
@@ -319,9 +319,9 @@
 
 [restock-adapter-skeletal-25-375-1]
 
-[structuralPanel1]ᵛ
+✔️[structuralPanel1]ᵛ
 
-[structuralPanel2]ᵛ
+✔️[structuralPanel2]ᵛ
 
 ✔️[structuralIBeam2]ᵛ
 
@@ -329,19 +329,19 @@
 
 ✔️[structuralIBeam1]ᵛ
 
-[trussAdapter]
+✔️[trussAdapter]
 
 [restock-truss-hub-1]
 
-[trussPiece1x]ᵛ
+✔️[trussPiece1x]ᵛ
 
-[trussPiece3x]ᵛ
+✔️[trussPiece3x]ᵛ
 
 [restock-truss-3]ᵛ
 
 [restock-truss-adapter-0625-1]
 
-[strutOcto]
+✔️[strutOcto]
 
 [largeAdapter]ᵛ
 
@@ -373,17 +373,17 @@
 
 [EquiTriangle2]ᵛ
 
-[Tube1]ᵛ
+✔️[Tube1]ᵛ
 
-[Tube1p5]ᵛ
+✔️[Tube1p5]ᵛ
 
-[Tube2]ᵛ
+✔️[Tube2]ᵛ
 
-[Tube3]ᵛ
+✔️[Tube3]ᵛ
 
-[Tube4]ᵛ
+✔️[Tube4]ᵛ
 
-[structuralMiniNode]
+✔️[structuralMiniNode]
 
 [launchClamp1]
 
@@ -608,7 +608,7 @@
 <details>
 <summary>Communication</summary>
 
-### 1/13 ALBUM
+### 2/13 ALBUM
 
 [longAntenna]
 
@@ -618,7 +618,7 @@
 
 [restock-antenna-stack-2]
 
-[mediumDishAntenna]
+✔️[mediumDishAntenna]
 
 [HighGainAntenna]
 
@@ -639,7 +639,7 @@
 <details>
 <summary>Science</summary>
 
-### 3/16
+### 4/17
 
 ✔️[RobotArmScanner_S1]
 
@@ -672,6 +672,8 @@
 [OrbitalScanner]ᵛ
 
 [InfraredTelescope]ᵛ
+
+✔️[science_module]
 </details>
 <details>
 <summary>Utility</summary>
