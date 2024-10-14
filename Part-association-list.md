@@ -1,6 +1,5 @@
 # likeproblem
 
-* Mainsail fairing
 * Flea
 * Hammer
 
