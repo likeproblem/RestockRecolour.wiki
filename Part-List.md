@@ -1,4 +1,4 @@
-# 68/320
+# 73/320
 
 # albums are obsolete now with so much parts :[, it will need major overhaul
 
@@ -639,7 +639,7 @@
 <details>
 <summary>Science</summary>
 
-### 7/17
+### 12/17
 
 ✔️[RobotArmScanner_S1]
 
@@ -647,19 +647,19 @@
 
 ✔️[RobotArmScanner_S3]
 
-[sensorThermometer]
+✔️[sensorThermometer]
 
-[sensorGravimeter]
+✔️[sensorGravimeter]
 
-[sensorAccelerometer]
+✔️[sensorAccelerometer]
 
-[sensorBarometer]
+✔️[sensorBarometer]
 
 [Magnetometer]
 
 [SurfaceScanner]
 
-[sensorAtmosphere]
+✔️[sensorAtmosphere]
 
 ✔️[restock-sciencebox-stack-1]
 
