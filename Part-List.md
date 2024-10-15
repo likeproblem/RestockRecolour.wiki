@@ -54,7 +54,7 @@
 <details>
 <summary>FuelTank</summary>
 
-### 9/59 [album](https://imgur.com/a/3gXVMj4)
+### 14/59 [album](https://imgur.com/a/3gXVMj4)
 
 [Size1p5_Size0_Adapter_01]ᵛ
 
@@ -297,7 +297,7 @@
 <details>
 <summary>Structural</summary>
 
-### 16/50 [album](https://imgur.com/a/4l6JZEO)
+### 19/50 [album](https://imgur.com/a/4l6JZEO)
 
 [restock-node-625-1]
 
