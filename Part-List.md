@@ -639,7 +639,7 @@
 <details>
 <summary>Science</summary>
 
-### 4/17
+### 7/17
 
 ✔️[RobotArmScanner_S1]
 
@@ -661,13 +661,13 @@
 
 [sensorAtmosphere]
 
-[restock-sciencebox-stack-1]
+✔️[restock-sciencebox-stack-1]
 
 [SurveyScanner]ᵛ
 
-[GooExperiment]ᵛ
+✔️[GooExperiment]ᵛ
 
-[restock-materialbay-radial-1]ᵛ
+✔️[restock-materialbay-radial-1]ᵛ
 
 [OrbitalScanner]ᵛ
 
