@@ -1,4 +1,4 @@
-# 61/320
+# 68/320
 
 # albums are obsolete now with so much parts :[, it will need major overhaul
 
@@ -54,7 +54,7 @@
 <details>
 <summary>FuelTank</summary>
 
-### 14/59 [album](https://imgur.com/a/3gXVMj4)
+### 13/59 [album](https://imgur.com/a/3gXVMj4)
 
 [Size1p5_Size0_Adapter_01]ᵛ
 
