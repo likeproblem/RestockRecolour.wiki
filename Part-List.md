@@ -128,13 +128,13 @@
 
 [restock-oretank-1875-1]
 
-[restock-fuel-tank-0625-5]ᵛ
+✔️[restock-fuel-tank-0625-5]ᵛ
 
 ✔️[miniFuelTank]ᵛ
 
-[restock-fuel-tank-0625-3]ᵛ
+✔️[restock-fuel-tank-0625-3]ᵛ
 
-[restock-fuel-tank-0625-1]ᵛ
+✔️[restock-fuel-tank-0625-1]ᵛ
 
 [restock-fueltank-sphere-0625-1]ᵛ
 
@@ -331,15 +331,15 @@
 
 ✔️[trussAdapter]
 
-[restock-truss-hub-1]
+✔️[restock-truss-hub-1]
 
 ✔️[trussPiece1x]ᵛ
 
 ✔️[trussPiece3x]ᵛ
 
-[restock-truss-3]ᵛ
+✔️[restock-truss-3]ᵛ
 
-[restock-truss-adapter-0625-1]
+✔️[restock-truss-adapter-0625-1]
 
 ✔️[strutOcto]
 
