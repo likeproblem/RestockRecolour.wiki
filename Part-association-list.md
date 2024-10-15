@@ -16,7 +16,8 @@
 
 # Spartwo
 
-* Material Bay(Science Jr)
+* Material Bays(Science Jr)
+* Science Parts
 * Radial Attachment Points
 * Fuel Cells
 * Monoprop fuel cell
