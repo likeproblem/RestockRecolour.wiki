@@ -1,4 +1,4 @@
-# 73/320
+# 77/320
 
 # albums are obsolete now with so much parts :[, it will need major overhaul
 
@@ -639,7 +639,7 @@
 <details>
 <summary>Science</summary>
 
-### 12/17
+### 14/19
 
 ✔️[RobotArmScanner_S1]
 
@@ -674,6 +674,10 @@
 [InfraredTelescope]ᵛ
 
 ✔️[science_module]
+
+✔️[ScienceBox]
+
+✔️[restock-goocanister-625-1]
 </details>
 <details>
 <summary>Utility</summary>
