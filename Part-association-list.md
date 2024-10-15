@@ -16,8 +16,9 @@
 
 # Spartwo
 
-* Material Bays(Science Jr)
-* Science Parts
+* Experimenal Storage Units
+* Scanners
+* Sentinel
 * Radial Attachment Points
 * Fuel Cells
 * Monoprop fuel cell
