@@ -7,12 +7,11 @@
 
 # UncleMateo
 
-* Z-4K Rechargeable Battery Bank
-* Z-2.5K Rechargeable Battery Bank
-* Z-1K Rechargeable Battery Bank
-* Z-200 Rechargeable Battery Bank
-* Z-400 Rechargeable Battery Pack
-* Z-100 Rechargeable Battery Pack
+* Advanced Inline Stabilizer							
+* Advanced Reaction Wheel Module, Large
+* Medium Reaction Wheel Assembly
+* Small Inline Reaction Wheel
+* Small Radial Gyroscope
 
 # Spartwo
 
