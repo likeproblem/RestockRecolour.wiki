@@ -1,1 +1,1 @@
-Welcome to the RestockRecolour wiki!
+![image](https://github.com/user-attachments/assets/98a93586-3e68-4612-876a-1ce2c08b803e)
