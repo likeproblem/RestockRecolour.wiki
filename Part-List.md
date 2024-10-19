@@ -301,7 +301,6 @@ PLEASE NOTE: This Wiki has outgrown the picture albums, they are obsolete and on
 </details>
 <details>
 <summary>Structural</summary>
-
 ### 19/50 [album](https://imgur.com/a/4l6JZEO)
 
 [restock-node-625-1]
@@ -460,7 +459,7 @@ PLEASE NOTE: This Wiki has outgrown the picture albums, they are obsolete and on
 [radialDecoupler2]
 </details>
 <details>
-<summary>▌PAYLOAD▐</summary>
+<summary>▌CARGO▐</summary>
 
 ### 0/4
 
