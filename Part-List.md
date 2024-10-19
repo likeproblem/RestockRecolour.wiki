@@ -458,7 +458,7 @@ PLEASE NOTE: This Wiki has outgrown the picture albums, they are obsolete and on
 [radialDecoupler2]
 </details>
 <details>
-<summary>Payload</summary>
+<summary>▌PAYLOAD▐</summary>
 
 ### 0/4
 
@@ -472,264 +472,394 @@ PLEASE NOTE: This Wiki has outgrown the picture albums, they are obsolete and on
 
 </details>
 <details>
-<summary>Aero</summary>
-### 1/13 [album](https://imgur.com/a/OUj7zRc)
+<summary>▌AERO▐</summary>
+### 1/13 
 
-✔️[noseCone]
+--	_A.I.R.B.R.A.K.E.S. _									[airbrake1]
 
-[pointyNoseConeA]ᵛ
+--	_Adjustable Ramp Intake_								[ramAirIntake]
 
-[pointyNoseConeB]ᵛ
+--	_Adjustable Ramp Intake (Radial)_						[IntakeRadialLong]
 
-[R8winglet]ᵛ
+--	_Advanced Canard	_									[AdvancedCanard]
 
-[winglet]ᵛ
+🔲	**Advanced Nose Cone - Type A**							[pointyNoseConeA]
 
-[basicFin]ᵛ
+🔲	**Advanced Nose Cone - Type B	**						[pointyNoseConeB]
 
-[winglet3]ᵛ
+✔️	**Aeroynamic Nose Cone**								[noseCone]
 
-[restock-nosecone-0625-1]ᵛ
+🔲	**AV-R8 Winglet**										[R8winglet]
 
-[rocketNoseConeSize3]ᵛ
+🔲	**AV-T1 Winglet**										[winglet]
 
-[rocketNoseConeSize4]ᵛ
+🔲	**Basic Fin**											[basicFin]
 
-[rocketNoseCone_v3]ᵛ
+--	_Big-S Delta Wing	_								[wingShuttleDelta]
 
-[Size_1_5_Cone]ᵛ
+🔲	**Delta-Deluxe Winglet**							[winglet3]
 
-[standardNoseCone]
+--	_Elevon 1_											[StandardCtrlSrf]
+
+--	_Elevon 2_											[elevon2]
+
+--	_Elevon 3_											[elevon3]
+
+--	_Elevon 4_											[smallCtrlSrf]
+
+--	_Elevon 5_											[elevon5]
+
+-- 	_Engine Nacelle_										[nacelleBody]	
+
+--	_Engine Pre-Cooler_									[radialEngineBody]
+
+--	_FAT-455 Aeoroplane Control Surface_					[airlinerCtrlSrf]
+
+--	_FAT-455 Aeoroplane Main Wing_						[airlinerMainWing]
+
+--	_FAT-455 Aeoroplane Tail Fin_							[airlinerTailFin]
+
+--	_Helicopter Blade Type A_								[smallHeliBlade]
+
+--	_Helicopter Blade Type B_								[mediumHeliBlade]
+
+--	_Helicopter Blade Type S_								[largeHeliBlade]
+
+🔲	**Miniature Rocket Nose	**							[restock-nosecone-0625-1]
+
+--	_Mk1 Diverterless Supersonic Intake_					[MK1IntakeFuselage]
+
+--	_Propeller Blade Type A	_							[smallPropeller]
+
+--	_Propeller Blade Type B_								[mediumPropeller]
+
+--	_Propeller Blade Type S_								[largePropeller]
+
+🔲	**Protective Rocket Nose Cone Mk12A**					[rocketNoseConeSize3]
+
+🔲	**Protective Rocket Nose Cone Mk16A**					[rocketNoseConeSize4]
+
+🔲	**Protective Rocket Nose Cone Mk7	**					[rocketNoseCone_v3]
+
+🔲	**Protective Rocket Nose Cone Mk5A**					[Size_1_5_Cone]
+
+--	_R-062 Ducted Fan Blade	_							[smallFanBlade]
+
+--	_R-12 Ducted Fan Blade_								[mediumFanBlade]
+
+--	_R-25 Ducted Fan Blade_								[largeFanBlade]
+
+--	_R-062 Ducted Fan Blade_								[smallFanBlade]
+
+--	_R-062 Ducted Fan Blade	_							[smallFanBlade]
+
+--	_R-062 Ducted Fan Blade_								[smallFanBlade]
+
+--	_S-062 Fan Shroud_									[FanShroud_01]
+
+--	_S-12 Fan Shroud	_									[FanShroud_02]
+
+--	_S-25 Fan Shroud	_									[FanShroud_03]	
+										
+--	_Shock Cone Intake_									[shockConeIntake]
+
+--	_Small Circular Intake_								[miniIntake]
+
+--	_Small Delta Wing_									[delta_small]
+
+🔲	**Small Nose Cone **									[standardNoseCone]
+
+--	_Standard Canard_									[CanardController]
+
+--	_Structural Wing Type A_								[structuralWing]
+
+--	_Structural Wing Type B	_							[structuralWing2]
+
+--	_Structural Wing Type C_								[structuralWing3]
+
+--	_Structural Wing Type D_								[structuralWing4]
+
+--	_Swept Wing Type A_									[sweptWing1]
+
+--	_Swept Wing Type B_									[sweptWing2]
+
+--	_Swept Wings_											[sweptWing]
+
+--	_Tail Connecter A_									[airplaneTail]
+
+--	_Tail Connecter B_									[airplaneTailB]
+
+--	_Tail Fin_											[tailfin]
+
+--	_Tiny Nosecone_									[noseconeTiny]
+
+--	_Very Small Nosecone_									[noseconeVS]
+
+--	_Wing Connector Type A_								[wingConnector]
+
+--	_Wing Connector Type B_								[wingConnector2]
+		
+--	_Wing Connector Type C_								[wingConnector3]
+		
+--	_Wing Connector Type D_								[wingConnector4]
+		
+--	_Wing Connector Type E_								[wingConnector5]
+
+--	_Wing Strake_											[wingStrake]
+
+--	_XM-G50 Radial Air Intake_							[airScoop]
+
+
 </details>
 <details>
-<summary>Ground</summary>
+<summary>▌GROUND▐</summary>
 
 ### 0/7
 
-[restock-wheel-1-T]ᵛ
+🔲	**LT-05 Micro Landing Strut**							[miniLandingLeg]
 
-[roverWheel2]ᵛ
+🔲	**LT-1 Landing Struts**									[landingLeg1]
 
-[miniLandingLeg]ᵛ
+🔲	**LT-2 Landing Strut**									[landingLeg1-2]
 
-[landingLeg1] 
+‼‼	_LY-01 Fixed Landing Gear_							[GearFixed]
 
-[landingLeg1-2] 
+‼‼	_LY-05 Steerable Landing Gear_						[GearFree]
 
-[roverWheelM1-F]ᵛ
+‼‼	_LY-10 Small Landing Gear_						[SmallGearBay]
 
-[roverWheel1] 
+‼‼	_LY-35 Medium Landing Gear_							[GearSmall]
 
-*[roverWheel3]*
+‼‼	_LY-60 Large Landing Gear_							[GearMedium]
 
-*[GearLarge]*
+‼‼	_LY-99 Extra Large Landing Gear_						[GearLarge]
 
-*[GearMedium]*
+🔲	**RoveMax M1-F Rover Wheel**							[roverWheelM1-F]
 
-*[GearSmall]*
+🔲!	**RoveMax Model M1**									[roverWheel1]
 
-*[SmallGearBay]*
+🔲!	**RoveMax Model S2**									[roverWheel2]
 
-*[GearFree]*
+🔲 	**RoveMax Model S2-T**									[restock-wheel-1-T]
 
-*[GearFixed]*
+‼‼	_RoveMax Model XL3_									[restock-wheel-1-T]
+
+🔲!	**TR-2L Ruggedized Vehicular Wheel**					[wheelMed]
+
 </details>
 <details>
-<summary>Thermal</summary>
+<summary>▌THERMAL▐</summary>
 
-### 1/11 [album](https://imgur.com/a/65ZpHD8)
+### 1/11
 
-✔️[HeatShield2]ᵛ
+🔲	**Heat Shield (0.625m)**								[HeatShield0]
 
-[InflatableHeatShield]
+🔲	**Heat Shield (1.25m)**									[HeatShield1]
 
-[radPanelEdge]
+🔲	**Heat Shield (1.875m)**								[HeatShield1p5]
 
-[foldingRadLarge]
+🔲	**Heat Shield (10m)**									[InflatableHeatShield]
 
-[foldingRadMed]
+🔲	**Heat Shield (2.5m)**									[HeatShield2]
 
-[foldingRadSmall]
+🔲	**Heat Shield (3.75m)**									[HeatShield3]
 
-[radPanelLg]ᵛ
+🔲	**Radiatior Panel (edge)**								[radPanelEdge]
 
-[radPanelSm]ᵛ
+🔲	**Radiatior Panel (large)**							[radPanelLg]	
 
-[HeatShield0]ᵛ
+🔲	**Radiatior Panel (small)**								[radPanelSm]
 
-[HeatShield1p5]ᵛ
+🔲	**Thermal Control System (large)**						[foldingRadLarge]
 
-[HeatShield3]ᵛ
+🔲	**Thermal Control System (medium)**						[foldingRadMed]
+
+🔲	**Thermal Control System (small)**						[foldingRadSmall]
+
 </details>
 <details>
-<summary>Electrical</summary>
+<summary>▌ELECTRICAL▐</summary>
 
 ### 7/21
 
-✔️[batteryBankMini]
+🔲 	**Fuel Cell**												[FuelCell]
 
-✔️[batteryBank]
+🔲 	**Fuel Cell Array**											[FuelCellArray]
 
-✔️[restock-battery-1875-1]
+🔲	**Gigantor XL Solar Array**											[largeSolarPanel]
 
-✔️[batteryBankLarge]
+🔲	**NH-24 Monopropellant APU**										[restock-apu-radial-1]
 
-✔️[restock-battery-375-1]
+🔲	**OX-10C Photovoltaic Panels**										[solarPanelOX10C]
 
-✔️[batteryPack]
+🔲	**OX-10L 1x5 Photovoltaic Panels**										[solarPanelOX10L]
 
-✔️[ksp_r_largeBatteryPack]
+🔲	**OX-4 1x6 Photovoltaic Panels**										[solarPanels4]
 
-[solarPanelSP10L]
+🔲	**OX-4W 3x2 Photovoltaic Panels**										[solarPanels3]
 
-[solarPanelSP10C]
+🔲	**OX-STAT Photovoltaic Panels**										[solarPanels5]
 
-[solarPanels1]
+🔲	**OX-STAT-XL Photovoltaic Panels**										[LgRadialSolarPanel]
 
-[solarPanels2]
+🔲	**PB-NUK Radioisotope Thermoelectric Generator**								[rtg]
 
-[rtg]
+🔲	**SP-10C Photovoltaic Panels**										[solarPanelSP10C]
 
-[LgRadialSolarPanel]
+🔲	**SP-10L 1x5 Photovoltaic Panels**										[solarPanelSP10L]
 
-[solarPanels5]
+🔲	**SP-L 1x6 Photovoltaic Panels**										[solarPanels2]
 
-[solarPanels3]
+🔲	**SP-W 3x2 Photovoltaic Panels**										[solarPanels1]
 
-[solarPanels4]
+✔️	**Z-100 Rechargable Battery Pack**										[batteryPack]
 
-[solarPanelOX10L]
+✔️	**Z-10K Rechargable Battery Bank**										[restock-battery-375-1]
 
-[solarPanelOX10C]
+✔️	**Z-1K Rechargable Battery Bank**										[batteryBank]
 
-[FuelCellArray]
+✔️	**Z-2.5K Rechargable Battery Bank	**									[restock-battery-1875-1]
 
-[restock-apu-radial-1]
+✔️	**Z-200 Rechargable Battery Bank**										[batteryBankMini]
 
-[FuelCell]
+✔️	**Z-400 Rechargable Battery **										[ksp_r_largeBatteryPack]
+
+✔️	**Z-4K Rechargable Battery Bank**										[batteryBankLarge]
+
 </details>
 <details>
-<summary>Communication</summary>
+<summary>▌COMMUNICATION▐</summary>
 
-### 2/13 ALBUM
+### 2/13
 
-[longAntenna]
+🔲	**Communotron 16**	[longAntenna]
 
-[SurfAntenna]
+🔲	**Communotron 16-S**	[SurfAntenna]
 
-[commDish]
+🔲	**Communotron 88-88**	[commDish]
 
-[restock-antenna-stack-2]
+🔲	**Communotron DTS-J1**	[restock-antenna-stack-2]
 
-✔️[mediumDishAntenna]
+✔️	**Communotron DTS-M1**	[mediumDishAntenna]
 
-[HighGainAntenna]
+🔲	**Communotron HG-55**	[HighGainAntenna]
 
-[restock-antenna-stack-3]
+🔲	**Communotron HG-61**	[restock-antenna-stack-3]
 
-[restock-relay-radial-2_v2]
+🔲	**HG-20 High Gain Antenna**		[restock-relay-radial-2_v2]
 
-[HighGainAntenna5_v2]
+🔲	**HG-5 High Gain Antenna**	[HighGainAntenna5_v2]
 
-[sasModule]
+✔️	**RA-100 Relay Antenna**	[RelayAntenna100]
 
-[RelayAntenna50]
+🔲	**RA-15 Relay Antenna**	[RelayAntenna50]
 
-✔️[RelayAntenna100]
-
-[RelayAntenna5]
+🔲	**RA-2 Relay Antenna**	[RelayAntenna5]
 </details>
 <details>
-<summary>Science</summary>
+<summary>▌SCIENCE▐</summary>
 
 ### 14/19
+✔️	**2HOT Thermometer**			[sensorThermometer]
 
-✔️[RobotArmScanner_S1]
+✔️	**Atmospheric Fluid Spectro-Variometer**			[sensorAtmosphere]
 
-✔️[RobotArmScanner_S2]
+✔️	**CRSY Light Scanning Arm**			[RobotArmScanner_S1]
 
-✔️[RobotArmScanner_S3]
+✔️	**Double-C Seismic Accelerometer**			[sensorAccelerometer]
 
-✔️[sensorThermometer]
+🔲	**Experimental Return Unit**			[restock-sciencebox-stack-1]
 
-✔️[sensorGravimeter]
+🔲	**Experiment Storage Unit**			[ScienceBox]
 
-✔️[sensorAccelerometer]
+✔️	**GRAVMAX Negative Gravioli Detector**			[sensorGravimeter]
 
-✔️[sensorBarometer]
+🔲	**M4435 Narrow-Band Scanner**			[OrbitalScanner]
 
-[Magnetometer]
+🔲	**M700 Survey Scanner**			[SurveyScanner]
 
-[SurfaceScanner]
+🔲	**Magnetometer Boom**			[Magnetometer]
 
-✔️[sensorAtmosphere]
+🔲	**Mobile Processing Lab MPL-LG-2**			[Large_Crewed_Lab]
 
-✔️[restock-sciencebox-stack-1]
+✔️	**MysteryGoo™ Containment Unit**			[GooExperiment]
 
-[SurveyScanner]ᵛ
+✔️	**MysteryGoo™ Inline Containment Unit**			[restock-goocanister-625-1]
 
-✔️[GooExperiment]ᵛ
+✔️	**OP-E Large Scanning Arm**			[RobotArmScanner_S3]
 
-✔️[restock-materialbay-radial-1]ᵛ
+✔️	**PresMat Barometer**			[sensorBarometer]
 
-[OrbitalScanner]ᵛ
+✔️	**SC-9001 Science Jr**			[science_module]
 
-[InfraredTelescope]ᵛ
+✔️	**SC-9001R Radial Science Jr**			[restock-materialbay-radial-1]
 
-✔️[science_module]
+🔲	**SENTINEL Infared Telescope**			[InfraredTelescope]
 
-✔️[ScienceBox]
+✔️	**SPRT Medium Scanning Arm**			[RobotArmScanner_S2]
 
-✔️[restock-goocanister-625-1]
+🔲	**Surface Scanning Module**			[SurfaceScanner]
+
 </details>
 <details>
-<summary>Utility</summary>
+<summary>▌UTILITY▐</summary>
 
-### 1/23 [album](https://imgur.com/a/4KpWiSE)
+### 1/23 
 
-✔️[parachuteLarge]
+🔲	**Convert-O-Tron 125**			[MiniISRU]
 
-[MiniISRU]
+🔲	**Convert-O-Tron 250**			[ISRU]
 
-[ISRU]
+🔲	**Domelight Mk1**				[domeLight1]
 
-[MiniDrill]
+🔲	**'Drill-o-matic Junior' Mining Excavator**	[MiniDrill]
 
-[RadialDrill]
+🔲	**'Drill-o-matic' Mining Excavator**	[RadialDrill]
 
-[telescopicLadder]
+🔲	**Illuminator Mk1**			[spotLight1_v2]
 
-[telescopicLadderBay]
+🔲	**Illuminator Mk2**			[spotLight2_v2]
 
-[radialDrogue]
+🔲	**Kelus Mobility Enhancer**			[telescopicLadder]
 
-[parachuteSingle]
+🔲	**Kelus-LV Bay Mobility Enhancer**		[telescopicLadderBay]
 
-[parachuteDrogue]
+🔲	**Launch Escape System**			[LaunchEscapeSystem]
 
-[parachuteRadial]
+🔲	**Launch Escape System Jr.**		[restock-engine-les-2]
 
-[LaunchEscapeSystem]ᵛ
+🔲	**Lightstrip Mk1**				[stripLight1]
 
-[restock-engine-les-2]ᵛ
+--	_Mk1 Crew Cabin_				[MK1CrewCabin]
 
-[domeLight1]ᵛ
+🔲	**Mk12-R Radial-Mount Drogue Chute**	[radialDrogue]
 
-[spotLight1_v2]ᵛ
+🔲	**Mk16 Parachute**				[parachuteSingle]
 
-[spotLight2_v2]ᵛ
+✔️	**Mk16-XL Parachute**			[parachuteLarge]
 
-[stripLight1]ᵛ
+--	_Mk2 Crew Cabin_				[mk2CrewCabin]
 
-[navLight1]ᵛ
+🔲	**Mk25 Parachute**				[parachuteDrogue]
 
-[spotLight3]ᵛ
+🔲	**Mk2-R Radial-Mount Parachute**		[parachuteRadial]
 
-[crewCabin]
+--	_Mk3 Passenger Module_			[mk3CrewCabin]
 
-[restock-ladder-static-3]
+🔲	**Navigation Light Mk1**			[navLight1]
 
-[restock-ladder-static-2]
+🔲	**Pegasus I Mobility Enhancer**		[ladder1]
 
-[ladder1]
+🔲	**Pegasus II Mobility Enhancer**		[restock-ladder-static-2]
+
+🔲	**Pegasus III Mobility Enhancer**		[restock-ladder-static-3]
+
+🔲	**PPD-10 Hitchhiker Storage Container**	[CrewCabin]
+
+🔲	**Spotlight Mk1**				[spotLight3]
+
+⬜	_Starshot-32_			[fireworksLauncherBig]
+
+⬜	_Starshot-8_			[fireworksLauncherSmall]
+
 </details>
