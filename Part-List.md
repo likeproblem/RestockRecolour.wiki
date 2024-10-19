@@ -719,11 +719,11 @@ PLEASE NOTE: This Wiki has outgrown the picture albums, they are obsolete and on
 
 ✔️	**Z-1K Rechargable Battery Bank**										[batteryBank]
 
-✔️	**Z-2.5K Rechargable Battery Bank	**									[restock-battery-1875-1]
+✔️	**Z-2.5K Rechargable Battery Bank**									[restock-battery-1875-1]
 
 ✔️	**Z-200 Rechargable Battery Bank**										[batteryBankMini]
 
-✔️	**Z-400 Rechargable Battery **										[ksp_r_largeBatteryPack]
+✔️	**Z-400 Rechargable Battery**										[ksp_r_largeBatteryPack]
 
 ✔️	**Z-4K Rechargable Battery Bank**										[batteryBankLarge]
 
