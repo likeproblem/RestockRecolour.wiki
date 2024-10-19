@@ -7,11 +7,7 @@
 
 # UncleMateo
 
-* Advanced Inline Stabilizer							
-* Advanced Reaction Wheel Module, Large
-* Medium Reaction Wheel Assembly
-* Small Inline Reaction Wheel
-* Small Radial Gyroscope
+* All four parts in the 'Cargo' category. 
 
 # Spartwo
 
