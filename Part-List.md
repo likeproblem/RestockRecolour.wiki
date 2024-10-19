@@ -1,9 +1,10 @@
-# 83/322 [that is 25%!]
+![image](https://github.com/user-attachments/assets/40c542ef-8baa-40dd-97ef-0c73e91bdf65)
+# Parts Completed: 83/322 [25.7%]
 
-# albums are obsolete now with so much parts :[, it will need major overhaul
-[UncleMateo just finished a new, more comprehensive master list, will overhaul entire wiki as well, soon]
+PLEASE NOTE: This Wiki has outgrown the picture albums, they are obsolete and only show some of the completed parts.  A comprehensive overhaul is forthcoming.  Parts will be identified by their in-game names, as well as their part-names.  This list will eventually include ALL Stock, BreakingGround, and MakingHistory parts, but those that are not affected by ReStock or Restock+ will probably have their names _italicized_ to differentiate them.  The reason for this is that ReStock still somehow breaks a few parts' Stock/MH/BG TURD configs, and we're trying to keep track of which parts those are, and which parts have perfectly compatible, working TURD recolors.  When this wiki is updated, likely starting later today, this section will likely be replaced with a KEY to make things more clear. 
 
 <details>
+
 <summary>Command</summary>
 
 ### 12/22 [album](https://imgur.com/a/qKnU0Tc)
