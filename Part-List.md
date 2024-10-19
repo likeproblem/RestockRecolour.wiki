@@ -1,4 +1,4 @@
-# 83/322
+# 83/322 [that is 25%!]
 
 # albums are obsolete now with so much parts :[, it will need major overhaul
 
