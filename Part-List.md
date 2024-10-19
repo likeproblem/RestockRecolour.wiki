@@ -1,4 +1,4 @@
-# 77/322
+# 83/322
 
 # albums are obsolete now with so much parts :[, it will need major overhaul
 
@@ -268,19 +268,19 @@
 <details>
 <summary>Control</summary>
 
-### 0/12
+### 6/12
 
-[advSasModule]
+✔️[advSasModule]
 
-[asasmodule1-2]
+✔️[asasmodule1-2]
 
-[restock-reactionwheel-1875-1]
+✔️[restock-reactionwheel-1875-1]
 
-[sasModule]
+✔️[sasModule]
 
-[restock-reactionwheel-radial-1]
+✔️[restock-reactionwheel-radial-1]
 
-[vernierEngine]
+✔️[vernierEngine]
 
 [RCSLinearSmall]ᵛ
 
