@@ -569,7 +569,7 @@ PLEASE NOTE: This Wiki has outgrown the picture albums, they are obsolete and on
 
 --	_Small Delta Wing_									[delta_small]
 
-🔲	**Small Nose Cone **									[standardNoseCone]
+🔲	**Small Nose Cone**									[standardNoseCone]
 
 --	_Standard Canard_									[CanardController]
 
