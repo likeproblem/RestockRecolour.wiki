@@ -487,7 +487,7 @@ PLEASE NOTE: This Wiki has outgrown the picture albums, they are obsolete and on
 
 🔲	**Advanced Nose Cone - Type A**							[pointyNoseConeA]
 
-🔲	**Advanced Nose Cone - Type B	**						[pointyNoseConeB]
+🔲	**Advanced Nose Cone - Type B**						[pointyNoseConeB]
 
 ✔️	**Aeroynamic Nose Cone**								[noseCone]
 
@@ -497,7 +497,7 @@ PLEASE NOTE: This Wiki has outgrown the picture albums, they are obsolete and on
 
 🔲	**Basic Fin**											[basicFin]
 
---	_Big-S Delta Wing	_								[wingShuttleDelta]
+--	_Big-S Delta Wing_								[wingShuttleDelta]
 
 🔲	**Delta-Deluxe Winglet**							[winglet3]
 
@@ -527,11 +527,11 @@ PLEASE NOTE: This Wiki has outgrown the picture albums, they are obsolete and on
 
 --	_Helicopter Blade Type S_								[largeHeliBlade]
 
-🔲	**Miniature Rocket Nose	**							[restock-nosecone-0625-1]
+🔲	**Miniature Rocket Nose**							[restock-nosecone-0625-1]
 
 --	_Mk1 Diverterless Supersonic Intake_					[MK1IntakeFuselage]
 
---	_Propeller Blade Type A	_							[smallPropeller]
+--	_Propeller Blade Type A_							[smallPropeller]
 
 --	_Propeller Blade Type B_								[mediumPropeller]
 
@@ -541,11 +541,11 @@ PLEASE NOTE: This Wiki has outgrown the picture albums, they are obsolete and on
 
 🔲	**Protective Rocket Nose Cone Mk16A**					[rocketNoseConeSize4]
 
-🔲	**Protective Rocket Nose Cone Mk7	**					[rocketNoseCone_v3]
+🔲	**Protective Rocket Nose Cone Mk7**					[rocketNoseCone_v3]
 
 🔲	**Protective Rocket Nose Cone Mk5A**					[Size_1_5_Cone]
 
---	_R-062 Ducted Fan Blade	_							[smallFanBlade]
+--	_R-062 Ducted Fan Blade_							[smallFanBlade]
 
 --	_R-12 Ducted Fan Blade_								[mediumFanBlade]
 
@@ -553,15 +553,15 @@ PLEASE NOTE: This Wiki has outgrown the picture albums, they are obsolete and on
 
 --	_R-062 Ducted Fan Blade_								[smallFanBlade]
 
---	_R-062 Ducted Fan Blade	_							[smallFanBlade]
+--	_R-062 Ducted Fan Blade_							[smallFanBlade]
 
 --	_R-062 Ducted Fan Blade_								[smallFanBlade]
 
 --	_S-062 Fan Shroud_									[FanShroud_01]
 
---	_S-12 Fan Shroud	_									[FanShroud_02]
+--	_S-12 Fan Shroud_									[FanShroud_02]
 
---	_S-25 Fan Shroud	_									[FanShroud_03]	
+--	_S-25 Fan Shroud_									[FanShroud_03]	
 										
 --	_Shock Cone Intake_									[shockConeIntake]
 
