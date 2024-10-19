@@ -1,6 +1,7 @@
 # 83/322 [that is 25%!]
 
 # albums are obsolete now with so much parts :[, it will need major overhaul
+[UncleMateo just finished a new, more comprehensive master list, will overhaul entire wiki as well, soon]
 
 <details>
 <summary>Command</summary>
