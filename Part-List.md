@@ -6,6 +6,7 @@ PLEASE NOTE: This Wiki has outgrown the picture albums, they are obsolete and on
 [About 50% done with the text part of the update so far, but need a little break.. planning on embedding individual cropped pics into the wiki rather than adding albums, it's just easier for people to look at, but it will take time and effort on my part.  Stay tuned!]
 
 <details>
+
 ![image](https://github.com/user-attachments/assets/f421db85-a9c0-417a-b8e3-cd7c59ccb544)
 
 <summary>Command</summary>
