@@ -302,6 +302,7 @@ PLEASE NOTE: This Wiki has outgrown the picture albums, they are obsolete and on
 </details>
 <details>
 <summary>Structural</summary>
+
 ### 19/50 [album](https://imgur.com/a/4l6JZEO)
 
 [restock-node-625-1]
@@ -475,6 +476,7 @@ PLEASE NOTE: This Wiki has outgrown the picture albums, they are obsolete and on
 </details>
 <details>
 <summary>▌AERO▐</summary>
+
 ### 1/13 
 
 --	_A.I.R.B.R.A.K.E.S. _									[airbrake1]
@@ -662,7 +664,7 @@ PLEASE NOTE: This Wiki has outgrown the picture albums, they are obsolete and on
 
 🔲	**Heat Shield (10m)**									[InflatableHeatShield]
 
-🔲	**Heat Shield (2.5m)**									[HeatShield2]
+✔️	**Heat Shield (2.5m)**									[HeatShield2]
 
 🔲	**Heat Shield (3.75m)**									[HeatShield3]
 
