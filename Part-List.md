@@ -1,5 +1,5 @@
 ![image](https://github.com/user-attachments/assets/40c542ef-8baa-40dd-97ef-0c73e91bdf65)
-# Parts Completed: 84/322 [26%]
+# Parts Completed: 82/332 [24.6%]
 
 This Wiki details the parts which RestockRecolour will be working with.  Because of the complicated nature of this mod, this list consists of **ALL** parts that would appear if a user were to install Kerbal Space Program, its expansions, Breaking Ground and Making History, and the mods Restock and Restock+.  The parts which are specifically affected by Restock/Restock+ are indicated with **BOLD PART NAMES**, while parts that Restock/Restock+ does not affect (aside from possibly adding depthmasks) are indicated with _italics_
 
@@ -11,7 +11,7 @@ This wiki is in a state of construction and should be finished soon.
 <details>
 <summary>▌C O M M A N D▐</summary>
 
-### 12/22 [album](https://imgur.com/a/qKnU0Tc)
+### 12/22
 
 ✔️	**EAS-1 External Command Seat**							[seatExternalCmd]
 
@@ -78,7 +78,7 @@ This wiki is in a state of construction and should be finished soon.
 <details>
 <summary>▌F U E L _ T A N K ▐</summary>
 
-### 13/59 [album](https://imgur.com/a/3gXVMj4)
+### 13/59
 
 --	_2.5m to MK2 Adapter_									[adapterSize2-Mk2]
 
@@ -176,15 +176,15 @@ This wiki is in a state of construction and should be finished soon.
 
 --	_NCS Adapter_										[noseConeAdapter]
 
-🔲	**Oscar-A Liquid Fuel Tank**							[restock-fuel-tank-0625-5]
+✔️	**Oscar-A Liquid Fuel Tank**							[restock-fuel-tank-0625-5]
 
-🔲	**Oscar-B Liquid Fuel Tank**							[miniFuelTank]
+✔️	**Oscar-B Liquid Fuel Tank**							[miniFuelTank]
 
-🔲	**Oscar-C Liquid Fuel Tank**							[restock-fuel-tank-0625-3]
+✔️	**Oscar-C Liquid Fuel Tank**							[restock-fuel-tank-0625-3]
 
-🔲	**Oscar-D Liquid Fuel Tank**							[restock-fuel-tank-0625-2]
+✔️	**Oscar-D Liquid Fuel Tank**							[restock-fuel-tank-0625-2]
 
-🔲	**Oscar-E Liquid Fuel Tank**							[restock-fuel-tank-0625-1]
+✔️	**Oscar-E Liquid Fuel Tank**							[restock-fuel-tank-0625-1]
 
 🔲	**Oscar-O Liquid Fuel Tank Hemispherical Liquid Fuel Tank**     [restock-fueltank-sphere-0625-1]
 
@@ -228,7 +228,7 @@ This wiki is in a state of construction and should be finished soon.
 <details>
 <summary>▌ E N G I N E ▐</summary>
 
-### 4/43 [album](https://imgur.com/a/iimZZ1O)
+### 4/43
 
 🔲	**24-77 "Twitch" Liquid Fuel Engine**					[smallRadialEngine_v2]
 
@@ -362,7 +362,7 @@ This wiki is in a state of construction and should be finished soon.
 <details>
 <summary>▌ S T R U C T U R A L ▐</summary>
 
-### 19/50 [album](https://imgur.com/a/4l6JZEO)
+### 19/50
 
 🔲	**BZ-26 Radial Attachment Point Jr.**					[restock-node-625-1]
 
@@ -410,17 +410,17 @@ This wiki is in a state of construction and should be finished soon.
 
 ✔️	**Modular Girder Adapter**								[trussAdapter]
 
-🔲	**Modular Girder Hub**									[restock-truss-hub-1]
+✔️	**Modular Girder Hub**									[restock-truss-hub-1]
 
 ✔️	**Modular Girder Segment**								[trussPiece1x]
 
 ✔️	**Modular Girder Segment XL**							[trussPiece3x]
 
-🔲	**Modular Girder Segment XXL**							[restock-truss-3]
+✔️	**Modular Girder Segment XXL**							[restock-truss-3]
 
-🔲	**Modular Girder Small Adapter**						[restock-truss-adapter-0625-1]
+✔️	**Modular Girder Small Adapter**						[restock-truss-adapter-0625-1]
 
-🔲	**Octogonal Strut**										[strutOcto]
+✔️	**Octogonal Strut**										[strutOcto]
 
 🔲	**Rockomax Brand Adapter**								[largeAdapter]
 
@@ -488,7 +488,7 @@ This wiki is in a state of construction and should be finished soon.
 <details>
 <summary>▌ C O U P L I N G ▐</summary>
 
-### 4/25 [album](https://imgur.com/a/WeIMzri)
+### 4/25
 
 🔲‼	**Advanced Grabbing Unit**								[GrapplingDevice]
 
@@ -559,7 +559,6 @@ This wiki is in a state of construction and should be finished soon.
 <summary>▌ P A Y L O A D ▐</summary>
 
 ### 0/12
-
 
 🔲	**AE-FF0 Airstream Protective Shell**					[restock-fairing-base-0625-1]
 
@@ -903,6 +902,7 @@ This wiki is in a state of construction and should be finished soon.
 <summary>▌ S C I E N C E ▐</summary>
 
 ### 14/19
+
 ✔️	**2HOT Thermometer**			[sensorThermometer]
 
 ✔️	**Atmospheric Fluid Spectro-Variometer**			[sensorAtmosphere]
