@@ -1,467 +1,606 @@
 ![image](https://github.com/user-attachments/assets/40c542ef-8baa-40dd-97ef-0c73e91bdf65)
-# Parts Completed: 83/322 [25.7%]
+# Parts Completed: 84/322 [26%]
 
-PLEASE NOTE: This Wiki has outgrown the picture albums, they are obsolete and only show some of the completed parts.  A comprehensive overhaul is forthcoming.  Parts will be identified by their in-game names, as well as their part-names.  This list will eventually include ALL Stock, BreakingGround, and MakingHistory parts, but those that are not affected by ReStock or Restock+ will probably have their names _italicized_ to differentiate them.  The reason for this is that ReStock still somehow breaks a few parts' Stock/MH/BG TURD configs, and we're trying to keep track of which parts those are, and which parts have perfectly compatible, working TURD recolors.  When this wiki is updated, likely starting later today, this section will likely be replaced with a KEY to make things more clear. 
+This Wiki details the parts which RestockRecolour will be working with.  Because of the complicated nature of this mod, this list consists of **ALL** parts that would appear if a user were to install Kerbal Space Program, its expansions, Breaking Ground and Making History, and the mods Restock and Restock+.  The parts which are specifically affected by Restock/Restock+ are indicated with **BOLD PART NAMES**, while parts that Restock/Restock+ does not affect (aside from possibly adding depthmasks) are indicated with _italics_
 
-[About 50% done with the text part of the update so far, but need a little break.. planning on embedding individual cropped pics into the wiki rather than adding albums, it's just easier for people to look at, but it will take time and effort on my part.  Stay tuned!]
+For the most part, _Stock/BG/MH Parts_ will have existing TURD configs, either from TheMan WithNoName (creator of TURD for stock) or OnlyLightMatters (the creator of the TURDs for the 2 expansions).  
+
+▬NOTE▬ 
+This wiki is in a state of construction and should be finished soon.
 
 <details>
-
-![image](https://github.com/user-attachments/assets/f421db85-a9c0-417a-b8e3-cd7c59ccb544)
-
-<summary>Command</summary>
+<summary>▌C O M M A N D▐</summary>
 
 ### 12/22 [album](https://imgur.com/a/qKnU0Tc)
 
-✔️[kv1Pod]
+✔️	**EAS-1 External Command Seat**							[seatExternalCmd]
 
-✔️[kv2Pod]
+✔️	**KV-1 "Onion" Reentry Module**							[kv1Pod]
 
-✔️[kv3Pod]
+✔️	**KV-2 "Pea" Reentry Module**							[kv2Pod]
 
-✔️[mk1-3pod]
+✔️	**KV-3 "Pomegranate" Reentry Module**					[kv3Pod]
 
-✔️[seatExternalCmd]
+--	_MK1 Cockpit_											[Mark1Cockpit]
 
-[landerCabinSmall]
+✔️	**MK1 Command Pod**									[mk1pod_v2]
 
-✔️[cupola]
+--	_MK1 Inline Cockpit_									[Mark2Cockpit]
 
-✔️[probeStackSmall]
+🔲	**MK1 Lander Can**									[landerCabinSmall]
 
-✔️[probeStackLarge]
+✔️	**MK1-3 Command Pod**									[mk1-3pod]
 
-✔️[restock-drone-core-1875-1]
+--	_MK2 Cockpit_											[mk2Cockpit_Standard]
 
-✔️[restock-drone-core-375-1]
+🔲	**MK2 Command Pod**										[Mk2Pod]
 
-✔️[restock-drone-core-0625-1]
+--	_MK2 Drone Core_										[mk2DroneCore]
+		
+--	_MK2 Inline Cockpit_									[mk2Cockpit_Inline]
+	
+🔲	**MK2 Lander Can**										[mk2LanderCabin_v2]
 
-✔️[mk1pod_v2]ᵛ
+--	_MK3 Cockpit_											[mk3Cockpit_Shuttle]	
 
-[Mk2Pod]ᵛ
+--	_MPO Probe_											[MpoProbe]
 
-[mk2LanderCabin_v2]ᵛ
+--	_MTM Stage_											[MtmStage]
+	
+⬜	_Munar Excursion Module (M.E.M.)_						[MEMLander]
+		
+🔲	**Probodyne HECS**										[probeCoreHex_v2]
+	
+🔲	**Probodyne HECS2**										[HECS2_ProbeCore]
+		
+🔲	**Probodyne OCTO**										[probeCoreOcto_v2]
+		
+🔲	**Probodyne OCTO2**										[probeCoreOcto2_v2]
+		
+🔲	**Probodyne QBE**										[probeCoreCube]
+			
+🔲	**Probodyne RoveMate**									[roverBody_v2]	
+		
+🔲	**Probodyne Stayputnik**								[probeCoreSphere_v2]	
+	
+✔️	**RC-001S Remote Guidance Unit**						[probeStackSmall]
+		
+✔️	**RC-L01 Remote Guidance Unit**							[probeStackLarge]
+		
+✔️	**RC-M001 Remote Guidance Unit**						[restock-drone-core-1875-1]
+	
+✔️	**RC-XL001 Remote Guidance Unit**						[restock-drone-core-375-1]
+	
+✔️	**RC-XS1 Remote Guidance Unit**							[restock-drone-core-0625-1]
 
-[probeCoreHex_v2]ᵛ
 
-[HECS2_ProbeCore]ᵛ
-
-[probeCoreOcto_v2]ᵛ
-
-[probeCoreOcto2_v2]ᵛ
-
-[probeCoreCube]ᵛ
-
-[roverBody_v2]ᵛ
-
-[probeCoreSphere_v2]ᵛ
 </details>
 <details>
-<summary>FuelTank</summary>
+<summary>▌F U E L _ T A N K ▐</summary>
 
 ### 13/59 [album](https://imgur.com/a/3gXVMj4)
 
-[Size1p5_Size0_Adapter_01]ᵛ
+--	_2.5m to MK2 Adapter_									[adapterSize2-Mk2]
 
-[Size1p5_Size1_Adapter_01]ᵛ
+❓	_C7 Brand Adapter- 2.5m to 1.5m_						[adapterSize2-Size1]
 
-[Size1p5_Size1_Adapter_02]ᵛ
+❓	_C7 Brand Adapter Slanted- 2.5m to 1.5m_				[adapterSize2-Size1Slant]
 
-[Size1p5_Size2_Adapter_01]ᵛ
+🔲	**FL-A150 Fuel Tank Adapter**							[Size1p5_Size0_Adapter_01]
 
-[Size1p5_Tank_05]ᵛ
+🔲	**FL-A151L Fuel Tank Adapter**							[Size1p5_Size1_Adapter_01]
 
-[RCSFuelTank]
+🔲	**FL-A151S Fuel Tank Adapter**							[Size1p5_Size1_Adapter_02]
 
-[rcsTankMini]
+🔲	**FL-A215 Fuel Tank Adapter**							[Size1p5_Size2_Adapter_01]
 
-[Size1p5_Monoprop]
+🔲	**FL-C1000 Fuel Tank**									[Size1p5_Tank_05]
 
-[RCSTank1-2]
+🔲	**FL-R120 RCS Fuel Tank**								[RCSFuelTank]
 
-[restock-fuel-tank-rcs-375-1]
+🔲	**FL-R20 RCS Fuel Tank**								[rcsTankMini]
 
-✔️[fuelTankSmallFlat]ᵛ
+🔲	**FL-R400 RCS Fuel Tank**								[Size1p5_Monoprop]
 
-✔️[fuelTankSmall]ᵛ
+🔲	**FL-R750 RCS Fuel Tank**								[RCSTank1-2]
 
-✔️[fuelTank]ᵛ
+🔲	**FL-S1 RCS Fuel Tank**									[restock-fuel-tank-rcs-375-1]
 
-[restock-fueltank-sphere-125-1]ᵛ
+✔️	**FL-T100 Fuel Tank**									[fuelTankSmallFlat]
 
-✔️[fuelTank_long]ᵛ
+✔️	**FL-T200 Fuel Tank**									[fuelTankSmall]
 
-[Size1p5_Tank_04]ᵛ
+✔️	**FL-T400 Fuel Tank**									[fuelTank]
 
-[Size1p5_Tank_01]ᵛ
+🔲	**FL-T50R Hemispherical Liquid Fuel Tank**				[restock-fueltank-sphere-125-1]
 
-[Size1p5_Tank_03]ᵛ
+✔️	**FL-T800 Fuel Tank**									[fuelTank_long]
 
-[ReleaseValve]ᵛ
+🔲	**FL-TX1800 Fuel Tank**									[Size1p5_Tank_04]
 
-[fuelLine]ᵛ
+🔲	**FL-TX220 Fuel Tank**									[Size1p5_Tank_01]
 
-[restock-oretank-375-1]
+🔲	**FL-TX220R Hemispherical Liquid Fuel Tank**			[restock-fueltank-sphere-1875-1]
 
-[Size3To2Adapter_v2]ᵛ
+🔲	**FL-TX440 Fuel Tank**									[Size1p5_Tank_02]
 
-[Size4_EngineAdapter_01]
+🔲	**FL-TX900 Fuel Tank**									[Size1p5_Tank_03]
 
-[Size3LargeTank]ᵛ
+🔲	**FTE-1 Drain Valve**								[ReleaseValve]
 
-[restock-fuel-tank-375-4]ᵛ
+🔲	**FTX-2 External Fuel Duct**						[fuelLine]
 
-[restock-nosecone-375-1]ᵛ
+🔲	**Jumbo Holding Tank**									[restock-oretank-375-1]
 
-[Size3SmallTank]ᵛ
+🔲	**Medium Holding Tank**									[restock-oretank-1875-1]
 
-[Size3MediumTank]ᵛ
+--	_Mk0 Liquid Fuel Fuselage_							[miniFuselage]
 
-[restock-fueltank-sphere-375-1]ᵛ
+--	_Mk1 Liquid Fuel Fuselage_							[MK1Fuselage]
 
-[Size3_Size4_Adapter_01]ᵛ
+--	_Mk2 Bicoupler_									[mk2_1m_Bicoupler]
+	
+--	_Mk2 Liquid Fuel Fuselage_							[mk2Fuselage]
 
-[Size4_Tank_02]ᵛ
+--	_Mk2 Liquid Fuel Fuselage Short_						[mk2FuselageShortLiquid]
 
-[Size4_Tank_03]ᵛ
+--	_Mk2 Monopropellant Tank_								[mk2FuselageShortMono]
 
-[Size4_Tank_04]ᵛ
+--	_Mk2 Rocket Fuel Fuselage_							[mk2FuselageLongLFO]
 
-[Size4_Tank_01]ᵛ
+--	_Mk2 Rocket Fuel Fuselage Short_						[mk2FuselageShortLFO]
 
-[LargeTank]
+--	_Mk2 to 1.5m Adapter_									[mk2SpacePlaneAdapter]
 
-[restock-oretank-1875-1]
+--	_Mk3 Liquid Fuel Fuselage_							[mk3FuselageLF_50]
 
-✔️[restock-fuel-tank-0625-5]ᵛ
+--	_Mk3 Liquid Fuel Fuselage Long_						[mk3FuselageLF_100]
 
-✔️[miniFuelTank]ᵛ
+--	_Mk3 Liquid Fuel Fuselage Short_						[mk3FuselageLF_25]
 
-✔️[restock-fuel-tank-0625-3]ᵛ
+--	_Mk3 Monopropellant Tank_								[mk3FuselageMONO]
 
-✔️[restock-fuel-tank-0625-1]ᵛ
+--	_Mk3 Rocket Fuel Fuselage_							[mk3FuselageLFO_50]
 
-[restock-fueltank-sphere-0625-1]ᵛ
+--	_Mk3 Rocket Fuel Fuselage Long_						[mk3FuselageLFO_100]
 
-[xenonTank]
+--	_Mk3 Rocket Fuel Fuselage Short_						[mk3FuselageLFO_25]
 
-[xenonTankRadial]
+--	_Mk3 to 2.5m Adapter_									[adapterMk3-Size2]
 
-[xenonTankLarge]
+--	_Mk3 to 2.5m Adapter Slanted_							[adapterMk3-Size2Slant]	
 
-[restock-fuel-tank-probe-2]
+--	_Mk3 to 3.75m Adapter_								[adapterSize3-Mk3]
 
-[restock-fuel-tank-probe-1]
+--	_Mk3 to Mk2 Adapter_									[adapterMk3-Mk2]
 
-[externalTankCapsule]ᵛ
+--	_NCS Adapter_										[noseConeAdapter]
 
-[externalTankToroid]ᵛ
+🔲	**Oscar-A Liquid Fuel Tank**							[restock-fuel-tank-0625-5]
 
-[externalTankRound]ᵛ
+🔲	**Oscar-B Liquid Fuel Tank**							[miniFuelTank]
 
-[RadialOreTank]
+🔲	**Oscar-C Liquid Fuel Tank**							[restock-fuel-tank-0625-3]
 
-✔️[Rockomax64_BW]ᵛ
+🔲	**Oscar-D Liquid Fuel Tank**							[restock-fuel-tank-0625-2]
 
-✔️[Rockomax16_BW]ᵛ
+🔲	**Oscar-E Liquid Fuel Tank**							[restock-fuel-tank-0625-1]
 
-✔️[Rockomax32_BW]ᵛ
+🔲	**Oscar-O Liquid Fuel Tank Hemispherical Liquid Fuel Tank**     [restock-fueltank-sphere-0625-1]
 
-[restock-fueltank-sphere-25-1]ᵛ
+🔲	**PB-X150 Xenon Container**								[xenonTank]
 
-✔️[Rockomax8BW]ᵛ
+🔲	**PB-X750 Xenon Container**								[xenonTankRadial]
 
-[SmallTank]
+🔲	**PB-X50R Xenon Container**								[xenonTankLarge]
 
-[rcsTankRadialLong]
+🔲	**PRBE-4 Liquid Fuel Tank**								[restock-fuel-tank-probe-2]
 
-[monopropMiniSphere]
+🔲	**PRBE-9 Liquid Fuel Tank**								[restock-fuel-tank-probe-1]
 
-[radialRCSTank]
+🔲	**R-11 'Baguette' External Tank**					[externalTankCapsule]
+
+🔲	**R-12 'Doughnut' External Tank**						[externalTankToroid]
+
+🔲	**R-4 'Dumpling' External Tank**						[externalTankRound]
+
+🔲	**Radial Holding Tank**									[RadialOreTank]
+
+✔️	**Rockomax Jumbo-64 Fuel Tank**							[Rockomax64_BW]
+
+✔️	**Rockomax X200-16 Fuel Tank**							[Rockomax16_BW]
+
+✔️	**Rockomax X200-32 Fuel Tank**							[Rockomax32_BW]
+
+🔲	**Rockomax X200-4R Hemispherical Liquid Fuel Tank**		[restock-fueltank-sphere-25-1]
+
+✔️	**Rockomax Jumbo-64 Fuel Tank**							[Rockomax8BW]
+
+✔️	**Small Holding Tank**									[SmallTank]
+
+🔲	**Stratus-V Cylinrified Monopropellant Tank**			[rcsTankRadialLong]
+
+🔲	**Stratus-V Minified Monopropellant Tank**				[monopropMiniSphere]
+
+🔲	**Stratus-V Roundified Monopropellant Tank**			[radialRCSTank]
+
 </details>
 <details>
-<summary>Engine</summary>
+<summary>▌ E N G I N E ▐</summary>
 
 ### 4/43 [album](https://imgur.com/a/iimZZ1O)
 
-✔️[SSME]ᵛ
+🔲	**24-77 "Twitch" Liquid Fuel Engine**					[smallRadialEngine_v2]
 
-[Pollux]
+🔲	**48-7S "Spark" Liquid Fuel Engine**					[liquidEngineMini_v2]
 
-✔️[toroidalAerospike]ᵛ
+🔲	**BACC "Thumper" Solid Fuel Booster**					[solidBooster1-1]
 
-[sepMotor1]
+✔️	**CR-7 R.A.P.I.E.R. Engine**							[RAPIER]
 
-[Size3EngineCluster]
+🔲	**F3S0 "Shrimp" Solid Fuel Booster**					[Shrimp]
 
-[Clydesdale]
+🔲	**FM1 "Mite" Solid Fuel Booster**						[Mite]
 
-[Thoroughbred]
+🔲	**IX-6315 "Dawn" Electric Propulsion System**			[ionEngine]
 
-[MassiveBooster]ᵛ
+--	_J-20 "Juno" Basic Jet Engine_						[miniJetEngine]	
 
-[LiquidEngineRV-1]ᵛ
+--	_J-33 Wheesley Turbofan Engine_						[JetEngine]
 
-[solidBooster_sm_v2]ᵛ
+--	_J-404 "Panther" Afterburning Turbofan_				[turboJet]
 
-[solidBooster_v2]ᵛ
+--	_J-90 "Goliath" Turbofan Engine_						[turboFanSize2]	
 
-[LiquidEngineRK-7]ᵛ
+🔲	**J-X4 "Whiplash" Turbo Ramjet Engine**					[turboFanEngine]
 
-✔️[liquidEngineMainsail_v2]ᵛ
+🔲	**Kerbodyne KE-1 "Mastodon" Liquid Fuel Engine**		[LiquidEngineKE-1]
 
-[liquidEngine2-2_v2]ᵛ
+🔲	**Kerbodyne KR-2l+ "Rhino" Liquid Fuel Engine**			[Size3AdvancedEngine]
 
-[LiquidEngineRE-J10]ᵛ
+🔲	**KR-1 "Boar" Liquid Fuel Engine**						[restock-engine-boar]
 
-[engineLargeSkipper_v2]ᵛ
+🔲	**KR-10A 'Corgi' Liquid Fuel Engine Cluster**			[restock-engine-375-corgi]
 
-[LiquidEngineRE-I2]ᵛ
+🔲	**LFB KR-1x2 "Twin-Boar" Liquid Fuel Engine**			[Size2LFB_v2]
 
-[omsEngine]
+🔲	**LV-1 "Ant" Liquid Fuel Engine**						[microEngine_v2]
 
-[radialLiquidEngine1-2]ᵛ
+🔲	**LV-1R "Spider" Liquid Fuel Engine**					[radialEngineMini_v2]
 
-[restock-engine-torch]ᵛ
+🔲	**LV-303 "Pug" Liquid Fuel Engine**					[restock-engine-125-pug]
 
-[LiquidEngineLV-TX87]ᵛ
+🔲	**LV-909 "Terrier" Liquid Fuel Engine**					[liquidEngine3_v2]
 
-[LiquidEngineLV-T91]ᵛ
+🔲	**LV-N "Nerv" Atomic Rocket Motor**						[nuclearEngine]
 
-[liquidEngine2_v2]ᵛ
+🔲	**LV-N410 'Cherenkov' Atomic Rocket Motor**				[restock-engine-cherenkov]
 
-[liquidEngine_v2]ᵛ
+🔲	**LV-T15 'Valiant' Liquid Fuel Engine**					[restock-engine-125-valiant]
 
-[restock-engine-125-valiant]ᵛ
+🔲	**LV-T30 "Reliant" Liquid Fuel Engine**					[liquidEngine_v2]
 
-[restock-engine-cherenkov]ᵛ
+🔲	**LV-T45 "Swivel" Liquid Fuel Engine** 					[liquidEngine2_v2]
 
-[nuclearEngine]ᵛ
+🔲	**LV-T91 "Cheetah" Liquid Fuel Engine** 				[LiquidEngineLV-T91]
 
-[liquidEngine3_v2]ᵛ
+🔲	**LV-TX87 "Bobcat" Liquid Fuel Engine**					[LiquidEngineLV-TX87]
 
-[restock-engine-125-pug]ᵛ
+🔲	**Mk-1H 'Torch' Liquid Fuel Engine**					[restock-engine-torch]
 
-[radialEngineMini_v2]
+❓	MK-55 "Thud" Liquid Fuel Engine						[radialLiquidEngine1-2]
 
-[microEngine_v2]ᵛ
+🔲	**O-10 "Puff" MonoPropellant Fuel Engine**				[omsEngine]
 
-[Size2LFB_v2]
+🔲	**RE-I2 "Skiff" Liquid Fuel Engine**					[LiquidEngineRE-I2]
 
-[restock-engine-375-corgi]ᵛ
+🔲	**RE-I5 "Skipper"	Liquid Fuel Engine**					[engineLargeSkipper_v2]
 
-[restock-engine-boar]ᵛ
+🔲	**RE-J10 "Wolfhound" Liquid Fuel Engine**				[LiquidEngineRE-J10]
 
-[Size3AdvancedEngine]ᵛ
+🔲	**RE-L10 "Poodle"	Liquid Fuel Engine**					liquidEngine2-2_v2]
 
-[LiquidEngineKE-1]ᵛ
+✔️	**RE-M3 "Mainsail" Liquid Fuel Engine**					[liquidEngineMainsail_v2]
 
-[ionEngine]
+🔲	**RK-7 "Kodiak" Liquid Fuel Engine**					[LiquidEngineRK-7]
 
-[Mite]
+🔲	**RT-10 "Hammer" Solid Fuel Booster**					[solidBooster_v2]
 
-[Shrimp]
+🔲	**RT-5 "Flea" Solid Fuel Booster**						[solidBooster_sm_v2]
 
-✔️[RAPIER]
+🔲	**RV-1 "Cub" Vernier Engine**							[LiquidEngineRV-1]
 
-[solidBooster1-1]
+🔲	**S1 SRB-K25k "Kickback" Solid Fuel Booster**			[MassiveBooster]
 
-[liquidEngineMini_v2]ᵛ
+🔲	**S2-17 "Thoroughbred" Solid Fuel Booster** 			[Thoroughbred]
 
-[smallRadialEngine_v2]ᵛ
+🔲	**S2-33 "Clydesdale" Solid Fuel Booster**				[Clydesdale]
+
+✔️	**S3 KS-25 "Vector" Liquid Fuel Engine**				[SSME]
+
+🔲	**S3 KS-25x4 "Mammoth" Liquid Fuel Engine**				[Size3EngineCluster]
+
+🔲	**Sepratron I**											[sepMotor1]
+
+✔️	**T-1 Toroidal Aerospike "Dart" Liquid Fuel Engine**	[toroidalAerospike]
+
+🔲	**TXK "Pollux" Solid Fuel Booster**						[Pollux]
+
 </details>
 <details>
-<summary>Control</summary>
+<summary>▌ C O N T R O L ▐</summary>
 
-### 6/12
+### 7/12
 
-✔️[advSasModule]
+✔️	**Advanced Inline Stabilizer**							[advSasModule]
 
-✔️[asasmodule1-2]
+✔️	**Advanced Reaction Wheel Module, Large**				[asasmodule1-2]
 
-✔️[restock-reactionwheel-1875-1]
+--	_CH-J3 Fly-By-Wire Avionics Hub_						[avionicsNoseCone]
 
-✔️[sasModule]
+✔️	**Medium Reaction Wheel Assembly**						[restock-reactionwheel-1875-1]
 
-✔️[restock-reactionwheel-radial-1]
+🔲	**Place Anywhere 1 Linear RCS Port**					[RCSLinearSmall]
+	
+🔲	**Place Anywhere 7 Linear RCS Port**					[linearRcs]
 
-✔️[vernierEngine]
+🔲	**RV-105 RCS Thruster Block**							[RCSBlock_v2]
 
-[RCSLinearSmall]ᵛ
+🔲	**RV-105-A RCS Thruster Block**							[restock-rcs-block-multi-2]
 
-[linearRcs]ᵛ
+🔲	**RV-1X Variable Thruster Block**						[RCSblock_01_small]
 
-[RCSBlock_v2]ᵛ
+🔲	**RV-1X-A RCS Thruster Block**							[restock-rcs-block-multi-mini-2]
 
-[restock-rcs-block-multi-2]ᵛ
+✔️	**Small Inline Reaction Wheel**							[sasModule]
 
-[RCSblock_01_small]ᵛ
+✔️	**Small Radial Gyroscope**								[restock-reactionwheel-radial-1]
 
-[restock-rcs-block-multi-mini-2]ᵛ
+✔️	**Vernor Engine**										[vernierEngine]
+
 </details>
 <details>
-<summary>Structural</summary>
+<summary>▌ S T R U C T U R A L ▐</summary>
 
 ### 19/50 [album](https://imgur.com/a/4l6JZEO)
 
-[restock-node-625-1]
+🔲	**BZ-26 Radial Attachment Point Jr.**					[restock-node-625-1]
 
-[stackPoint1]
+🔲	**BZ-52 Radial Attachment Point**						[stackPoint1]
 
-[restock-node-1875-1]
+🔲	**BZ-78 Radial Attachment Point**						[restock-node-1875-1]
 
-✔️[strutCube]
+✔️	**Cubic Octogonal Strut**								[strutCube]
 
-[strutConnector]ᵛ
+🔲	**EAS-4 Strut Connector**								[strutConnector]
 
-[adapterSmallMiniTall]ᵛ
+🔲	**FL-A10 Adapter**										[adapterSmallMiniTall]
 
-[adapterSmallMiniShort]ᵛ
+🔲	**FL-A5 Adapter**										[adapterSmallMiniShort]
 
-[restock-adapter-1875-125-1]ᵛ
+🔲	**FL-XA15 Adapter**										[restock-adapter-1875-125-1]
 
-[restock-adapter-hollow-25-375-1]ᵛ
+🔲	**FL-XA30 Adapter**										[restock-adapter-1875-25-1]	
+		
+--	_GP-004 Grip Pad_										[sGripPad]
 
-[restock-adapter-skeletal-25-375-1]
+--	_GP-036 Grip Pad_										[mGripPad]
 
-✔️[structuralPanel1]ᵛ
+--	_GP-156 Grip Pad_										[lGripPad]
 
-✔️[structuralPanel2]ᵛ
+--	_GPS-025 Grip Strip_									[sGripStrip]
 
-✔️[structuralIBeam2]ᵛ
+--	_GPS-156 Grip Strip_									[lGripStrip]
 
-✔️[structuralIBeam3]ᵛ
+🔲	**Kerbodyne ADTP-2-3A**									[restock-adapter-hollow-25-375-1]
 
-✔️[structuralIBeam1]ᵛ
+🔲	**Kerbodyne SKLE-2-3**									[restock-adapter-skeletal-25-375-1]
 
-✔️[trussAdapter]
+✔️	**M-1x1 Structural Panel**								[structuralPanel1]
 
-✔️[restock-truss-hub-1]
+✔️	**M-2x2 Sturctural Panel**								[structuralPanel2]
 
-✔️[trussPiece1x]ᵛ
+✔️	**M-Beam 200 I-Beam**									[structuralIBeam2]
 
-✔️[trussPiece3x]ᵛ
+✔️	**M-Beam 200 I-Beam Pocket Edition**					[structuralIBeam3]
 
-✔️[restock-truss-3]ᵛ
+✔️	**M-Beam 650 I-Beam**									[structuralIBeam1]
 
-✔️[restock-truss-adapter-0625-1]
+--	_Mk3 Engine Mount_									[adapterEngines]
 
-✔️[strutOcto]
+✔️	**Modular Girder Adapter**								[trussAdapter]
 
-[largeAdapter]ᵛ
+🔲	**Modular Girder Hub**									[restock-truss-hub-1]
 
-[largeAdapter2]ᵛ
+✔️	**Modular Girder Segment**								[trussPiece1x]
 
-[stationHub]
+✔️	**Modular Girder Segment XL**							[trussPiece3x]
 
-[Triangle0]ᵛ
+🔲	**Modular Girder Segment XXL**							[restock-truss-3]
 
-[Triangle1]ᵛ
+🔲	**Modular Girder Small Adapter**						[restock-truss-adapter-0625-1]
 
-[Triangle1p5]ᵛ
+🔲	**Octogonal Strut**										[strutOcto]
 
-[Triangle2]ᵛ
+🔲	**Rockomax Brand Adapter**								[largeAdapter]
 
-[Panel0]ᵛ
+🔲	**Rockomax Brand Adapter 02**							[largeAdapter2]
 
-[Panel1]ᵛ
+🔲	**Rockomax HubMax Multi-Point Connector**				[stationHub]
 
-[Panel1p5]ᵛ
+??	_Small Hardpoint_										[smallHardpoint]
 
-[Panel2]ᵛ
+🔲	**SP-R06 Structural Panel**								[Triangle0]
 
-[EquiTriangle0]ᵛ
+🔲	**SP-R12 Structural Panel**								[Triangle1]
 
-[EquiTriangle1]ᵛ
+🔲	**SP-R18 Structural Panel**								[Triangle1p5]
 
-[EquiTriangle1p5]ᵛ
+🔲	**SP-R25 Structural Panel**							[Triangle2]
 
-[EquiTriangle2]ᵛ
+🔲	**SP-S06 Structural Panel**								[Panel0]
 
-✔️[Tube1]ᵛ
+🔲	**SP-S12 Structural Panel**								[Panel1]
 
-✔️[Tube1p5]ᵛ
+🔲	**SP-S18 Structural Panel**								[Panel1p5]
 
-✔️[Tube2]ᵛ
+🔲	**SP-S25 Structural Panel**								[Panel2]
 
-✔️[Tube3]ᵛ
+🔲	**SP-T06 Structural Panel**							[EquiTriangle0]
 
-✔️[Tube4]ᵛ
+🔲	**SP-T12 Structural Panel**								[EquiTriangle1]
 
-✔️[structuralMiniNode]
+🔲	**SP-T18 Structural Panel**								[EquiTriangle1p5]
 
-[launchClamp1]
+🔲	**SP-T25 Structural Panel**								[EquiTriangle2]
 
-[stackTriCoupler_v2]ᵛ
+--  	_Structural Fuselage_									[Mk1FuselageStructural]
 
-[stackBiCoupler_v2]ᵛ
+??	_Structural Pylon_									[structuralPylon]
 
-[adapterLargeSmallBi]ᵛ
+✔️	**T-12 Structural Tube**								[Tube1]
 
-[stackQuadCoupler]ᵛ
+✔️	**T-18 Structural Tube**								[Tube1p5]
 
-[adapterLargeSmallTri]ᵛ
+✔️	**T-25 Structural Tube**								[Tube2]
 
-[adapterLargeSmallQuad]ᵛ
+✔️	**T-37 Structural Tube**								[Tube3]
+
+✔️	**T-50 Structural Tube**								[Tube4]
+
+✔️	**The Not-Rockomax Micronode**							[structuralMiniNode]
+
+🔲    **TT18-A Launch Stability Enhancer**					[launchClamp1]
+
+🔲	**TVR-1180C Mk1 Stack Tri-Coupler**						[stackTriCoupler_v2]
+
+🔲	**TVR-200 Stack Bi-Coupler**							[stackBiCoupler_v2]
+
+🔲	**TVR-200L Stack Bi-Adapter**							[adapterLargeSmallBi]
+
+🔲	**TVR-2160C Mk2 Stack Quad-Coupler**					[stackQuadCoupler]
+
+🔲	**TVR-300L Stack Tri-Adapter**							[adapterLargeSmallTri]
+
+🔲	**TVR-400L Stack Quad-Adapter**							[adapterLargeSmallQuad]
+
 </details>
 <details>
-<summary>Coupling</summary>
+<summary>▌ C O U P L I N G ▐</summary>
 
 ### 4/25 [album](https://imgur.com/a/WeIMzri)
 
-✔️[dockingPort1]
+🔲‼	**Advanced Grabbing Unit**								[GrapplingDevice]
 
-✔️[Decoupler_2]ᵛ
+🔲‼	**Advanced Grabbing Unit Jr.**							[smallClaw]
 
-✔️[EnginePlate2]ᵛ
+🔲	**Clamp-O-Tron Docking Port**							[dockingPort2]
 
-[GrapplingDevice]ᵛ
+🔲	**Clamp-O-Tron Docking Port 'Grande'**					[restock-docking-375-1]
 
-[smallClaw]ᵛ
+🔲	**Clamp-O-Tron Docking Port Jr.**						[dockingPort3]
 
-[dockingPort2]
+🔲	**Clamp-O-Tron Docking Port Sr.**						[dockingPortLarge]
 
-[restock-docking-375-1]
+✔️	**Clamp-O-Tron Shielded Docking Port**					[dockingPort1]
 
-[dockingPort3]
+🔲	**EP-12 Engine Plate**									[EnginePlate5]
 
-[EnginePlate5]ᵛ
+🔲	**EP-18 Engine Plate**									[EnginePlate1p5]
 
-[EnginePlate1p5]
+✔️*	**EP-25 Engine Plate**									[EnginePlate2]
 
-[EnginePlate3]ᵛ
+🔲	**EP-37 Engine Plate**									[EnginePlate3]
 
-[EnginePlate4]ᵛ
+🔲	**EP-50 Engine Plate**									[EnginePlate4]
 
-[radialDecoupler1-2]
+🔲	**Hydraulic Detachment Manifold**						[radialDecoupler1-2]
 
-[InflatableAirlock]ᵛ
+❓	Inflatable Airlock									[InflatableAirlock]
 
-[dockingPortLateral]
+🔲	**Inline Clamp-O-Tron**									[dockingPortLateral]
 
-[mk2DockingPort]
+🔲	**MK2 Clamp-O-Tron**									[mk2DockingPort]
 
-[Size1p5_Strut_Decoupler]ᵛ
+🔲	**Size 1.5 Decoupler**									[Size1p5_Strut_Decoupler]
 
-[Decoupler_0]ᵛ
+🔲	**TD-06 Decoupler**						 				[Decoupler_0]
 
-✔️[Decoupler_1]ᵛ
+✔️	**TD-12 Decoupler**						 				[Decoupler_1]
 
-[Decoupler_1p5]ᵛ
+🔲	**TD-18 Decoupler**			 			 			[Decoupler_1p5]
 
-[Decoupler_3]ᵛ
+✔️	**TD-25 Decoupler**						 				[Decoupler_2]
 
-[Separator_4]ᵛ
+🔲	**TD-37 Decoupler**										[Decoupler_3]
 
-[restock-decoupler-radial-tiny-1]
+🔲	**TD-50 Decoupler**										[Decoupler_4]
 
-[radialDecoupler]
+🔲	**TS-06 Stack Separator**								[Separator_0]
 
-[radialDecoupler2]
+🔲	**TS-12 Stack Separator**								[Separator_1]
+
+🔲	**TS-18 Stack Separator**								[Separator_1p5]
+
+🔲	**TS-25 Stack Separator**								[Separator_2]
+
+🔲	**TS-37 Stack Separator**								[Separator_3]
+
+🔲	**TS-50 Stack Separator**								[Separator_4]
+
+🔲	**TT-14 Radial Decoupler**								[restock-decoupler-radial-tiny-1]
+
+🔲	**TT-38K Radial Decoupler**								[radialDecoupler]
+
+🔲	**TT-70 Radial Decoupler**								[radialDecoupler2]
+
 </details>
 <details>
-<summary>▌CARGO▐</summary>
+<summary>▌ P A Y L O A D ▐</summary>
+
+### 0/12
+
+
+🔲	**AE-FF0 Airstream Protective Shell**					[restock-fairing-base-0625-1]
+
+🔲	**AE-FF1 Airstream Protective Shell**					[fairingSize1]
+
+🔲	**AE-FF1.5 Airstream Protective Shell**					[fairingSize1p5]
+
+🔲	**AE-FF2 Airstream Protective Shell**					[fairingSize2]
+
+🔲	**AE-FF3 Airstream Protective Shell**					[fairingSize3]
+
+🔲	**AE-FF5 Airstream Protective Shell**					[fairingSize4]
+
+--	_Mk2 Cargo Bay CRG-04_								[mk2CargoBayS]
+
+--	_Mk2 Cargo Bay CRG-08_								[mk2CargoBayL]
+
+--	_Mk3 Cargo Bay CRG-100_								[mk3CargoBayL]
+
+--	_Mk3 Cargo Bay CRG-25_								[mk3CargoBayS]
+
+--	_Mk3 Cargo Bay CRG-50_								[mk3CargoBayM]
+
+--	_Mk3 Cargo Ramp_										[mk3CargoRamp]
+
+🔲	**Service Bay (1.25m)**									[ServiceBay_125_v2]
+
+🔲	**Service Bay (1.875m)**								[restock-service-bay-1875-1]
+
+🔲	**Service Bay (2.5m)**									[ServiceBay_250_v2]
+
+🔲	**SM-18 Service Module**								[ServiceModule18]
+
+🔲	**SM-25 Service Module**								[ServiceModule25]
+
+🔲	**SM-6A Service Module**								[Size1to0ServiceModule]
+
+
+</details>
+<details>
+<summary>▌ C A R G O ▐</summary>
 
 ### 0/4
 
@@ -475,11 +614,11 @@ PLEASE NOTE: This Wiki has outgrown the picture albums, they are obsolete and on
 
 </details>
 <details>
-<summary>▌AERO▐</summary>
+<summary>▌ A E R O ▐</summary>
 
 ### 1/13 
 
---	_A.I.R.B.R.A.K.E.S. _									[airbrake1]
+--	_A.I.R.B.R.A.K.E.S._									[airbrake1]
 
 --	_Adjustable Ramp Intake_								[ramAirIntake]
 
@@ -616,7 +755,7 @@ PLEASE NOTE: This Wiki has outgrown the picture albums, they are obsolete and on
 
 </details>
 <details>
-<summary>▌GROUND▐</summary>
+<summary>▌ G R O U N D ▐</summary>
 
 ### 0/7
 
@@ -652,7 +791,7 @@ PLEASE NOTE: This Wiki has outgrown the picture albums, they are obsolete and on
 
 </details>
 <details>
-<summary>▌THERMAL▐</summary>
+<summary>▌ T H E R M A L ▐</summary>
 
 ### 1/11
 
@@ -682,7 +821,7 @@ PLEASE NOTE: This Wiki has outgrown the picture albums, they are obsolete and on
 
 </details>
 <details>
-<summary>▌ELECTRICAL▐</summary>
+<summary>▌ E L E C T R I C A L ▐</summary>
 
 ### 7/21
 
@@ -732,7 +871,7 @@ PLEASE NOTE: This Wiki has outgrown the picture albums, they are obsolete and on
 
 </details>
 <details>
-<summary>▌COMMUNICATION▐</summary>
+<summary>▌ C O M M U N I C A T I O N ▐</summary>
 
 ### 2/13
 
@@ -761,7 +900,7 @@ PLEASE NOTE: This Wiki has outgrown the picture albums, they are obsolete and on
 🔲	**RA-2 Relay Antenna**	[RelayAntenna5]
 </details>
 <details>
-<summary>▌SCIENCE▐</summary>
+<summary>▌ S C I E N C E ▐</summary>
 
 ### 14/19
 ✔️	**2HOT Thermometer**			[sensorThermometer]
@@ -806,7 +945,7 @@ PLEASE NOTE: This Wiki has outgrown the picture albums, they are obsolete and on
 
 </details>
 <details>
-<summary>▌UTILITY▐</summary>
+<summary>▌ U T I L I T Y ▐</summary>
 
 ### 1/23 
 
