@@ -1,5 +1,5 @@
 ![image](https://github.com/user-attachments/assets/40c542ef-8baa-40dd-97ef-0c73e91bdf65)
-# Parts Completed: 89/332 [26.8%]
+# Parts Completed: 94/332 [26.8%]
 
 # WE ARE MISSING 5M TANKS
 
@@ -80,7 +80,7 @@ This wiki is in a state of construction and should be finished soon.
 <details>
 <summary>▌F U E L _ T A N K ▐</summary>
 
-### 13/59
+### 18/59
 
 --	_2.5m to MK2 Adapter_									[adapterSize2-Mk2]
 
@@ -131,10 +131,6 @@ This wiki is in a state of construction and should be finished soon.
 🔲	**FTE-1 Drain Valve**								[ReleaseValve]
 
 🔲	**FTX-2 External Fuel Duct**						[fuelLine]
-
-🔲	**Jumbo Holding Tank**									[restock-oretank-375-1]
-
-🔲	**Medium Holding Tank**									[restock-oretank-1875-1]
 
 --	_Mk0 Liquid Fuel Fuselage_							[miniFuselage]
 
@@ -206,8 +202,6 @@ This wiki is in a state of construction and should be finished soon.
 
 🔲	**R-4 'Dumpling' External Tank**						[externalTankRound]
 
-🔲	**Radial Holding Tank**									[RadialOreTank]
-
 ✔️	**Rockomax Jumbo-64 Fuel Tank**							[Rockomax64_BW]
 
 ✔️	**Rockomax X200-16 Fuel Tank**							[Rockomax16_BW]
@@ -218,7 +212,15 @@ This wiki is in a state of construction and should be finished soon.
 
 ✔️	**Rockomax Jumbo-64 Fuel Tank**							[Rockomax8BW]
 
+✔️	**Radial Holding Tank**									[RadialOreTank]
+
 ✔️	**Small Holding Tank**									[SmallTank]
+
+✔️	**Large Holding Tank**									[LargeTank]
+
+✔️	**Jumbo Holding Tank**									[restock-oretank-375-1]
+
+✔️	**Medium Holding Tank**									[restock-oretank-1875-1]
 
 🔲	**Stratus-V Cylinrified Monopropellant Tank**			[rcsTankRadialLong]
 
