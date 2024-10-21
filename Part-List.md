@@ -1,5 +1,5 @@
 ![image](https://github.com/user-attachments/assets/40c542ef-8baa-40dd-97ef-0c73e91bdf65)
-# Parts Completed: 89/332 [25.9%]
+# Parts Completed: 89/332 [26.8%]
 
 # WE ARE MISSING 5M TANKS
 
