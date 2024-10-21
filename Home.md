@@ -2,7 +2,7 @@
 
 # Album:
 
-## [Parts Completed: 82/332 [24.6%]](https://github.com/likeproblem/RestockRecolour/wiki/Part-List)
+## [Parts Completed: 86/332 [25.9%]](https://github.com/likeproblem/RestockRecolour/wiki/Part-List)
 
 <details>
 <summary>▌C O M M A N D▐</summary>
