@@ -1,5 +1,5 @@
 ![image](https://github.com/user-attachments/assets/40c542ef-8baa-40dd-97ef-0c73e91bdf65)
-# Parts Completed: 86/332 [25.9%]
+# Parts Completed: 89/332 [25.9%]
 
 # WE ARE MISSING 5M TANKS
 
@@ -364,13 +364,13 @@ This wiki is in a state of construction and should be finished soon.
 <details>
 <summary>▌ S T R U C T U R A L ▐</summary>
 
-### 19/50
+### 22/50
 
-🔲	**BZ-26 Radial Attachment Point Jr.**					[restock-node-625-1]
+✔️	**BZ-26 Radial Attachment Point Jr.**					[restock-node-625-1]
 
-🔲	**BZ-52 Radial Attachment Point**						[stackPoint1]
+✔️	**BZ-52 Radial Attachment Point**						[stackPoint1]
 
-🔲	**BZ-78 Radial Attachment Point**						[restock-node-1875-1]
+✔️	**BZ-78 Radial Attachment Point**						[restock-node-1875-1]
 
 ✔️	**Cubic Octogonal Strut**								[strutCube]
 
