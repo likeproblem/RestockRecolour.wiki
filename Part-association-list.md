@@ -10,12 +10,13 @@
 
 # **Spartwo**
 
-* Experimenal Storage Units
+* Experimenal Storage Units [Unpushed]
 * Scanners
-* Sentinel
-* Radial Attachment Points
+* Sentinel [Unpushed]
+* Radial Attachment Points [Unpushed]
 * Fuel Cells
 * Monoprop fuel cell
 * Magnometer Boom
 * Decouplers and Plates
+* Ore Tanks [Unpushed]
 * Restock cockpits but with painted glass variations
