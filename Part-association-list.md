@@ -12,7 +12,6 @@
 
 # **Spartwo**
 
-* Sentinel [Unpushed]
 * Fuel Cells
 * Monoprop fuel cell
 * Magnometer Boom
