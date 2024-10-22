@@ -907,7 +907,7 @@ This wiki is in a state of construction and should be finished soon.
 <details>
 <summary>▌ S C I E N C E ▐</summary>
 
-### 13/19
+### 16/19
 
 ✔️	**2HOT Thermometer**			[sensorThermometer]
 
