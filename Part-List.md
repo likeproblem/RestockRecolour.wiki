@@ -1,7 +1,7 @@
 ![image](https://github.com/user-attachments/assets/40c542ef-8baa-40dd-97ef-0c73e91bdf65)
 # Parts Completed: 100/333 [28.3%]
 
-# Missing: cupola,Size4_Tank_01,Size4_Tank_02,Size4_Tank_03,Size4_Tank_04
+# Missing: Size4_Tank_01,Size4_Tank_02,Size4_Tank_03,Size4_Tank_04
 
 This Wiki details the parts which RestockRecolour will be working with.  Because of the complicated nature of this mod, this list consists of **ALL** parts that would appear if a user were to install Kerbal Space Program, its expansions, Breaking Ground and Making History, and the mods Restock and Restock+.  The parts which are specifically affected by Restock/Restock+ are indicated with **BOLD PART NAMES**, while parts that Restock/Restock+ does not affect (aside from possibly adding depthmasks) are indicated with _italics_
 
