@@ -1,5 +1,5 @@
 ![image](https://github.com/user-attachments/assets/40c542ef-8baa-40dd-97ef-0c73e91bdf65)
-# Parts Completed: 94/332 [28.3%]
+# Parts Completed: 96/332 [28.3%]
 
 # WE ARE MISSING 5M TANKS
 
@@ -915,9 +915,9 @@ This wiki is in a state of construction and should be finished soon.
 
 ✔️	**Double-C Seismic Accelerometer**			[sensorAccelerometer]
 
-🔲	**Experimental Return Unit**			[restock-sciencebox-stack-1]
+✔️	**Experimental Return Unit**			[restock-sciencebox-stack-1]
 
-🔲	**Experiment Storage Unit**			[ScienceBox]
+✔️	**Experiment Storage Unit**			[ScienceBox]
 
 ✔️	**GRAVMAX Negative Gravioli Detector**			[sensorGravimeter]
 
