@@ -1,5 +1,5 @@
 ![image](https://github.com/user-attachments/assets/40c542ef-8baa-40dd-97ef-0c73e91bdf65)
-# Parts Completed: 96/332 [28.3%]
+# Parts Completed: 100/333 [28.3%]
 
 # Missing: cupola,Size4_Tank_01,Size4_Tank_02,Size4_Tank_03,Size4_Tank_04
 
@@ -13,7 +13,7 @@ This wiki is in a state of construction and should be finished soon.
 <details>
 <summary>▌C O M M A N D▐</summary>
 
-### 12/22
+### 13/23
 
 ✔️	**EAS-1 External Command Seat**							[seatExternalCmd]
 
@@ -32,6 +32,8 @@ This wiki is in a state of construction and should be finished soon.
 🔲	**MK1 Lander Can**									[landerCabinSmall]
 
 ✔️	**MK1-3 Command Pod**									[mk1-3pod]
+
+✔️	**Cupola**									[Cupola]
 
 --	_MK2 Cockpit_											[mk2Cockpit_Standard]
 
@@ -921,9 +923,9 @@ This wiki is in a state of construction and should be finished soon.
 
 ✔️	**GRAVMAX Negative Gravioli Detector**			[sensorGravimeter]
 
-🔲	**M4435 Narrow-Band Scanner**			[OrbitalScanner]
+✔️	**M4435 Narrow-Band Scanner**			[OrbitalScanner]
 
-🔲	**M700 Survey Scanner**			[SurveyScanner]
+✔️	**M700 Survey Scanner**			[SurveyScanner]
 
 🔲	**Magnetometer Boom**			[Magnetometer]
 
@@ -945,7 +947,7 @@ This wiki is in a state of construction and should be finished soon.
 
 ✔️	**SPRT Medium Scanning Arm**			[RobotArmScanner_S2]
 
-🔲	**Surface Scanning Module**			[SurfaceScanner]
+✔️	**Surface Scanning Module**			[SurfaceScanner]
 
 </details>
 <details>
