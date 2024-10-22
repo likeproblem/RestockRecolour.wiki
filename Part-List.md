@@ -1,5 +1,5 @@
 ![image](https://github.com/user-attachments/assets/40c542ef-8baa-40dd-97ef-0c73e91bdf65)
-# Parts Completed: 100/333 [30.0%]
+# Parts Completed: 101/333 [30.0%]
 
 # Missing: Size4_Tank_01,Size4_Tank_02,Size4_Tank_03,Size4_Tank_04
 
@@ -907,7 +907,7 @@ This wiki is in a state of construction and should be finished soon.
 <details>
 <summary>▌ S C I E N C E ▐</summary>
 
-### 16/19
+### 17/19
 
 ✔️	**2HOT Thermometer**			[sensorThermometer]
 
@@ -943,7 +943,7 @@ This wiki is in a state of construction and should be finished soon.
 
 ✔️	**SC-9001R Radial Science Jr**			[restock-materialbay-radial-1]
 
-🔲	**SENTINEL Infared Telescope**			[InfraredTelescope]
+✔️	**SENTINEL Infared Telescope**			[InfraredTelescope]
 
 ✔️	**SPRT Medium Scanning Arm**			[RobotArmScanner_S2]
 
