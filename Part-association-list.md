@@ -10,7 +10,6 @@
 
 # **Spartwo**
 
-* Scanners [Unpushed]
 * Sentinel [Unpushed]
 * Fuel Cells
 * Monoprop fuel cell
