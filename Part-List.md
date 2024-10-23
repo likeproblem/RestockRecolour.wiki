@@ -1,5 +1,5 @@
 ![image](https://github.com/user-attachments/assets/40c542ef-8baa-40dd-97ef-0c73e91bdf65)
-# Parts Completed: 103/326 [31.5%]
+# Parts Completed: 117/326 [31.5%]
 
 This Wiki details the parts which RestockRecolour will be working with.  Because of the complicated nature of this mod, this list consists of **ALL** parts that would appear if a user were to install Kerbal Space Program, its expansions, Breaking Ground and Making History, and the mods Restock and Restock+.  The parts which are specifically affected by Restock/Restock+ are indicated with **BOLD PART NAMES**, while parts that Restock/Restock+ does not affect (aside from possibly adding depthmasks) are indicated with _italics_
 
@@ -392,7 +392,7 @@ ________________________________________________________________________________
 <details>
 <summary>▌ S T R U C T U R A L ▐</summary>
 
-### 22/39
+### 36/39
 
 ✔️	**BZ-26 Radial Attachment Point Jr.**					[restock-node-625-1]
 
@@ -458,35 +458,35 @@ ________________________________________________________________________________
 
 🔲	**Rockomax HubMax Multi-Point Connector**				[stationHub]
 
-⬜	_Small Hardpoint_										[smallHardpoint]
+✔️	_Small Hardpoint_										[smallHardpoint]
 
-❓	**SP-R06 Structural Panel**								[Triangle0]
+✔️	**SP-R06 Structural Panel**								[Triangle0]
 
-❓	**SP-R12 Structural Panel**								[Triangle1]
+✔️	**SP-R12 Structural Panel**								[Triangle1]
 
-❓	**SP-R18 Structural Panel**								[Triangle1p5]
+✔️	**SP-R18 Structural Panel**								[Triangle1p5]
 
-❓	**SP-R25 Structural Panel**							[Triangle2]
+✔️	**SP-R25 Structural Panel**							[Triangle2]
 
-❓	**SP-S06 Structural Panel**								[Panel0]
+✔️	**SP-S06 Structural Panel**								[Panel0]
 
-❓	**SP-S12 Structural Panel**								[Panel1]
+✔️	**SP-S12 Structural Panel**								[Panel1]
 
-❓	**SP-S18 Structural Panel**								[Panel1p5]
+✔️	**SP-S18 Structural Panel**								[Panel1p5]
 
-❓	**SP-S25 Structural Panel**								[Panel2]
+✔️	**SP-S25 Structural Panel**								[Panel2]
 
-❓	**SP-T06 Structural Panel**							[EquiTriangle0]
+✔️	**SP-T06 Structural Panel**							[EquiTriangle0]
 
-❓	**SP-T12 Structural Panel**								[EquiTriangle1]
+✔️	**SP-T12 Structural Panel**								[EquiTriangle1]
 
-❓	**SP-T18 Structural Panel**								[EquiTriangle1p5]
+✔️	**SP-T18 Structural Panel**								[EquiTriangle1p5]
 
-❓	**SP-T25 Structural Panel**								[EquiTriangle2]
+✔️	**SP-T25 Structural Panel**								[EquiTriangle2]
 
 --  	_Structural Fuselage_									[Mk1FuselageStructural]
 
-⬜	_Structural Pylon_									[structuralPylon]
+✔️	_Structural Pylon_									[structuralPylon]
 
 ✔️	**T-12 Structural Tube**								[Tube1]
 
