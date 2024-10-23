@@ -18,7 +18,7 @@ ________________________________________________________________________________
 * 🔲❗ Restock/Restock+ Part without a recolor that will need **!MODULE[KSPTextureSwitch],* {}**
 ____________________________________________________________________________________
 
-* ▬  Stock/MH/BG Part that has working TURD configs compatible with TU_Restock
+* --  Stock/MH/BG Part that has working TURD configs compatible with TU_Restock
 
 * ❓  Stock/MH/BG Part that has broken TURD configs, some incompatibility with TU_Restock
 
@@ -44,11 +44,11 @@ ________________________________________________________________________________
 
 ✔️	**KV-3 "Pomegranate" Reentry Module**					[kv3Pod]
 
-▬	_MK1 Cockpit_											[Mark1Cockpit]
+--	_MK1 Cockpit_											[Mark1Cockpit]
 
 ✔️	**MK1 Command Pod**									[mk1pod_v2]
 
-▬	_MK1 Inline Cockpit_									[Mark2Cockpit]
+--	_MK1 Inline Cockpit_									[Mark2Cockpit]
 
 🔲	**MK1 Lander Can**									[landerCabinSmall]
 
@@ -56,21 +56,21 @@ ________________________________________________________________________________
 
 ✔️	**Cupola**									[cupola]
 
-▬	_MK2 Cockpit_											[mk2Cockpit_Standard]
+--	_MK2 Cockpit_											[mk2Cockpit_Standard]
 
 🔲	**MK2 Command Pod**										[Mk2Pod]
 
-▬	_MK2 Drone Core_										[mk2DroneCore]
+--	_MK2 Drone Core_										[mk2DroneCore]
 		
-▬	_MK2 Inline Cockpit_									[mk2Cockpit_Inline]
+--	_MK2 Inline Cockpit_									[mk2Cockpit_Inline]
 	
 🔲	**MK2 Lander Can**										[mk2LanderCabin_v2]
 
-▬	_MK3 Cockpit_											[mk3Cockpit_Shuttle]	
+--	_MK3 Cockpit_											[mk3Cockpit_Shuttle]	
 
-▬	_MPO Probe_											[MpoProbe]
+--	_MPO Probe_											[MpoProbe]
 
-▬	_MTM Stage_											[MtmStage]
+--	_MTM Stage_											[MtmStage]
 	
 ⬜	_Munar Excursion Module (M.E.M.)_						[MEMLander]
 		
@@ -105,7 +105,7 @@ ________________________________________________________________________________
 
 ### 22/55
 
-▬	_2.5m to MK2 Adapter_									[adapterSize2-Mk2]
+--	_2.5m to MK2 Adapter_									[adapterSize2-Mk2]
 
 ❓	_C7 Brand Adapter- 2.5m to 1.5m_						[adapterSize2-Size1]
 
@@ -167,47 +167,47 @@ ________________________________________________________________________________
 
 🔲	**Medium Holding Tank**									[restock-oretank-1875-1]
 
-▬	_Mk0 Liquid Fuel Fuselage_							[miniFuselage]
+--	_Mk0 Liquid Fuel Fuselage_							[miniFuselage]
 
-▬	_Mk1 Liquid Fuel Fuselage_							[MK1Fuselage]
+--	_Mk1 Liquid Fuel Fuselage_							[MK1Fuselage]
 
-▬	_Mk2 Bicoupler_									[mk2_1m_Bicoupler]
+--	_Mk2 Bicoupler_									[mk2_1m_Bicoupler]
 	
-▬	_Mk2 Liquid Fuel Fuselage_							[mk2Fuselage]
+--	_Mk2 Liquid Fuel Fuselage_							[mk2Fuselage]
 
-▬	_Mk2 Liquid Fuel Fuselage Short_						[mk2FuselageShortLiquid]
+--	_Mk2 Liquid Fuel Fuselage Short_						[mk2FuselageShortLiquid]
 
-▬	_Mk2 Monopropellant Tank_								[mk2FuselageShortMono]
+--	_Mk2 Monopropellant Tank_								[mk2FuselageShortMono]
 
-▬	_Mk2 Rocket Fuel Fuselage_							[mk2FuselageLongLFO]
+--	_Mk2 Rocket Fuel Fuselage_							[mk2FuselageLongLFO]
 
-▬	_Mk2 Rocket Fuel Fuselage Short_						[mk2FuselageShortLFO]
+--	_Mk2 Rocket Fuel Fuselage Short_						[mk2FuselageShortLFO]
 
-▬	_Mk2 to 1.5m Adapter_									[mk2SpacePlaneAdapter]
+--	_Mk2 to 1.5m Adapter_									[mk2SpacePlaneAdapter]
 
-▬	_Mk3 Liquid Fuel Fuselage_							[mk3FuselageLF_50]
+--	_Mk3 Liquid Fuel Fuselage_							[mk3FuselageLF_50]
 
-▬	_Mk3 Liquid Fuel Fuselage Long_						[mk3FuselageLF_100]
+--	_Mk3 Liquid Fuel Fuselage Long_						[mk3FuselageLF_100]
 
-▬	_Mk3 Liquid Fuel Fuselage Short_						[mk3FuselageLF_25]
+--	_Mk3 Liquid Fuel Fuselage Short_						[mk3FuselageLF_25]
 
-▬	_Mk3 Monopropellant Tank_								[mk3FuselageMONO]
+--	_Mk3 Monopropellant Tank_								[mk3FuselageMONO]
 
-▬	_Mk3 Rocket Fuel Fuselage_							[mk3FuselageLFO_50]
+--	_Mk3 Rocket Fuel Fuselage_							[mk3FuselageLFO_50]
 
-▬	_Mk3 Rocket Fuel Fuselage Long_						[mk3FuselageLFO_100]
+--	_Mk3 Rocket Fuel Fuselage Long_						[mk3FuselageLFO_100]
 
-▬	_Mk3 Rocket Fuel Fuselage Short_						[mk3FuselageLFO_25]
+--	_Mk3 Rocket Fuel Fuselage Short_						[mk3FuselageLFO_25]
 
-▬	_Mk3 to 2.5m Adapter_									[adapterMk3-Size2]
+--	_Mk3 to 2.5m Adapter_									[adapterMk3-Size2]
 
-▬	_Mk3 to 2.5m Adapter Slanted_							[adapterMk3-Size2Slant]	
+--	_Mk3 to 2.5m Adapter Slanted_							[adapterMk3-Size2Slant]	
 
-▬	_Mk3 to 3.75m Adapter_								[adapterSize3-Mk3]
+--	_Mk3 to 3.75m Adapter_								[adapterSize3-Mk3]
 
-▬	_Mk3 to Mk2 Adapter_									[adapterMk3-Mk2]
+--	_Mk3 to Mk2 Adapter_									[adapterMk3-Mk2]
 
-▬	_NCS Adapter_										[noseConeAdapter]
+--	_NCS Adapter_										[noseConeAdapter]
 
 ✔️	**Oscar-A Liquid Fuel Tank**							[restock-fuel-tank-0625-5]
 
@@ -283,13 +283,13 @@ ________________________________________________________________________________
 
 🔲	**IX-6315 "Dawn" Electric Propulsion System**			[ionEngine]
 
-▬	_J-20 "Juno" Basic Jet Engine_						[miniJetEngine]	
+--	_J-20 "Juno" Basic Jet Engine_						[miniJetEngine]	
 
-▬	_J-33 Wheesley Turbofan Engine_						[JetEngine]
+--	_J-33 Wheesley Turbofan Engine_						[JetEngine]
 
-▬	_J-404 "Panther" Afterburning Turbofan_				[turboJet]
+--	_J-404 "Panther" Afterburning Turbofan_				[turboJet]
 
-▬	_J-90 "Goliath" Turbofan Engine_						[turboFanSize2]	
+--	_J-90 "Goliath" Turbofan Engine_						[turboFanSize2]	
 
 🔲	**J-X4 "Whiplash" Turbo Ramjet Engine**					[turboFanEngine]
 
@@ -375,7 +375,7 @@ ________________________________________________________________________________
 
 ✔️	**Advanced Reaction Wheel Module, Large**				[asasmodule1-2]
 
-▬	_CH-J3 Fly-By-Wire Avionics Hub_						[avionicsNoseCone]
+--	_CH-J3 Fly-By-Wire Avionics Hub_						[avionicsNoseCone]
 
 ✔️	**Medium Reaction Wheel Assembly**						[restock-reactionwheel-1875-1]
 
@@ -421,15 +421,15 @@ ________________________________________________________________________________
 
 🔲	**FL-XA30 Adapter**										[restock-adapter-1875-25-1]	
 		
-▬	_GP-004 Grip Pad_										[sGripPad]
+--	_GP-004 Grip Pad_										[sGripPad]
 
-▬	_GP-036 Grip Pad_										[mGripPad]
+--	_GP-036 Grip Pad_										[mGripPad]
 
-▬	_GP-156 Grip Pad_										[lGripPad]
+--	_GP-156 Grip Pad_										[lGripPad]
 
-▬	_GPS-025 Grip Strip_									[sGripStrip]
+--	_GPS-025 Grip Strip_									[sGripStrip]
 
-▬	_GPS-156 Grip Strip_									[lGripStrip]
+--	_GPS-156 Grip Strip_									[lGripStrip]
 
 🔲	**Kerbodyne ADTP-2-3A**									[restock-adapter-hollow-25-375-1]
 
@@ -445,7 +445,7 @@ ________________________________________________________________________________
 
 ✔️	**M-Beam 650 I-Beam**									[structuralIBeam1]
 
-▬	_Mk3 Engine Mount_									[adapterEngines]
+--	_Mk3 Engine Mount_									[adapterEngines]
 
 ✔️	**Modular Girder Adapter**								[trussAdapter]
 
@@ -493,7 +493,7 @@ ________________________________________________________________________________
 
 ✔️	**SP-T25 Structural Panel**								[EquiTriangle2]
 
-▬  	_Structural Fuselage_									[Mk1FuselageStructural]
+-- 	_Structural Fuselage_									[Mk1FuselageStructural]
 
 ✔️	_Structural Pylon_									[structuralPylon]
 
@@ -817,15 +817,15 @@ ________________________________________________________________________________
 
 🔲	**RoveMax M1-F Rover Wheel**							[roverWheelM1-F]
 
-🔲!	**RoveMax Model M1**									[roverWheel1]
+🔲❗️	**RoveMax Model M1**									[roverWheel1]
 
-🔲!	**RoveMax Model S2**									[roverWheel2]
+🔲❗️	**RoveMax Model S2**									[roverWheel2]
 
 🔲 	**RoveMax Model S2-T**									[restock-wheel-1-T]
 
 ❓	_RoveMax Model XL3_									[restock-wheel-1-T]
 
-🔲!	**TR-2L Ruggedized Vehicular Wheel**					[wheelMed]
+🔲❗️	**TR-2L Ruggedized Vehicular Wheel**					[wheelMed]
 
 </details>
 <details>
