@@ -525,9 +525,9 @@ ________________________________________________________________________________
 
 ### 4/31
 
-🔲‼	**Advanced Grabbing Unit**								[GrapplingDevice]
+🔲❗	**Advanced Grabbing Unit**								[GrapplingDevice]
 
-🔲‼	**Advanced Grabbing Unit Jr.**							[smallClaw]
+🔲❗	**Advanced Grabbing Unit Jr.**							[smallClaw]
 
 🔲	**Clamp-O-Tron Docking Port**							[dockingPort2]
 
