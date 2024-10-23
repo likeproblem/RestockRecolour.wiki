@@ -528,7 +528,7 @@ ________________________________________________________________________________
 <details>
 <summary>▌ C O U P L I N G ▐</summary>
 
-### 2/31
+### 14/31
 
 🔲❗	**Advanced Grabbing Unit**								[GrapplingDevice]
 
@@ -564,29 +564,29 @@ ________________________________________________________________________________
 
 🔲	**Size 1.5 Decoupler**									[Size1p5_Strut_Decoupler]
 
-🔲	**TD-06 Decoupler**						 				[Decoupler_0]
+✔️	**TD-06 Decoupler**						 				[Decoupler_0]
 
-🔲	**TD-12 Decoupler**						 				[Decoupler_1]
+✔️	**TD-12 Decoupler**						 				[Decoupler_1]
 
-🔲	**TD-18 Decoupler**			 			 			[Decoupler_1p5]
+✔️	**TD-18 Decoupler**			 			 			[Decoupler_1p5]
 
-🔲	**TD-25 Decoupler**						 				[Decoupler_2]
+✔️	**TD-25 Decoupler**						 				[Decoupler_2]
 
-🔲	**TD-37 Decoupler**										[Decoupler_3]
+✔️	**TD-37 Decoupler**										[Decoupler_3]
 
-🔲	**TD-50 Decoupler**										[Decoupler_4]
+✔️	**TD-50 Decoupler**										[Decoupler_4]
 
-🔲	**TS-06 Stack Separator**								[Separator_0]
+✔️	**TS-06 Stack Separator**								[Separator_0]
 
-🔲	**TS-12 Stack Separator**								[Separator_1]
+✔️	**TS-12 Stack Separator**								[Separator_1]
 
-🔲	**TS-18 Stack Separator**								[Separator_1p5]
+✔️	**TS-18 Stack Separator**								[Separator_1p5]
 
-🔲	**TS-25 Stack Separator**								[Separator_2]
+✔️	**TS-25 Stack Separator**								[Separator_2]
 
-🔲	**TS-37 Stack Separator**								[Separator_3]
+✔️	**TS-37 Stack Separator**								[Separator_3]
 
-🔲	**TS-50 Stack Separator**								[Separator_4]
+✔️	**TS-50 Stack Separator**								[Separator_4]
 
 🔲	**TT-14 Radial Decoupler**								[restock-decoupler-radial-tiny-1]
 
