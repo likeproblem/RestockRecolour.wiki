@@ -327,7 +327,7 @@ ________________________________________________________________________________
 
 🔲	**Mk-1H 'Torch' Liquid Fuel Engine**					[restock-engine-torch]
 
-❓	MK-55 "Thud" Liquid Fuel Engine						[radialLiquidEngine1-2]
+❓	_MK-55 "Thud" Liquid Fuel Engine_						[radialLiquidEngine1-2]
 
 🔲	**O-10 "Puff" MonoPropellant Fuel Engine**				[omsEngine]
 
