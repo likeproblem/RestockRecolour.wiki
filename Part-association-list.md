@@ -16,5 +16,5 @@
 * Fuel Cells
 * Monoprop fuel cell
 * Magnometer Boom
-* Decouplers and Plates
+* Engine Plates
 * Restock cockpits but with painted glass variations
