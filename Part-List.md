@@ -401,7 +401,7 @@ ________________________________________________________________________________
 <details>
 <summary>▌ S T R U C T U R A L ▐</summary>
 
-### 36/39
+### 36/51
 
 ✔️	**BZ-26 Radial Attachment Point Jr.**					[restock-node-625-1]
 
@@ -527,7 +527,7 @@ ________________________________________________________________________________
 <details>
 <summary>▌ C O U P L I N G ▐</summary>
 
-### 4/31
+### 2/31
 
 🔲❗	**Advanced Grabbing Unit**								[GrapplingDevice]
 
@@ -565,11 +565,11 @@ ________________________________________________________________________________
 
 🔲	**TD-06 Decoupler**						 				[Decoupler_0]
 
-✔️	**TD-12 Decoupler**						 				[Decoupler_1]
+🔲	**TD-12 Decoupler**						 				[Decoupler_1]
 
 🔲	**TD-18 Decoupler**			 			 			[Decoupler_1p5]
 
-✔️	**TD-25 Decoupler**						 				[Decoupler_2]
+🔲	**TD-25 Decoupler**						 				[Decoupler_2]
 
 🔲	**TD-37 Decoupler**										[Decoupler_3]
 
