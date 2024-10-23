@@ -15,7 +15,7 @@ ________________________________________________________________________________
 
 * ✔️❗  Restock/Restock+ Part with completed recolor that has some kind of variant issue that needs fixing 
 
-* 🔲❗ Restock/Restock+ Part without a recolor that will need **!MODULE[KSPTextureSwitch],* {}**
+* 🔲❗ Restock/Restock+ Part without a recolor that has false TURD recolour, will need **!MODULE[KSPTextureSwitch],* {}**
 ____________________________________________________________________________________
 
 * --  Stock/MH/BG Part that has working TURD configs compatible with TU_Restock
@@ -30,7 +30,7 @@ ________________________________________________________________________________
 
 * ✴️ Passed a 'Quality Control Check' to make sure everything works, looks clean, looks good, consistent and conforms to standards, has color balanced (_DiffuseNorm_) 
 
-* 🔄 Indicates a part which has **working** recolors that is entirely missing recolors for one or more of its variants.  Such parts _may_ call for the more complicated 'VariantSwitch'-style recolors.  These parts need more attention.
+* 🔄 Indicates a part which has **working** recolors that is entirely missing recolors for one or more of its variants.  Such parts _may_ call for the more complicated 'VariantSwitch'-style recolors or Spartwo's method.  These parts need more attention.
 _________________________________________________________________________________
 <details>
 <summary>▌C O M M A N D▐</summary>
