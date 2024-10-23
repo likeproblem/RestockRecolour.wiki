@@ -15,6 +15,7 @@
 
 * Fuel Cells
 * Monoprop fuel cell
+* Solar Panels
 * Magnometer Boom
 * Engine Plates
 * Restock cockpits but with painted glass variations
