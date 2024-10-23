@@ -6,7 +6,7 @@ This Wiki details the parts which RestockRecolour will be working with.  Because
 For the most part, _Stock/BG/MH Parts_ will have existing TURD configs, either from TheMan WithNoName (creator of TURD for stock) or OnlyLightMatters (the creator of the TURDs for the 2 expansions).  
 
 ▬NOTE▬ 
-This wiki is in a state of construction and should be finished soon.  The total number of parts and the parts completed numbers were both inaccurate and have been recently corrected.
+This wiki is still partially under construction, but is getting near to being completed.  There may still be some errors. 
 _________________________________________________________________________________
 **KEY**
 
