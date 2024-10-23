@@ -1,19 +1,17 @@
 ![image](https://github.com/user-attachments/assets/40c542ef-8baa-40dd-97ef-0c73e91bdf65)
-# Parts Completed: 101/333 [30.0%]
-
-# Missing: Size4_Tank_01,Size4_Tank_02,Size4_Tank_03,Size4_Tank_04
+# Parts Completed: 104/338 [30.7%]
 
 This Wiki details the parts which RestockRecolour will be working with.  Because of the complicated nature of this mod, this list consists of **ALL** parts that would appear if a user were to install Kerbal Space Program, its expansions, Breaking Ground and Making History, and the mods Restock and Restock+.  The parts which are specifically affected by Restock/Restock+ are indicated with **BOLD PART NAMES**, while parts that Restock/Restock+ does not affect (aside from possibly adding depthmasks) are indicated with _italics_
 
 For the most part, _Stock/BG/MH Parts_ will have existing TURD configs, either from TheMan WithNoName (creator of TURD for stock) or OnlyLightMatters (the creator of the TURDs for the 2 expansions).  
 
 ▬NOTE▬ 
-This wiki is in a state of construction and should be finished soon.
+This wiki is in a state of construction and should be finished soon.  The total number of parts and the parts completed numbers were both inaccurate and have been recently corrected.
 
 <details>
 <summary>▌C O M M A N D▐</summary>
 
-### 13/23
+### 12/22
 
 ✔️	**EAS-1 External Command Seat**							[seatExternalCmd]
 
@@ -82,7 +80,7 @@ This wiki is in a state of construction and should be finished soon.
 <details>
 <summary>▌F U E L _ T A N K ▐</summary>
 
-### 18/59
+### 22/53
 
 --	_2.5m to MK2 Adapter_									[adapterSize2-Mk2]
 
@@ -133,6 +131,14 @@ This wiki is in a state of construction and should be finished soon.
 🔲	**FTE-1 Drain Valve**								[ReleaseValve]
 
 🔲	**FTX-2 External Fuel Duct**						[fuelLine]
+
+✔️	**Kerbodyne S4-64 Fuel Tank**	[Size4_Tank_01]
+
+✔️	**Kerbodyne S4-128 Fuel Tank**	[Size4_Tank_02]
+
+✔️	**Kerbodyne S4-256 Fuel Tank**	[Size4_Tank_03]
+
+✔️	**Kerbodyne S4-512 Fuel Tank**	[Size4_Tank_04]
 
 --	_Mk0 Liquid Fuel Fuselage_							[miniFuselage]
 
@@ -336,7 +342,7 @@ This wiki is in a state of construction and should be finished soon.
 <details>
 <summary>▌ C O N T R O L ▐</summary>
 
-### 7/12
+### 6/12
 
 ✔️	**Advanced Inline Stabilizer**							[advSasModule]
 
@@ -368,7 +374,7 @@ This wiki is in a state of construction and should be finished soon.
 <details>
 <summary>▌ S T R U C T U R A L ▐</summary>
 
-### 22/50
+### 22/51
 
 ✔️	**BZ-26 Radial Attachment Point Jr.**					[restock-node-625-1]
 
@@ -494,7 +500,7 @@ This wiki is in a state of construction and should be finished soon.
 <details>
 <summary>▌ C O U P L I N G ▐</summary>
 
-### 4/25
+### 4/31
 
 🔲‼	**Advanced Grabbing Unit**								[GrapplingDevice]
 
@@ -607,15 +613,15 @@ This wiki is in a state of construction and should be finished soon.
 <details>
 <summary>▌ C A R G O ▐</summary>
 
-### 0/4
+### 4/4
 
-🔲	**SEQ-24 Cargo Storage Unit**			[CargoStorageUnit]
+✔️	**SEQ-24 Cargo Storage Unit**			[CargoStorageUnit]
  
-🔲	**SEQ-3 Cargo Storage Unit**			[smallCargoContainer]
+✔️	**SEQ-3 Cargo Storage Unit**			[smallCargoContainer]
 
-🔲	**SEQ-3C Conformal Storage Unit**		[cargoContainer]
+✔️	**SEQ-3C Conformal Storage Unit**		[cargoContainer]
 
-🔲	**SEQ-9 Cargo Storage Unit**			[ConformalStorageUnit]
+✔️	**SEQ-9 Cargo Storage Unit**			[ConformalStorageUnit]
 
 </details>
 <details>
@@ -762,7 +768,7 @@ This wiki is in a state of construction and should be finished soon.
 <details>
 <summary>▌ G R O U N D ▐</summary>
 
-### 0/7
+### 0/8
 
 🔲	**LT-05 Micro Landing Strut**							[miniLandingLeg]
 
@@ -798,7 +804,7 @@ This wiki is in a state of construction and should be finished soon.
 <details>
 <summary>▌ T H E R M A L ▐</summary>
 
-### 1/11
+### 1/12
 
 🔲	**Heat Shield (0.625m)**								[HeatShield0]
 
@@ -828,7 +834,7 @@ This wiki is in a state of construction and should be finished soon.
 <details>
 <summary>▌ E L E C T R I C A L ▐</summary>
 
-### 7/21
+### 7/22
 
 🔲 	**Fuel Cell**												[FuelCell]
 
@@ -878,7 +884,7 @@ This wiki is in a state of construction and should be finished soon.
 <details>
 <summary>▌ C O M M U N I C A T I O N ▐</summary>
 
-### 2/13
+### 2/12
 
 🔲	**Communotron 16**	[longAntenna]
 
@@ -907,7 +913,7 @@ This wiki is in a state of construction and should be finished soon.
 <details>
 <summary>▌ S C I E N C E ▐</summary>
 
-### 17/19
+### 18/20
 
 ✔️	**2HOT Thermometer**			[sensorThermometer]
 
