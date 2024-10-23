@@ -10,15 +10,20 @@ This wiki is still partially under construction, but is getting near to being co
 _________________________________________________________________________________
 **KEY**
 _________________________________________________________________________________
-🔲  Restock/Restock+ Part without a recolor
 
-✔️  Restock/Restock+ Part with completed recolor
+* 🔲  Restock/Restock+ Part without a recolor
 
---  Stock/MH/BG Part that has working TURD configs compatible with TU_Restock
+* ✔️  Restock/Restock+ Part with completed recolor
 
-❓  Stock/MH/BG Part that has broken TURD configs, some incompatibility with TU_Restock
+* ✔️❗  Restock/Restock+ Part with completed recolor that has some kind of variant issue that needs fixing 
 
-⬜ Stock/MH/BG Part that _NEVER_ had a TURD config in the first place
+____________________________________________________________________________________
+
+* --  Stock/MH/BG Part that has working TURD configs compatible with TU_Restock
+
+* ❓  Stock/MH/BG Part that has broken TURD configs, some incompatibility with TU_Restock
+
+* ⬜ Stock/MH/BG Part that _NEVER_ had a TURD config in the first place
 
 _________________________________________________________________________________
 <details>
