@@ -551,7 +551,7 @@ ________________________________________________________________________________
 
 🔲	**Hydraulic Detachment Manifold**						[radialDecoupler1-2]
 
-❓	Inflatable Airlock									[InflatableAirlock]
+❓	_Inflatable Airlock_									[InflatableAirlock]
 
 🔲	**Inline Clamp-O-Tron**									[dockingPortLateral]
 
