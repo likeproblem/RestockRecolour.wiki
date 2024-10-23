@@ -2,7 +2,7 @@
 
 # Album: _Coming Soon_
 
-This is going to become a gallery for the completed recolors.  The idea is that pictures of individual parts can be added as they are added as recolo(u)rs, to make things simpler for our system of multiple contributors.  Please note, as this is an open-development work-in-progress, this section will periodically fall behind the reality, but it will (once I've put some more work into it) give people an idea of what our recolored parts actually look like, and an idea of how far along in overall progress we are (at the time of this writing, over 100 parts!)
+This is going to become a gallery for the completed recolors.  The idea is that pictures of individual parts can be added as they are added as recolo(u)rs, to make things simpler for our system of multiple contributors.  Please note, as this is an open-development work-in-progress, this section will periodically fall behind the reality, but it will (once I've put some more work into it) give people an idea of what our recolored parts actually look like, and to give people a visual understanding of the magnitude of the work completed so far.
 
 ## [Parts Completed: 103/338 [30.5%]](https://github.com/likeproblem/RestockRecolour/wiki/Part-List)
 
