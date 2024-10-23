@@ -16,5 +16,8 @@
 * Part info in PAW
 * Restock
 * Restock+
-* (my mod)
 * TURD
+  * TU_Restock
+    * My optional whitelist/blacklist patches
+  * MH/BG
+  * TURD
