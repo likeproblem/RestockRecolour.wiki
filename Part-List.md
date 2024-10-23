@@ -24,7 +24,7 @@ ________________________________________________________________________________
 
 * ⬜ Stock/MH/BG Part that _NEVER_ had a TURD config in the first place
 
-* ✅  Stock/MH/BG Part that _had_ broken TURD configs, which were fixed.
+* ✅  Stock/MH/BG Part that _had_ broken TURD configs, which were fixed, & parts that never had a recolor config that now do.
 ____________________________________________________________________________________
 **ADDITIONAL INDICATORS**
 
