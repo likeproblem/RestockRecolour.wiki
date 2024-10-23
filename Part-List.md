@@ -44,7 +44,7 @@ ________________________________________________________________________________
 
 ✔️	**MK1-3 Command Pod**									[mk1-3pod]
 
-✔️	**Cupola**									[Cupola]
+✔️	**Cupola**									[cupola]
 
 --	_MK2 Cockpit_											[mk2Cockpit_Standard]
 
