@@ -8,6 +8,19 @@ For the most part, _Stock/BG/MH Parts_ will have existing TURD configs, either f
 ▬NOTE▬ 
 This wiki is in a state of construction and should be finished soon.  The total number of parts and the parts completed numbers were both inaccurate and have been recently corrected.
 
+**KEY**
+
+🔲  Restock/Restock+ Part without a recolor
+
+✔️  Restock/Restock+ Part with completed recolor
+
+--  Stock/MH/BG Part that has working TURD configs compatible with TU_Restock
+
+❓  Stock/MH/BG Part that has broken TURD configs, some incompatibility with TU_Restock
+
+⬜ Stock/MH/BG Part that _NEVER_ had a TURD config in the first place
+
+▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄
 <details>
 <summary>▌C O M M A N D▐</summary>
 
