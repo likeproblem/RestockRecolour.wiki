@@ -1,7 +1,7 @@
 # Override TURD's false coloring
 
 Use zzzzz_000_TU_Restock_000 instead of 000_TU_Restock_000, and zzzzz_999_TU_Restock_Recolour_000 for another one respectively, and add ```!MODULE[KSPTextureSwitch],* {}``` to Default file
-### Like this:
+## Like this:
 ```
 @PART[toroidalAerospike]:FOR[zzzzz_000_TU_Restock_000]:NEEDS[TexturesUnlimited&Restock]
 {
@@ -20,7 +20,7 @@ Copy the ```@MATERIAL {}```, remove ```@```, and add # to the start
 shader = TU/Metallic
 keyword = TU_RECOLOR
 ```
-### Like this:
+## Like this:
 ```
 @MATERIAL
     {
