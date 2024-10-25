@@ -562,7 +562,7 @@ ________________________________________________________________________________
 
 🔲	**MK2 Clamp-O-Tron**									[mk2DockingPort]
 
-🔲	**Size 1.5 Decoupler**									[Size1p5_Strut_Decoupler]
+🔲	**Size 1.5 Decoupler**									[Size1p5_Strut_Decoupler](What is this)
 
 ✔️	**TD-06 Decoupler**						 				[Decoupler_0]
 
@@ -588,11 +588,11 @@ ________________________________________________________________________________
 
 ✔️	**TS-50 Stack Separator**								[Separator_4]
 
-🔲	**TT-14 Radial Decoupler**								[restock-decoupler-radial-tiny-1]
+✔️	**TT-14 Radial Decoupler**								[restock-decoupler-radial-tiny-1]
 
-🔲	**TT-38K Radial Decoupler**								[radialDecoupler]
+✔️	**TT-38K Radial Decoupler**								[radialDecoupler]
 
-🔲	**TT-70 Radial Decoupler**								[radialDecoupler2]
+✔️	**TT-70 Radial Decoupler**								[radialDecoupler2]
 
 </details>
 <details>
