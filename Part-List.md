@@ -941,7 +941,7 @@ ________________________________________________________________________________
 <details>
 <summary>▌ S C I E N C E ▐</summary>
 
-### 18/20
+### 19/20
 
 ✔️	**2HOT Thermometer**			[sensorThermometer]
 
@@ -961,7 +961,7 @@ ________________________________________________________________________________
 
 ✔️	**M700 Survey Scanner**			[SurveyScanner]
 
-🔲	**Magnetometer Boom**			[Magnetometer]
+✔️	**Magnetometer Boom**			[Magnetometer]
 
 🔲	**Mobile Processing Lab MPL-LG-2**			[Large_Crewed_Lab]
 
