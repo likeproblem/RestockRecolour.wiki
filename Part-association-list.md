@@ -13,8 +13,6 @@
 
 # **Spartwo**
 
-* Fuel Cells
-* Monoprop fuel cell
 * Decouplers
 * Engine Plates
 * Restock cockpits but with painted glass variations
