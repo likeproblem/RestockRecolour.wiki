@@ -13,7 +13,6 @@
 
 # **Spartwo**
 
-* Radial Decouplers
 * Solar Panels
 * Engine Plates
 * likeproblem cockpit masks but with painted glass variants
