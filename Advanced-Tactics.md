@@ -12,7 +12,7 @@ Use zzzzz_000_TU_Restock_000 instead of 000_TU_Restock_000, and zzzzz_999_TU_Res
 
 # Spartwo's more-than-one texture set to switch
 
-Copy the ```@MATERIAL {}```, remove ```@```, and add # to the start
+Copy the ```@MATERIAL {}``` and remove ```@``` from the start
 
 * Default: ```shader = KSP/Emissive/Bumped Specular```
 * Recolour: 
