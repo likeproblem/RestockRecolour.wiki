@@ -13,6 +13,7 @@
 
 # **Spartwo**
 
-* Decouplers
+* Radial Decouplers
+* Solar Panels
 * Engine Plates
 * Restock cockpits but with painted glass variations
