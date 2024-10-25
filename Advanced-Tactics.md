@@ -10,7 +10,7 @@ Use zzzzz_000_TU_Restock_000 instead of 000_TU_Restock_000, and zzzzz_999_TU_Res
     ...
 ```
 
-# Spartwo's more-than-one texture set to switch
+# Swapping Multiple Textures with one Texture-set
 
 Copy the ```@MATERIAL {}``` and remove ```@``` from the start
 
@@ -47,3 +47,9 @@ MATERIAL
 	... lalala as usual
     }
 ```
+
+# Mesh Naming Patterns
+
+```excludeMesh``` will ignore the stated mesh when toggling masks
+
+Declaring no ```mesh``` will cause all valid meshes to be targeted for mask toggles 
