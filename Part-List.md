@@ -28,7 +28,7 @@ ________________________________________________________________________________
 ____________________________________________________________________________________
 **ADDITIONAL INDICATORS**
 
-* ✴️ Passed a 'Quality Control Check' to make sure everything works, looks clean, looks good, consistent and conforms to standards, has color balanced (_DiffuseNorm_) 
+* ✴️ This mark indicates a part with _multiple_ variants, and it means that ALL of those variants are confirmed to have working recolors.
 
 * 🔄 Indicates a part which has **working** recolors that is entirely missing recolors for one or more of its variants.  Such parts _may_ call for the more complicated 'VariantSwitch'-style recolors or Spartwo's method.  These parts need more attention.
 _________________________________________________________________________________
