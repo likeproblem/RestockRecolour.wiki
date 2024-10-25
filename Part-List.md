@@ -862,15 +862,15 @@ ________________________________________________________________________________
 <details>
 <summary>▌ E L E C T R I C A L ▐</summary>
 
-### 7/22
+### 10/22
 
-🔲 	**Fuel Cell**												[FuelCell]
+✔️ 	**Fuel Cell**												[FuelCell]
 
-🔲 	**Fuel Cell Array**											[FuelCellArray]
+✔️ 	**Fuel Cell Array**											[FuelCellArray]
 
 🔲	**Gigantor XL Solar Array**											[largeSolarPanel]
 
-🔲	**NH-24 Monopropellant APU**										[restock-apu-radial-1]
+✔️	**NH-24 Monopropellant APU**										[restock-apu-radial-1]
 
 🔲	**OX-10C Photovoltaic Panels**										[solarPanelOX10C]
 
