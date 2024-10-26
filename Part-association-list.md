@@ -1,7 +1,5 @@
 # **likeproblem**
 
-* Flea
-* Hammer
 * Mk1-2
 * Mobile processing lab
 * Mk1 lander can
