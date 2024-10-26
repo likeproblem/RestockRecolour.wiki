@@ -914,9 +914,9 @@ ________________________________________________________________________________
 
 ### 3/12
 
-🔲	**Communotron 16**	[longAntenna]
+✔️	**Communotron 16**	[longAntenna]
 
-🔲	**Communotron 16-S**	[SurfAntenna]
+✔️	**Communotron 16-S**	[SurfAntenna]
 
 🔲	**Communotron 88-88**	[commDish]
 
