@@ -156,7 +156,7 @@ ________________________________________________________________________________
 
 🔲	**FTX-2 External Fuel Duct**						[fuelLine]
 
-🔲	**Jumbo Holding Tank**									[restock-oretank-375-1]
+✔️	**Jumbo Holding Tank**									[restock-oretank-375-1]
 
 ✔️	**Kerbodyne S4-64 Fuel Tank**	[Size4_Tank_01]
 
@@ -166,7 +166,7 @@ ________________________________________________________________________________
 
 ✔️	**Kerbodyne S4-512 Fuel Tank**	[Size4_Tank_04]
 
-🔲	**Medium Holding Tank**									[restock-oretank-1875-1]
+✔️	**Medium Holding Tank**									[restock-oretank-1875-1]
 
 --	_Mk0 Liquid Fuel Fuselage_							[miniFuselage]
 
@@ -344,9 +344,9 @@ ________________________________________________________________________________
 
 🔲	**RK-7 "Kodiak" Liquid Fuel Engine**					[LiquidEngineRK-7]
 
-🔲	**RT-10 "Hammer" Solid Fuel Booster**					[solidBooster_v2]
+✔️	**RT-10 "Hammer" Solid Fuel Booster**					[solidBooster_v2]
 
-🔲	**RT-5 "Flea" Solid Fuel Booster**						[solidBooster_sm_v2]
+✔️	**RT-5 "Flea" Solid Fuel Booster**						[solidBooster_sm_v2]
 
 🔲	**RV-1 "Cub" Vernier Engine**							[LiquidEngineRV-1]
 
@@ -920,7 +920,7 @@ ________________________________________________________________________________
 
 🔲	**Communotron 88-88**	[commDish]
 
-🔲	**Communotron DTS-J1**	[restock-antenna-stack-2]
+✔️	**Communotron DTS-J1**	[restock-antenna-stack-2]
 
 ✔️	**Communotron DTS-M1**	[mediumDishAntenna]
 
