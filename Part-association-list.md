@@ -14,7 +14,5 @@
 * Solar Panels
 * Strut Connector
 * Fuel Line
-* Communotron 16-S
-* Communotron 16
 * Engine Plates
 * likeproblem cockpit masks but with painted glass variants
