@@ -1,10 +1,8 @@
 # **likeproblem**
 
-* Hitchiker
 * Some cube probes
-* Mk1-2(unpushed)
-* Mobile processing lab(unpushed)
 * Mk1 lander can
+* EmberSkyMedia antennas pull
 
 # **UncleMateo**
 
