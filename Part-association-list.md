@@ -2,7 +2,6 @@
 
 * Some cube probes
 * Mk1 lander can
-* EmberSkyMedia antennas pull
 
 # **UncleMateo**
 
