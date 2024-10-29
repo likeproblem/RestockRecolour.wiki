@@ -1,5 +1,5 @@
 ![image](https://github.com/user-attachments/assets/40c542ef-8baa-40dd-97ef-0c73e91bdf65)
-# Parts Completed: 151/340 [44.44%]
+# Parts Completed: 154/340 [45.3%]
 
 This Wiki details the parts which RestockRecolour will be working with.  Because of the complicated nature of this mod, this list consists of **ALL** parts that would appear if a user were to install Kerbal Space Program, its expansions, Breaking Ground and Making History, and the mods Restock and Restock+.  The parts which are specifically affected by Restock/Restock+ are indicated with **BOLD PART NAMES**, while parts that Restock/Restock+ does not affect (aside from possibly adding depthmasks) are indicated with _italics_
 
@@ -910,23 +910,23 @@ ________________________________________________________________________________
 
 </details>
 <details>
-<summary>▌ C O M M U N I C A T I O N ▐</summary>
+<summary>✔️▌ C O M M U N I C A T I O N ▐</summary>
 
-### 9/12
+### 12/12
 
 ✔️	**Communotron 16**	[longAntenna]
 
 ✔️	**Communotron 16-S**	[SurfAntenna]
 
-🔲	**Communotron 88-88**	[commDish]
+✔️	**Communotron 88-88**	[commDish]
 
 ✔️	**Communotron DTS-J1**	[restock-antenna-stack-2]
 
 ✔️	**Communotron DTS-M1**	[mediumDishAntenna]
 
-🔲	**Communotron HG-55**	[HighGainAntenna]
+✔️	**Communotron HG-55**	[HighGainAntenna]
 
-🔲	**Communotron HG-61**	[restock-antenna-stack-3]
+✔️	**Communotron HG-61**	[restock-antenna-stack-3]
 
 ✔️	**HG-20 High Gain Antenna**		[restock-relay-radial-2_v2]
 
