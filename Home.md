@@ -9,86 +9,85 @@ This is going to become a gallery for the completed recolors.  The idea is that 
 <details>
 <summary>▌C O M M A N D▐</summary>
 
-COMMANDING PICS COMING SOON
+![image](https://github.com/user-attachments/assets/9d399e2d-c199-4be9-9530-48dcb92b3a47)
 
 </details>
 <details>
 <summary>▌F U E L _ T A N K ▐</summary>
 
-NEW PICS TO FUEL YOU, SOON
+_Pictures Coming Soon™_
 
 </details>
 <details>
 <summary>▌ E N G I N E ▐</summary>
 
-I GOT SOME PICS THAT WILL REALLY REV YOUR ENGINES BUT YOU HAVE TO BE PATIENT
+_Pictures Coming Soon™_
 
 </details>
 <details>
 <summary>▌ C O N T R O L ▐</summary>
 
-YOU WONT BE ABLE TO _CONTROL_ YOURSELF WHEN YOU SEE THESE PICS
+_Pictures Coming Soon™_
 
 </details>
 <details>
 <summary>▌ S T R U C T U R A L ▐</summary>
 
-I RAN OUT OF PUNS
-PICS SOON
+_Pictures Coming Soon™_
 
 </details>
 <details>
 <summary>▌ C O U P L I N G ▐</summary>
 
-I_LOVE_PLACEHOLDERS
+_Pictures Coming Soon™_
 
 </details>
 <details>
 <summary>▌ P A Y L O A D ▐</summary>
 
-I_LOVE_PLACEHOLDERS
+_Pictures Coming Soon™_
 
 </details>
 <details>
 <summary>▌ C A R G O ▐</summary>
 
-I_LOVE_PLACEHOLDERS
+![image](https://github.com/user-attachments/assets/a8285f60-7618-4db2-8681-380509281d07)
 
 </details>
 <details>
 <summary>▌ A E R O ▐</summary>
 
-I_LOVE_PLACEHOLDERS
+_Pictures Coming Soon™_
 
 </details>
 <details>
 <summary>▌ G R O U N D ▐</summary>
 
-I_LOVE_PLACEHOLDERS
+_Pictures Coming Soon™_
 
 </details>
 <details>
 <summary>▌ T H E R M A L ▐</summary>
 
-I_LOVE_PLACEHOLDERS
+_Pictures Coming Soon™_
 
 </details>
 <details>
 <summary>▌ E L E C T R I C A L ▐</summary>
 
-I_LOVE_PLACEHOLDERS
+![image](https://github.com/user-attachments/assets/dfbcdeed-71e8-4330-a65a-14b51cb177f2)
 
 </details>
 <details>
 <summary>▌ C O M M U N I C A T I O N ▐</summary>
 
-I_LOVE_PLACEHOLDERS
+_Pictures Coming Soon™_
 
 </details>
 <details>
 <summary>▌ S C I E N C E ▐</summary>
 
-I_LOVE_PLACEHOLDERS
+_Pictures Coming Soon™_
 
 </details>
 <details>
