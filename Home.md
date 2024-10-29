@@ -93,6 +93,6 @@ _Pictures Coming Soon™_
 <details>
 <summary>▌ U T I L I T Y ▐</summary>
 
-I_LOVE_PLACEHOLDERS
+_Pictures Coming Soon™_
 
 </details>
