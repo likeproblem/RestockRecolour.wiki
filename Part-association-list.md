@@ -7,7 +7,7 @@
 
 * Advanced Grabbing Unit
 * Advanced Grabbing Unit Jr.
-* Rockomax HubMax MultiPoint Connector (the bigger 6-sided hub part)
+* The "Multi-Coupler" Parts (Bi-Coupler, Tri-Coupler, Quad-Coupler, 2 sizes of each, I believe)
 
 # **Spartwo**
 
