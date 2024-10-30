@@ -39,7 +39,7 @@ _Pictures Coming Soon™_
 <details>
 <summary>▌ C O U P L I N G ▐</summary>
 
-_Pictures Coming Soon™_
+![image](https://github.com/user-attachments/assets/274462fc-eb80-4a5c-9271-7997b9442c53)
 
 </details>
 <details>
