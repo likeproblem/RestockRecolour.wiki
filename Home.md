@@ -81,13 +81,13 @@ _Pictures Coming Soon™_
 <details>
 <summary>▌ C O M M U N I C A T I O N ▐</summary>
 
-_Pictures Coming Soon™_
+![image](https://github.com/user-attachments/assets/11d33ba9-63f1-48d1-8f88-640efc108c8c)
 
 </details>
 <details>
 <summary>▌ S C I E N C E ▐</summary>
 
-_Pictures Coming Soon™_
+![image](https://github.com/user-attachments/assets/4d6dbdf5-1575-4357-b2f8-9f96533780fa)
 
 </details>
 <details>
