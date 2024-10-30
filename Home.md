@@ -27,7 +27,7 @@ _Pictures Coming Soon™_
 <details>
 <summary>▌ C O N T R O L ▐</summary>
 
-_Pictures Coming Soon™_
+![image](https://github.com/user-attachments/assets/c93cb8d6-1b07-4c79-bb3a-f291dd39375a)
 
 </details>
 <details>
