@@ -9,7 +9,7 @@
 
 * Advanced Grabbing Unit
 * Advanced Grabbing Unit Jr.
-* All the RCS Thruster Blocks & RCS Linear Ports (6 parts)
+* All the RCS Thruster Blocks (4 parts)
 
 # **Spartwo**
 
