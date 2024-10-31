@@ -1,5 +1,5 @@
 ![image](https://github.com/user-attachments/assets/40c542ef-8baa-40dd-97ef-0c73e91bdf65)
-# Parts Completed: 165/340 [48.53%]
+# Parts Completed: 167/340 [49.11%]
 
 This Wiki details the parts which RestockRecolour will be working with.  Because of the complicated nature of this mod, this list consists of **ALL** parts that would appear if a user were to install Kerbal Space Program, its expansions, Breaking Ground and Making History, and the mods Restock and Restock+.  The parts which are specifically affected by Restock/Restock+ are indicated with **BOLD PART NAMES**, while parts that Restock/Restock+ does not affect (aside from possibly adding depthmasks) are indicated with _italics_
 
@@ -370,7 +370,7 @@ ________________________________________________________________________________
 <details>
 <summary>▌ C O N T R O L ▐</summary>
 
-### 6/12
+### 8/12
 
 ✔️	**Advanced Inline Stabilizer**							[advSasModule]
 
@@ -380,9 +380,9 @@ ________________________________________________________________________________
 
 ✔️	**Medium Reaction Wheel Assembly**						[restock-reactionwheel-1875-1]
 
-🔲	**Place Anywhere 1 Linear RCS Port**					[RCSLinearSmall]
+✔️	**Place Anywhere 1 Linear RCS Port**					[RCSLinearSmall]
 	
-🔲	**Place Anywhere 7 Linear RCS Port**					[linearRcs]
+✔️	**Place Anywhere 7 Linear RCS Port**					[linearRcs]
 
 🔲	**RV-105 RCS Thruster Block**							[RCSBlock_v2]
 
