@@ -1,5 +1,5 @@
 ![image](https://github.com/user-attachments/assets/40c542ef-8baa-40dd-97ef-0c73e91bdf65)
-# Parts Completed: 160/340 [47.05%]
+# Parts Completed: 165/340 [48.53%]
 
 This Wiki details the parts which RestockRecolour will be working with.  Because of the complicated nature of this mod, this list consists of **ALL** parts that would appear if a user were to install Kerbal Space Program, its expansions, Breaking Ground and Making History, and the mods Restock and Restock+.  The parts which are specifically affected by Restock/Restock+ are indicated with **BOLD PART NAMES**, while parts that Restock/Restock+ does not affect (aside from possibly adding depthmasks) are indicated with _italics_
 
@@ -987,7 +987,7 @@ ________________________________________________________________________________
 <details>
 <summary>▌ U T I L I T Y ▐</summary>
 
-### 2/23 
+### 7/23 
 
 🔲	**Convert-O-Tron 125**			[MiniISRU]
 
@@ -1003,9 +1003,9 @@ ________________________________________________________________________________
 
 🔲	**Illuminator Mk2**			[spotLight2_v2]
 
-🔲	**Kelus Mobility Enhancer**			[telescopicLadder]
+✔️	**Kelus Mobility Enhancer**			[telescopicLadder]
 
-🔲	**Kelus-LV Bay Mobility Enhancer**		[telescopicLadderBay]
+✔️	**Kelus-LV Bay Mobility Enhancer**		[telescopicLadderBay]
 
 🔲	**Launch Escape System**			[LaunchEscapeSystem]
 
@@ -1031,11 +1031,11 @@ ________________________________________________________________________________
 
 🔲	**Navigation Light Mk1**			[navLight1]
 
-🔲	**Pegasus I Mobility Enhancer**		[ladder1]
+✔️	**Pegasus I Mobility Enhancer**		[ladder1]
 
-🔲	**Pegasus II Mobility Enhancer**		[restock-ladder-static-2]
+✔️	**Pegasus II Mobility Enhancer**		[restock-ladder-static-2]
 
-🔲	**Pegasus III Mobility Enhancer**		[restock-ladder-static-3]
+✔️	**Pegasus III Mobility Enhancer**		[restock-ladder-static-3]
 
 ✔️	**PPD-10 Hitchhiker Storage Container**	[crewCabin]
 
