@@ -1,5 +1,5 @@
 ![image](https://github.com/user-attachments/assets/40c542ef-8baa-40dd-97ef-0c73e91bdf65)
-# Parts Completed: 154/340 [45.3%]
+# Parts Completed: 160/340 [47.05%]
 
 This Wiki details the parts which RestockRecolour will be working with.  Because of the complicated nature of this mod, this list consists of **ALL** parts that would appear if a user were to install Kerbal Space Program, its expansions, Breaking Ground and Making History, and the mods Restock and Restock+.  The parts which are specifically affected by Restock/Restock+ are indicated with **BOLD PART NAMES**, while parts that Restock/Restock+ does not affect (aside from possibly adding depthmasks) are indicated with _italics_
 
@@ -402,7 +402,7 @@ ________________________________________________________________________________
 <details>
 <summary>▌ S T R U C T U R A L ▐</summary>
 
-### 37/51
+### 43/51
 
 ✔️	**BZ-26 Radial Attachment Point Jr.**					[restock-node-625-1]
 
@@ -512,17 +512,17 @@ ________________________________________________________________________________
 
 🔲    **TT18-A Launch Stability Enhancer**					[launchClamp1]
 
-🔲	**TVR-1180C Mk1 Stack Tri-Coupler**						[stackTriCoupler_v2]
+✔️	**TVR-1180C Mk1 Stack Tri-Coupler**						[stackTriCoupler_v2]
 
-🔲	**TVR-200 Stack Bi-Coupler**							[stackBiCoupler_v2]
+✔️	**TVR-200 Stack Bi-Coupler**							[stackBiCoupler_v2]
 
-🔲	**TVR-200L Stack Bi-Adapter**							[adapterLargeSmallBi]
+✔️	**TVR-200L Stack Bi-Adapter**							[adapterLargeSmallBi]
 
-🔲	**TVR-2160C Mk2 Stack Quad-Coupler**					[stackQuadCoupler]
+✔️	**TVR-2160C Mk2 Stack Quad-Coupler**					[stackQuadCoupler]
 
-🔲	**TVR-300L Stack Tri-Adapter**							[adapterLargeSmallTri]
+✔️	**TVR-300L Stack Tri-Adapter**							[adapterLargeSmallTri]
 
-🔲	**TVR-400L Stack Quad-Adapter**							[adapterLargeSmallQuad]
+✔️	**TVR-400L Stack Quad-Adapter**							[adapterLargeSmallQuad]
 
 </details>
 <details>
