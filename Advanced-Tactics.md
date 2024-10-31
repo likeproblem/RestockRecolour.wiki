@@ -53,3 +53,7 @@ MATERIAL
 ```excludeMesh``` will ignore the stated mesh when toggling masks
 
 Declaring no ```mesh``` will cause all valid meshes to be targeted for mask toggles 
+
+# Overcoming the DepthMask glitch
+
+Loading into the game will fix this, but a much faster fix when checking parts is to simply switch between VAB/SPH.  The depth mask will load properly on any parts already placed.
