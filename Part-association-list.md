@@ -9,7 +9,7 @@
 
 * Advanced Grabbing Unit
 * Advanced Grabbing Unit Jr.
-* The "Multi-Coupler" Parts (Bi-Coupler, Tri-Coupler, Quad-Coupler, 2 sizes of each, I believe)
+* All the RCS Thruster Blocks & RCS Linear Ports (6 parts)
 
 # **Spartwo**
 
