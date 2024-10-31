@@ -3,7 +3,7 @@
 * Dawn
 * Mite
 * Heatshields
-* Mk1 lander can
+* Mk1 lander can (unpushed)
 
 # **UncleMateo**
 
