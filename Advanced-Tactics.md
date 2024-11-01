@@ -56,4 +56,4 @@ Declaring no ```mesh``` will cause all valid meshes to be targeted for mask togg
 
 # Overcoming the DepthMask glitch
 
-Loading into the game will fix this, but a much faster fix when checking parts is to simply switch between VAB/SPH.  The depth mask will load properly on any parts already placed.
+You will notice that any parts with a Restock DepthMask will not load correctly when first loaded in the VAB/SPH, either by adding them as a new part, or loading an existing craft.  You can 'launch' a craft to see what it looks like without this glitch, but an easier and considerably faster method is to switch from VAB to SPH or vice versa.  A 'scene change' will get the DepthMask to load correctly.. however, there _is_ a catch.  Switching from 'default' colors to 'paint' colors resets this, and you'll have to change scenes again to fix it.
