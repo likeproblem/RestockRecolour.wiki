@@ -7,9 +7,12 @@
 
 # **UncleMateo**
 
-* Advanced Grabbing Unit
+* R-11 'Baguette' External Tank
+* R-12 'Doughnut' External Tank 
+* R-4 'Dumpling' External Tank
 * Advanced Grabbing Unit Jr.
-* All the RCS Thruster Blocks (4 parts)
+* Advanced Grabbing Unit
+
 
 # **Spartwo**
 
