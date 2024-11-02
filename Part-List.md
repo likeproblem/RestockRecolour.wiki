@@ -1,5 +1,5 @@
 ![image](https://github.com/user-attachments/assets/40c542ef-8baa-40dd-97ef-0c73e91bdf65)
-# Parts Completed: 167/340 [49.11%]
+# Parts Completed: 171/340 [50.29%]
 
 This Wiki details the parts which RestockRecolour will be working with.  Because of the complicated nature of this mod, this list consists of **ALL** parts that would appear if a user were to install Kerbal Space Program, its expansions, Breaking Ground and Making History, and the mods Restock and Restock+.  The parts which are specifically affected by Restock/Restock+ are indicated with **BOLD PART NAMES**, while parts that Restock/Restock+ does not affect (aside from possibly adding depthmasks) are indicated with _italics_
 
@@ -368,9 +368,9 @@ ________________________________________________________________________________
 
 </details>
 <details>
-<summary>▌ C O N T R O L ▐</summary>
+<summary>▌ C O N T R O L ▐✔️</summary>
 
-### 8/12
+### 12/12
 
 ✔️	**Advanced Inline Stabilizer**							[advSasModule]
 
@@ -384,13 +384,13 @@ ________________________________________________________________________________
 	
 ✔️	**Place Anywhere 7 Linear RCS Port**					[linearRcs]
 
-🔲	**RV-105 RCS Thruster Block**							[RCSBlock_v2]
+✔️	**RV-105 RCS Thruster Block**							[RCSBlock_v2]
 
-🔲	**RV-105-A RCS Thruster Block**							[restock-rcs-block-multi-2]
+✔️	**RV-105-A RCS Thruster Block**							[restock-rcs-block-multi-2]
 
-🔲	**RV-1X Variable Thruster Block**						[RCSblock_01_small]
+✔️	**RV-1X Variable Thruster Block**						[RCSblock_01_small]
 
-🔲	**RV-1X-A RCS Thruster Block**							[restock-rcs-block-multi-mini-2]
+✔️	**RV-1X-A RCS Thruster Block**							[restock-rcs-block-multi-mini-2]
 
 ✔️	**Small Inline Reaction Wheel**							[sasModule]
 
