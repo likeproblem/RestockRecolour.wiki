@@ -10,6 +10,7 @@ This is going to become a gallery for the completed recolors.  The idea is that 
 <summary>▌C O M M A N D▐</summary>
 
 ![image](https://github.com/user-attachments/assets/9d399e2d-c199-4be9-9530-48dcb92b3a47)
+![screenshot52](https://github.com/user-attachments/assets/3425444a-2199-4d6a-859e-4eb0f44fe755)
 
 </details>
 <details>
@@ -22,18 +23,20 @@ _Pictures Coming Soon™_
 <summary>▌ E N G I N E ▐</summary>
 
 ![image](https://github.com/user-attachments/assets/0b93bd93-5953-4e8c-994b-93cb9bfbb14c)
+![screenshot53](https://github.com/user-attachments/assets/f9310533-f52f-40de-b6b7-98beea4119d5)
 
 </details>
 <details>
 <summary>▌ C O N T R O L ▐</summary>
 
 ![image](https://github.com/user-attachments/assets/c93cb8d6-1b07-4c79-bb3a-f291dd39375a)
+![screenshot54](https://github.com/user-attachments/assets/05ad4540-eb6d-43f1-8d50-acb9be00163c)
 
 </details>
 <details>
 <summary>▌ S T R U C T U R A L ▐</summary>
 
-_Pictures Coming Soon™_
+![screenshot55](https://github.com/user-attachments/assets/18964e11-9d20-40c8-9edd-602a7f510034)
 
 </details>
 <details>
@@ -57,7 +60,7 @@ _Pictures Coming Soon™_
 <details>
 <summary>▌ A E R O ▐</summary>
 
-_Pictures Coming Soon™_
+![screenshot56](https://github.com/user-attachments/assets/4c327d5c-e1e1-4428-a932-e3172636d4e6)
 
 </details>
 <details>
@@ -69,7 +72,7 @@ _Pictures Coming Soon™_
 <details>
 <summary>▌ T H E R M A L ▐</summary>
 
-_Pictures Coming Soon™_
+![screenshot57](https://github.com/user-attachments/assets/a50ec15d-b3ba-4655-9bb4-952945fc8878)
 
 </details>
 <details>
@@ -93,6 +96,6 @@ _Pictures Coming Soon™_
 <details>
 <summary>▌ U T I L I T Y ▐</summary>
 
-_Pictures Coming Soon™_
+![screenshot58](https://github.com/user-attachments/assets/026ea303-9c3d-4846-b3d0-d570e63d0e19)
 
 </details>
