@@ -1,5 +1,5 @@
 ![image](https://github.com/user-attachments/assets/40c542ef-8baa-40dd-97ef-0c73e91bdf65)
-# Parts Completed: 171/340 [50.29%]
+# Parts Completed: 173/340 [50.88%]
 
 This Wiki details the parts which RestockRecolour will be working with.  Because of the complicated nature of this mod, this list consists of **ALL** parts that would appear if a user were to install Kerbal Space Program, its expansions, Breaking Ground and Making History, and the mods Restock and Restock+.  The parts which are specifically affected by Restock/Restock+ are indicated with **BOLD PART NAMES**, while parts that Restock/Restock+ does not affect (aside from possibly adding depthmasks) are indicated with _italics_
 
@@ -35,7 +35,7 @@ ________________________________________________________________________________
 <details>
 <summary>▌C O M M A N D▐</summary>
 
-### 13/22
+### 14/22
 
 ✔️	**EAS-1 External Command Seat**							[seatExternalCmd]
 
@@ -51,7 +51,7 @@ ________________________________________________________________________________
 
 --	_MK1 Inline Cockpit_									[Mark2Cockpit]
 
-🔲	**MK1 Lander Can**									[landerCabinSmall]
+✔️	**MK1 Lander Can**									[landerCabinSmall]
 
 ✔️	**MK1-3 Command Pod**									[mk1-3pod]
 
@@ -268,7 +268,7 @@ ________________________________________________________________________________
 <details>
 <summary>▌ E N G I N E ▐</summary>
 
-### 6/43
+### 7/43
 
 🔲	**24-77 "Twitch" Liquid Fuel Engine**					[smallRadialEngine_v2]
 
@@ -282,7 +282,7 @@ ________________________________________________________________________________
 
 🔲	**FM1 "Mite" Solid Fuel Booster**						[Mite]
 
-🔲	**IX-6315 "Dawn" Electric Propulsion System**			[ionEngine]
+✔️	**IX-6315 "Dawn" Electric Propulsion System**			[ionEngine]
 
 --	_J-20 "Juno" Basic Jet Engine_						[miniJetEngine]	
 
