@@ -384,13 +384,13 @@ ________________________________________________________________________________
 	
 ✔️	**Place Anywhere 7 Linear RCS Port**					[linearRcs]
 
-✔️	**RV-105 RCS Thruster Block**							[RCSBlock_v2]
+✔️❗	**RV-105 RCS Thruster Block**							[RCSBlock_v2]
 
 ✔️	**RV-105-A RCS Thruster Block**							[restock-rcs-block-multi-2]
 
 ✔️	**RV-1X Variable Thruster Block**						[RCSblock_01_small]
 
-✔️	**RV-1X-A RCS Thruster Block**							[restock-rcs-block-multi-mini-2]
+✔️❗	**RV-1X-A RCS Thruster Block**							[restock-rcs-block-multi-mini-2]
 
 ✔️	**Small Inline Reaction Wheel**							[sasModule]
 
