@@ -368,7 +368,7 @@ ________________________________________________________________________________
 
 </details>
 <details>
-<summary>▌ C O N T R O L ▐✔️</summary>
+<summary>✔️▌ C O N T R O L ▐</summary>
 
 ### 12/12
 
