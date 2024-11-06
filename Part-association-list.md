@@ -5,12 +5,9 @@
 
 # **UncleMateo**
 
-* R-11 'Baguette' External Tank
-* R-12 'Doughnut' External Tank 
-* R-4 'Dumpling' External Tank
-* Advanced Grabbing Unit Jr.
-* Advanced Grabbing Unit
-
+* the RTG (aka PB-NUK Radioisotope Thermoelectric Generator)
+* the Roundified, Cylindrified, and Minified Monopropellant tanks [3 parts]
+* PRBE-4 and PRBE-9 Fuel tanks [2 parts]
 
 # **Spartwo**
 
