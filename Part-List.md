@@ -1,5 +1,5 @@
 ![image](https://github.com/user-attachments/assets/40c542ef-8baa-40dd-97ef-0c73e91bdf65)
-# Parts Completed: 173/340 [50.88%]
+# Parts Completed: 178/340 [52.35%]
 
 This Wiki details the parts which RestockRecolour will be working with.  Because of the complicated nature of this mod, this list consists of **ALL** parts that would appear if a user were to install Kerbal Space Program, its expansions, Breaking Ground and Making History, and the mods Restock and Restock+.  The parts which are specifically affected by Restock/Restock+ are indicated with **BOLD PART NAMES**, while parts that Restock/Restock+ does not affect (aside from possibly adding depthmasks) are indicated with _italics_
 
@@ -104,7 +104,7 @@ ________________________________________________________________________________
 <details>
 <summary>▌F U E L _ T A N K ▐</summary>
 
-### 24/55
+### 27/55
 
 --	_2.5m to MK2 Adapter_									[adapterSize2-Mk2]
 
@@ -232,11 +232,11 @@ ________________________________________________________________________________
 
 🔲	**PRBE-9 Liquid Fuel Tank**								[restock-fuel-tank-probe-1]
 
-🔲	**R-11 'Baguette' External Tank**					[externalTankCapsule]
+✔️	**R-11 'Baguette' External Tank**					[externalTankCapsule]
 
-🔲	**R-12 'Doughnut' External Tank**						[externalTankToroid]
+✔️	**R-12 'Doughnut' External Tank**						[externalTankToroid]
 
-🔲	**R-4 'Dumpling' External Tank**						[externalTankRound]
+✔️	**R-4 'Dumpling' External Tank**						[externalTankRound]
 
 ✔️	**Rockomax Jumbo-64 Fuel Tank**							[Rockomax64_BW]
 
@@ -528,11 +528,11 @@ ________________________________________________________________________________
 <details>
 <summary>▌ C O U P L I N G ▐</summary>
 
-### 18/31
+### 20/31
 
-🔲❗	**Advanced Grabbing Unit**								[GrapplingDevice]
+✔️	**Advanced Grabbing Unit**								[GrapplingDevice]
 
-🔲❗	**Advanced Grabbing Unit Jr.**							[smallClaw]
+✔️	**Advanced Grabbing Unit Jr.**							[smallClaw]
 
 🔲	**Clamp-O-Tron Docking Port**							[dockingPort2]
 
