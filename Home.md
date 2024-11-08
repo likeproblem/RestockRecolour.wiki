@@ -79,6 +79,7 @@ _Pictures Coming Soon™_
 <summary>▌ E L E C T R I C A L ▐</summary>
 
 ![image](https://github.com/user-attachments/assets/dfbcdeed-71e8-4330-a65a-14b51cb177f2)
+![image](https://github.com/user-attachments/assets/d73f8724-44d0-4bcd-815c-ff9450fa66b3)
 
 </details>
 <details>
