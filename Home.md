@@ -16,7 +16,7 @@ This is going to become a gallery for the completed recolors.  The idea is that 
 <details>
 <summary>▌F U E L _ T A N K ▐</summary>
 
-_Pictures Coming Soon™_
+![image](https://github.com/user-attachments/assets/5a7a9ce3-11f1-4545-bc2d-3e5da693fbe9)
 
 </details>
 <details>
