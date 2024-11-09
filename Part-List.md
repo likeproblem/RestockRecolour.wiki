@@ -528,7 +528,7 @@ ________________________________________________________________________________
 <details>
 <summary>▌ C O U P L I N G ▐</summary>
 
-### 20/31
+### 25/31
 
 ✔️	**Advanced Grabbing Unit**								[GrapplingDevice]
 
@@ -544,15 +544,15 @@ ________________________________________________________________________________
 
 ✔️	**Clamp-O-Tron Shielded Docking Port**					[dockingPort1]
 
-🔲	**EP-12 Engine Plate**									[EnginePlate5]
+✔️	**EP-12 Engine Plate**									[EnginePlate5]
 
-🔲	**EP-18 Engine Plate**									[EnginePlate1p5]
+✔️	**EP-18 Engine Plate**									[EnginePlate1p5]
 
-✔️*	**EP-25 Engine Plate**									[EnginePlate2]
+✔️	**EP-25 Engine Plate**									[EnginePlate2]
 
-🔲	**EP-37 Engine Plate**									[EnginePlate3]
+✔️	**EP-37 Engine Plate**									[EnginePlate3]
 
-🔲	**EP-50 Engine Plate**									[EnginePlate4]
+✔️	**EP-50 Engine Plate**									[EnginePlate4]
 
 ✔️	**Hydraulic Detachment Manifold**						[radialDecoupler1-2]
 
