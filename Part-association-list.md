@@ -14,5 +14,4 @@
 * Solar Panels
 * Strut Connector
 * Fuel Line
-* Engine Plates
 * likeproblem cockpit masks but with painted glass variants
