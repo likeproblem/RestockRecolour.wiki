@@ -17,6 +17,8 @@ This is going to become a gallery for the completed recolors.  The idea is that 
 <summary>▌F U E L _ T A N K ▐</summary>
 
 ![image](https://github.com/user-attachments/assets/5a7a9ce3-11f1-4545-bc2d-3e5da693fbe9)
+![image](https://github.com/user-attachments/assets/1cafbe90-0322-429e-b62c-12e7cf8a4f57)
+
 
 </details>
 <details>
