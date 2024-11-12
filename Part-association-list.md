@@ -10,7 +10,6 @@
 # **UncleMateo**
 
 * MK2 LanderCan
-* M.E.M. Module
 * Remaining Probodyne Probe Cores:
   * HECS
   * HECS2
@@ -18,7 +17,6 @@
   * OKTO2
   * QBE
   * Stayputnik
-* The FL-R Series 'RCS Fuel Tanks' (5 total) 
 
 # **Spartwo**
 
