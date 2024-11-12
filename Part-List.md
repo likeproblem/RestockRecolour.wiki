@@ -1,5 +1,5 @@
 ![image](https://github.com/user-attachments/assets/40c542ef-8baa-40dd-97ef-0c73e91bdf65)
-# Parts Completed: 184/340 [54.12%]
+# Parts Completed: 189/340 [55.59%]
 
 This Wiki details the parts which RestockRecolour will be working with.  Because of the complicated nature of this mod, this list consists of **ALL** parts that would appear if a user were to install Kerbal Space Program, its expansions, Breaking Ground and Making History, and the mods Restock and Restock+.  The parts which are specifically affected by Restock/Restock+ are indicated with **BOLD PART NAMES**, while parts that Restock/Restock+ does not affect (aside from possibly adding depthmasks) are indicated with _italics_
 
@@ -73,7 +73,7 @@ ________________________________________________________________________________
 
 --	_MTM Stage_											[MtmStage]
 	
-⬜	_Munar Excursion Module (M.E.M.)_						[MEMLander]
+✅	_Munar Excursion Module (M.E.M.)_						[MEMLander]
 		
 🔲	**Probodyne HECS**										[probeCoreHex_v2]
 	
@@ -104,7 +104,7 @@ ________________________________________________________________________________
 <details>
 <summary>▌F U E L _ T A N K ▐</summary>
 
-### 32/55
+### 37/55
 
 --	_2.5m to MK2 Adapter_									[adapterSize2-Mk2]
 
@@ -122,15 +122,15 @@ ________________________________________________________________________________
 
 🔲	**FL-C1000 Fuel Tank**									[Size1p5_Tank_05]
 
-🔲	**FL-R120 RCS Fuel Tank**								[RCSFuelTank]
+✔️	**FL-R120 RCS Fuel Tank**								[RCSFuelTank]
 
-🔲	**FL-R20 RCS Fuel Tank**								[rcsTankMini]
+✔️	**FL-R20 RCS Fuel Tank**								[rcsTankMini]
 
-🔲	**FL-R400 RCS Fuel Tank**								[Size1p5_Monoprop]
+✔️	**FL-R400 RCS Fuel Tank**								[Size1p5_Monoprop]
 
-🔲	**FL-R750 RCS Fuel Tank**								[RCSTank1-2]
+✔️	**FL-R750 RCS Fuel Tank**								[RCSTank1-2]
 
-🔲	**FL-S1 RCS Fuel Tank**									[restock-fuel-tank-rcs-375-1]
+✔️	**FL-S1 RCS Fuel Tank**									[restock-fuel-tank-rcs-375-1]
 
 ✔️	**FL-T100 Fuel Tank**									[fuelTankSmallFlat]
 
