@@ -1,5 +1,5 @@
 ![image](https://github.com/user-attachments/assets/40c542ef-8baa-40dd-97ef-0c73e91bdf65)
-# Parts Completed: 190/340 [55.88%]
+# Parts Completed: 191/340 [56.17%]
 
 This Wiki details the parts which RestockRecolour will be working with.  Because of the complicated nature of this mod, this list consists of **ALL** parts that would appear if a user were to install Kerbal Space Program, its expansions, Breaking Ground and Making History, and the mods Restock and Restock+.  The parts which are specifically affected by Restock/Restock+ are indicated with **BOLD PART NAMES**, while parts that Restock/Restock+ does not affect (aside from possibly adding depthmasks) are indicated with _italics_
 
@@ -35,7 +35,7 @@ ________________________________________________________________________________
 <details>
 <summary>▌C O M M A N D▐</summary>
 
-### 14/22
+### 15/22
 
 ✔️	**EAS-1 External Command Seat**							[seatExternalCmd]
 
@@ -87,7 +87,7 @@ ________________________________________________________________________________
 			
 🔲	**Probodyne RoveMate**									[roverBody_v2]	
 		
-🔲	**Probodyne Stayputnik**								[probeCoreSphere_v2]	
+✔️❗	**Probodyne Stayputnik**								[probeCoreSphere_v2]	
 	
 ✔️	**RC-001S Remote Guidance Unit**						[probeStackSmall]
 		
