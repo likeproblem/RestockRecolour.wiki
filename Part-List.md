@@ -1,5 +1,5 @@
 ![image](https://github.com/user-attachments/assets/40c542ef-8baa-40dd-97ef-0c73e91bdf65)
-# Parts Completed: 189/340 [55.59%]
+# Parts Completed: 190/340 [55.88%]
 
 This Wiki details the parts which RestockRecolour will be working with.  Because of the complicated nature of this mod, this list consists of **ALL** parts that would appear if a user were to install Kerbal Space Program, its expansions, Breaking Ground and Making History, and the mods Restock and Restock+.  The parts which are specifically affected by Restock/Restock+ are indicated with **BOLD PART NAMES**, while parts that Restock/Restock+ does not affect (aside from possibly adding depthmasks) are indicated with _italics_
 
@@ -47,7 +47,7 @@ ________________________________________________________________________________
 
 --	_MK1 Cockpit_											[Mark1Cockpit]
 
-✔️	**MK1 Command Pod**									[mk1pod_v2]
+✔️❗	**MK1 Command Pod**									[mk1pod_v2]
 
 --	_MK1 Inline Cockpit_									[Mark2Cockpit]
 
@@ -655,7 +655,7 @@ ________________________________________________________________________________
 <details>
 <summary>▌ A E R O ▐</summary>
 
-### 1/13 
+### 2/13 
 
 --	_A.I.R.B.R.A.K.E.S._									[airbrake1]
 
@@ -707,7 +707,7 @@ ________________________________________________________________________________
 
 --	_Helicopter Blade Type S_								[largeHeliBlade]
 
-🔲	**Miniature Rocket Nose**							[restock-nosecone-0625-1]
+✔️	**Miniature Rocket Nose**							[restock-nosecone-0625-1]
 
 --	_Mk1 Diverterless Supersonic Intake_					[MK1IntakeFuselage]
 
