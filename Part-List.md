@@ -1,5 +1,5 @@
 ![image](https://github.com/user-attachments/assets/40c542ef-8baa-40dd-97ef-0c73e91bdf65)
-# Parts Completed: 194/340 [57.05%]
+# Parts Completed: 197/340 [57.9%]
 
 This Wiki details the parts which RestockRecolour will be working with.  Because of the complicated nature of this mod, this list consists of **ALL** parts that would appear if a user were to install Kerbal Space Program, its expansions, Breaking Ground and Making History, and the mods Restock and Restock+.  The parts which are specifically affected by Restock/Restock+ are indicated with **BOLD PART NAMES**, while parts that Restock/Restock+ does not affect (aside from possibly adding depthmasks) are indicated with _italics_
 
@@ -655,7 +655,7 @@ ________________________________________________________________________________
 <details>
 <summary>▌ A E R O ▐</summary>
 
-### 4/13 
+### 7/13 
 
 --	_A.I.R.B.R.A.K.E.S._									[airbrake1]
 
@@ -671,15 +671,15 @@ ________________________________________________________________________________
 
 ✔️	**Aeroynamic Nose Cone**								[noseCone]
 
-🔲	**AV-R8 Winglet**										[R8winglet]
+✔️	**AV-R8 Winglet**										[R8winglet]
 
-🔲	**AV-T1 Winglet**										[winglet]
+✔️	**AV-T1 Winglet**										[winglet]
 
 ✔️	**Basic Fin**											[basicFin]
 
 --	_Big-S Delta Wing_								[wingShuttleDelta]
 
-🔲	**Delta-Deluxe Winglet**							[winglet3]
+✔️	**Delta-Deluxe Winglet**							[winglet3]
 
 --	_Elevon 1_											[StandardCtrlSrf]
 
