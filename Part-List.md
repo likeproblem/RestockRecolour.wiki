@@ -1,5 +1,5 @@
 ![image](https://github.com/user-attachments/assets/40c542ef-8baa-40dd-97ef-0c73e91bdf65)
-# Parts Completed: 191/340 [56.17%]
+# Parts Completed: 194/340 [57.05%]
 
 This Wiki details the parts which RestockRecolour will be working with.  Because of the complicated nature of this mod, this list consists of **ALL** parts that would appear if a user were to install Kerbal Space Program, its expansions, Breaking Ground and Making History, and the mods Restock and Restock+.  The parts which are specifically affected by Restock/Restock+ are indicated with **BOLD PART NAMES**, while parts that Restock/Restock+ does not affect (aside from possibly adding depthmasks) are indicated with _italics_
 
@@ -210,15 +210,15 @@ ________________________________________________________________________________
 
 --	_NCS Adapter_										[noseConeAdapter]
 
-✔️	**Oscar-A Liquid Fuel Tank**							[restock-fuel-tank-0625-5]
+✔️❗	**Oscar-A Liquid Fuel Tank**							[restock-fuel-tank-0625-5]
 
-✔️	**Oscar-B Liquid Fuel Tank**							[miniFuelTank]
+✔️❗	**Oscar-B Liquid Fuel Tank**							[miniFuelTank]
 
-✔️	**Oscar-C Liquid Fuel Tank**							[restock-fuel-tank-0625-3]
+✔️❗	**Oscar-C Liquid Fuel Tank**							[restock-fuel-tank-0625-3]
 
-✔️	**Oscar-D Liquid Fuel Tank**							[restock-fuel-tank-0625-2]
+✔️❗	**Oscar-D Liquid Fuel Tank**							[restock-fuel-tank-0625-2]
 
-✔️	**Oscar-E Liquid Fuel Tank**							[restock-fuel-tank-0625-1]
+✔️❗	**Oscar-E Liquid Fuel Tank**							[restock-fuel-tank-0625-1]
 
 🔲	**Oscar-O Liquid Fuel Tank Hemispherical Liquid Fuel Tank**     [restock-fueltank-sphere-0625-1]
 
@@ -655,7 +655,7 @@ ________________________________________________________________________________
 <details>
 <summary>▌ A E R O ▐</summary>
 
-### 2/13 
+### 4/13 
 
 --	_A.I.R.B.R.A.K.E.S._									[airbrake1]
 
@@ -675,7 +675,7 @@ ________________________________________________________________________________
 
 🔲	**AV-T1 Winglet**										[winglet]
 
-🔲	**Basic Fin**											[basicFin]
+✔️	**Basic Fin**											[basicFin]
 
 --	_Big-S Delta Wing_								[wingShuttleDelta]
 
@@ -749,7 +749,7 @@ ________________________________________________________________________________
 
 --	_Small Delta Wing_									[delta_small]
 
-🔲	**Small Nose Cone**									[standardNoseCone]
+✔️	**Small Nose Cone**									[standardNoseCone]
 
 --	_Standard Canard_									[CanardController]
 
@@ -987,7 +987,7 @@ ________________________________________________________________________________
 <details>
 <summary>▌ U T I L I T Y ▐</summary>
 
-### 7/23 
+### 8/23 
 
 🔲	**Convert-O-Tron 125**			[MiniISRU]
 
@@ -1017,7 +1017,7 @@ ________________________________________________________________________________
 
 🔲	**Mk12-R Radial-Mount Drogue Chute**	[radialDrogue]
 
-🔲	**Mk16 Parachute**				[parachuteSingle]
+✔️	**Mk16 Parachute**				[parachuteSingle]
 
 ✔️	**Mk16-XL Parachute**			[parachuteLarge]
 
