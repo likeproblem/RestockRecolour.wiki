@@ -9,14 +9,7 @@
 
 # **UncleMateo**
 
-* MK2 LanderCan
-* Remaining Probodyne Probe Cores:
-  * HECS
-  * HECS2
-  * OKTO
-  * OKTO2
-  * QBE
-  * Stayputnik
+* **EVERYTHING lol**
 
 # **Spartwo**
 
