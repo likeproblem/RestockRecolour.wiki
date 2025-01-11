@@ -1,5 +1,5 @@
 ![image](https://github.com/user-attachments/assets/40c542ef-8baa-40dd-97ef-0c73e91bdf65)
-# Parts Completed: 197/340 [57.9%]
+# Parts Completed: 206/340 [60.59%]
 
 This Wiki details the parts which RestockRecolour will be working with.  Because of the complicated nature of this mod, this list consists of **ALL** parts that would appear if a user were to install Kerbal Space Program, its expansions, Breaking Ground and Making History, and the mods Restock and Restock+.  The parts which are specifically affected by Restock/Restock+ are indicated with **BOLD PART NAMES**, while parts that Restock/Restock+ does not affect (aside from possibly adding depthmasks) are indicated with _italics_
 
@@ -987,21 +987,21 @@ ________________________________________________________________________________
 <details>
 <summary>▌ U T I L I T Y ▐</summary>
 
-### 8/23 
+### 17/23 
 
 🔲	**Convert-O-Tron 125**			[MiniISRU]
 
 🔲	**Convert-O-Tron 250**			[ISRU]
 
-🔲	**Domelight Mk1**				[domeLight1]
+✔️	**Domelight Mk1**				[domeLight1]
 
 🔲	**'Drill-o-matic Junior' Mining Excavator**	[MiniDrill]
 
 🔲	**'Drill-o-matic' Mining Excavator**	[RadialDrill]
 
-🔲	**Illuminator Mk1**			[spotLight1_v2]
+✔️	**Illuminator Mk1**			[spotLight1_v2]
 
-🔲	**Illuminator Mk2**			[spotLight2_v2]
+✔️	**Illuminator Mk2**			[spotLight2_v2]
 
 ✔️	**Kelus Mobility Enhancer**			[telescopicLadder]
 
@@ -1011,11 +1011,11 @@ ________________________________________________________________________________
 
 🔲	**Launch Escape System Jr.**		[restock-engine-les-2]
 
-🔲	**Lightstrip Mk1**				[stripLight1]
+✔️	**Lightstrip Mk1**				[stripLight1]
 
 --	_Mk1 Crew Cabin_				[MK1CrewCabin]
 
-🔲	**Mk12-R Radial-Mount Drogue Chute**	[radialDrogue]
+✔️	**Mk12-R Radial-Mount Drogue Chute**	[radialDrogue]
 
 ✔️	**Mk16 Parachute**				[parachuteSingle]
 
@@ -1023,13 +1023,13 @@ ________________________________________________________________________________
 
 --	_Mk2 Crew Cabin_				[mk2CrewCabin]
 
-🔲	**Mk25 Parachute**				[parachuteDrogue]
+✔️	**Mk25 Parachute**				[parachuteDrogue]
 
-🔲	**Mk2-R Radial-Mount Parachute**		[parachuteRadial]
+✔️	**Mk2-R Radial-Mount Parachute**		[parachuteRadial]
 
 --	_Mk3 Passenger Module_			[mk3CrewCabin]
 
-🔲	**Navigation Light Mk1**			[navLight1]
+✔️	**Navigation Light Mk1**			[navLight1]
 
 ✔️	**Pegasus I Mobility Enhancer**		[ladder1]
 
@@ -1039,7 +1039,7 @@ ________________________________________________________________________________
 
 ✔️	**PPD-10 Hitchhiker Storage Container**	[crewCabin]
 
-🔲	**Spotlight Mk1**				[spotLight3]
+✔️	**Spotlight Mk1**				[spotLight3]
 
 ⬜	_Starshot-32_			[fireworksLauncherBig]
 
