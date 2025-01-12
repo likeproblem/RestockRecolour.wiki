@@ -562,7 +562,7 @@ ________________________________________________________________________________
 
 🔲	**MK2 Clamp-O-Tron**									[mk2DockingPort]
 
-🔲	**Size 1.5 Decoupler**									[Size1p5_Strut_Decoupler](What is this)
+❓	_Size 1.5 Decoupler_									[Size1p5_Strut_Decoupler]
 
 ✔️	**TD-06 Decoupler**						 				[Decoupler_0]
 
