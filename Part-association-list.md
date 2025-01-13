@@ -9,7 +9,7 @@
 
 # **UncleMateo**
 
-* **EVERYTHING lol**
+* **In case either one of you returns, I'm simply crossing things off your lists if I end up completing them**
 
 # **Spartwo**
 
