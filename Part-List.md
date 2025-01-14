@@ -528,7 +528,7 @@ ________________________________________________________________________________
 <details>
 <summary>▌ C O U P L I N G ▐</summary>
 
-### 25/31
+### 24/32
 
 ✔️	**Advanced Grabbing Unit**								[GrapplingDevice]
 
@@ -556,13 +556,13 @@ ________________________________________________________________________________
 
 ✔️	**Hydraulic Detachment Manifold**						[radialDecoupler1-2]
 
-❓	_Inflatable Airlock_									[InflatableAirlock]
+🔲	_Inflatable Airlock_									[InflatableAirlock]
 
 🔲	**Inline Clamp-O-Tron**									[dockingPortLateral]
 
 🔲	**MK2 Clamp-O-Tron**									[mk2DockingPort]
 
-❓	_Size 1.5 Decoupler_									[Size1p5_Strut_Decoupler]
+🔲	_Size 1.5 Decoupler_									[Size1p5_Strut_Decoupler]
 
 ✔️	**TD-06 Decoupler**						 				[Decoupler_0]
 
