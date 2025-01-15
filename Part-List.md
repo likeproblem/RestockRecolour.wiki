@@ -556,13 +556,13 @@ ________________________________________________________________________________
 
 ✔️	**Hydraulic Detachment Manifold**						[radialDecoupler1-2]
 
-🔲	_Inflatable Airlock_									[InflatableAirlock]
+🔲	**Inflatable Airlock**									[InflatableAirlock]
 
-🔲	**Inline Clamp-O-Tron**									[dockingPortLateral]
+✔️	**Inline Clamp-O-Tron**									[dockingPortLateral]
 
 🔲	**MK2 Clamp-O-Tron**									[mk2DockingPort]
 
-🔲	_Size 1.5 Decoupler_									[Size1p5_Strut_Decoupler]
+🔲	**Size 1.5 Decoupler**									[Size1p5_Strut_Decoupler]
 
 ✔️	**TD-06 Decoupler**						 				[Decoupler_0]
 
@@ -1041,8 +1041,8 @@ ________________________________________________________________________________
 
 ✔️	**Spotlight Mk1**				[spotLight3]
 
-⬜	_Starshot-32_			[fireworksLauncherBig]
+✅	_Starshot-32_			[fireworksLauncherBig]
 
-⬜	_Starshot-8_			[fireworksLauncherSmall]
+✅	_Starshot-8_			[fireworksLauncherSmall]
 
 </details>
