@@ -17,7 +17,7 @@
 
 # **Spartwo**
 
-* Solar Panels
+* Radiators I guess
 * Strut Connector
 * Fuel Line
 * likeproblem cockpit masks but with painted glass variants
