@@ -1,5 +1,5 @@
 ![image](https://github.com/user-attachments/assets/40c542ef-8baa-40dd-97ef-0c73e91bdf65)
-# Parts Completed: 206/340 [60.59%]
+# Parts Completed: 217/340 [63.8%]
 
 This Wiki details the parts which RestockRecolour will be working with.  Because of the complicated nature of this mod, this list consists of **ALL** parts that would appear if a user were to install Kerbal Space Program, its expansions, Breaking Ground and Making History, and the mods Restock and Restock+.  The parts which are specifically affected by Restock/Restock+ are indicated with **BOLD PART NAMES**, while parts that Restock/Restock+ does not affect (aside from possibly adding depthmasks) are indicated with _italics_
 
@@ -862,37 +862,37 @@ ________________________________________________________________________________
 <details>
 <summary>▌ E L E C T R I C A L ▐</summary>
 
-### 11/22
+### 22/22
 
 ✔️ 	**Fuel Cell**												[FuelCell]
 
 ✔️ 	**Fuel Cell Array**											[FuelCellArray]
 
-🔲	**Gigantor XL Solar Array**											[largeSolarPanel]
+✔️	**Gigantor XL Solar Array**											[largeSolarPanel]
 
 ✔️	**NH-24 Monopropellant APU**										[restock-apu-radial-1]
 
-🔲	**OX-10C Photovoltaic Panels**										[solarPanelOX10C]
+✔️	**OX-10C Photovoltaic Panels**										[solarPanelOX10C]
 
-🔲	**OX-10L 1x5 Photovoltaic Panels**										[solarPanelOX10L]
+✔️	**OX-10L 1x5 Photovoltaic Panels**										[solarPanelOX10L]
 
-🔲	**OX-4 1x6 Photovoltaic Panels**										[solarPanels4]
+✔️	**OX-4 1x6 Photovoltaic Panels**										[solarPanels4]
 
-🔲	**OX-4W 3x2 Photovoltaic Panels**										[solarPanels3]
+✔️	**OX-4W 3x2 Photovoltaic Panels**										[solarPanels3]
 
-🔲	**OX-STAT Photovoltaic Panels**										[solarPanels5]
+✔️	**OX-STAT Photovoltaic Panels**										[solarPanels5]
 
-🔲	**OX-STAT-XL Photovoltaic Panels**										[LgRadialSolarPanel]
+✔️	**OX-STAT-XL Photovoltaic Panels**										[LgRadialSolarPanel]
 
 ✔️	**PB-NUK Radioisotope Thermoelectric Generator**								[rtg]
 
-🔲	**SP-10C Photovoltaic Panels**										[solarPanelSP10C]
+✔️	**SP-10C Photovoltaic Panels**										[solarPanelSP10C]
 
-🔲	**SP-10L 1x5 Photovoltaic Panels**										[solarPanelSP10L]
+✔️	**SP-10L 1x5 Photovoltaic Panels**										[solarPanelSP10L]
 
-🔲	**SP-L 1x6 Photovoltaic Panels**										[solarPanels2]
+✔️	**SP-L 1x6 Photovoltaic Panels**										[solarPanels2]
 
-🔲	**SP-W 3x2 Photovoltaic Panels**										[solarPanels1]
+✔️	**SP-W 3x2 Photovoltaic Panels**										[solarPanels1]
 
 ✔️	**Z-100 Rechargable Battery Pack**										[batteryPack]
 
