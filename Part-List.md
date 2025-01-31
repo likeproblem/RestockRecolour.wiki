@@ -1,5 +1,5 @@
 ![image](https://github.com/user-attachments/assets/40c542ef-8baa-40dd-97ef-0c73e91bdf65)
-# Parts Completed: 217/340 [63.8%]
+# Parts Completed: 220/340 [64.7%]
 
 This Wiki details the parts which RestockRecolour will be working with.  Because of the complicated nature of this mod, this list consists of **ALL** parts that would appear if a user were to install Kerbal Space Program, its expansions, Breaking Ground and Making History, and the mods Restock and Restock+.  The parts which are specifically affected by Restock/Restock+ are indicated with **BOLD PART NAMES**, while parts that Restock/Restock+ does not affect (aside from possibly adding depthmasks) are indicated with _italics_
 
@@ -104,7 +104,7 @@ ________________________________________________________________________________
 <details>
 <summary>▌F U E L _ T A N K ▐</summary>
 
-### 37/55
+### 38/55
 
 --	_2.5m to MK2 Adapter_									[adapterSize2-Mk2]
 
@@ -152,7 +152,7 @@ ________________________________________________________________________________
 
 🔲	**FL-TX900 Fuel Tank**									[Size1p5_Tank_03]
 
-🔲	**FTE-1 Drain Valve**								[ReleaseValve]
+✔️	**FTE-1 Drain Valve**								[ReleaseValve]
 
 🔲	**FTX-2 External Fuel Duct**						[fuelLine]
 
@@ -528,17 +528,17 @@ ________________________________________________________________________________
 <details>
 <summary>▌ C O U P L I N G ▐</summary>
 
-### 24/32
+### 26/32
 
 ✔️	**Advanced Grabbing Unit**								[GrapplingDevice]
 
 ✔️	**Advanced Grabbing Unit Jr.**							[smallClaw]
 
-🔲	**Clamp-O-Tron Docking Port**							[dockingPort2]
+✔️	**Clamp-O-Tron Docking Port**							[dockingPort2]
 
 🔲	**Clamp-O-Tron Docking Port 'Grande'**					[restock-docking-375-1]
 
-🔲	**Clamp-O-Tron Docking Port Jr.**						[dockingPort3]
+✔️	**Clamp-O-Tron Docking Port Jr.**						[dockingPort3]
 
 🔲	**Clamp-O-Tron Docking Port Sr.**						[dockingPortLarge]
 
@@ -860,7 +860,7 @@ ________________________________________________________________________________
 
 </details>
 <details>
-<summary>▌ E L E C T R I C A L ▐</summary>
+<summary>✔️▌ E L E C T R I C A L ▐</summary>
 
 ### 22/22
 
