@@ -17,6 +17,5 @@
 # **Spartwo**
 
 * Radiators
-* Strut Connector
-* Fuel Line
+* Can I do the heatshields instead?
 * likeproblem cockpit masks but with painted glass variants
