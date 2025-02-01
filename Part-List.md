@@ -104,7 +104,7 @@ ________________________________________________________________________________
 <details>
 <summary>▌F U E L _ T A N K ▐</summary>
 
-### 38/55
+### 39/55
 
 --	_2.5m to MK2 Adapter_									[adapterSize2-Mk2]
 
@@ -154,7 +154,7 @@ ________________________________________________________________________________
 
 ✔️	**FTE-1 Drain Valve**								[ReleaseValve]
 
-🔲	**FTX-2 External Fuel Duct**						[fuelLine]
+✔️	**FTX-2 External Fuel Duct**						[fuelLine]
 
 ✔️	**Jumbo Holding Tank**									[restock-oretank-375-1]
 
