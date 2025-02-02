@@ -1,5 +1,5 @@
 ![image](https://github.com/user-attachments/assets/40c542ef-8baa-40dd-97ef-0c73e91bdf65)
-# Parts Completed: 222/340 [65.2%]
+# Parts Completed: 225/340 [66.1%]
 
 This Wiki details the parts which RestockRecolour will be working with.  Because of the complicated nature of this mod, this list consists of **ALL** parts that would appear if a user were to install Kerbal Space Program, its expansions, Breaking Ground and Making History, and the mods Restock and Restock+.  The parts which are specifically affected by Restock/Restock+ are indicated with **BOLD PART NAMES**, while parts that Restock/Restock+ does not affect (aside from possibly adding depthmasks) are indicated with _italics_
 
@@ -832,7 +832,7 @@ ________________________________________________________________________________
 <details>
 <summary>▌ T H E R M A L ▐</summary>
 
-### 1/12
+### 4/12
 
 🔲	**Heat Shield (0.625m)**								[HeatShield0]
 
@@ -846,11 +846,11 @@ ________________________________________________________________________________
 
 🔲	**Heat Shield (3.75m)**									[HeatShield3]
 
-🔲	**Radiatior Panel (edge)**								[radPanelEdge]
+✔️	**Radiatior Panel (edge)**								[radPanelEdge]
 
-🔲	**Radiatior Panel (large)**							[radPanelLg]	
+✔️	**Radiatior Panel (large)**							[radPanelLg]	
 
-🔲	**Radiatior Panel (small)**								[radPanelSm]
+✔️	**Radiatior Panel (small)**								[radPanelSm]
 
 🔲	**Thermal Control System (large)**						[foldingRadLarge]
 
