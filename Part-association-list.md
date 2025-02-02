@@ -17,4 +17,6 @@
 # **Spartwo**
 
 * Can I do the heatshields?
+* Service Bays(the 3 inline ones)
+* The rest of the structural parts
 * likeproblem cockpit masks but with painted glass variants
