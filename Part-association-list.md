@@ -16,6 +16,6 @@
 
 # **Spartwo**
 
-* Radiators
+* Deployable Radiators
 * Can I do the heatshields instead?
 * likeproblem cockpit masks but with painted glass variants
