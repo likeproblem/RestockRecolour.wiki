@@ -16,8 +16,7 @@
 
 # **Spartwo**
 
-* Can I do the heatshields?
+* All thermal parts
 * Service Bays(the 3 inline ones)
 * The rest of the structural parts
-* [Unpushed] Station Hub Fix
 * likeproblem cockpit masks but with painted glass variants
