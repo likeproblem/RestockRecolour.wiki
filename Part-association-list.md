@@ -3,7 +3,6 @@
 * Mite
 * 5m Fuel Tank engine coupler(unpushed)
 * Fix ladders
-* Other 4 Heatshields
 * RoverMate
 * Swivel
 
@@ -16,7 +15,6 @@
 
 # **Spartwo**
 
-* All thermal parts
 * Service Bays(the 3 inline ones)
-* The rest of the structural parts
+* The rest of the structural stuff probably
 * likeproblem cockpit masks but with painted glass variants
