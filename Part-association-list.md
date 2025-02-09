@@ -16,5 +16,6 @@
 # **Spartwo**
 
 * Service Bays(the 3 inline ones)
+* Trussy decoupler [Size1p5_Strut_Decoupler]
 * The rest of the structural stuff probably
 * likeproblem cockpit masks but with painted glass variants
