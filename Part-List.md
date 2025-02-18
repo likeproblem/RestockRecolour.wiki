@@ -1,5 +1,5 @@
 ![image](https://github.com/user-attachments/assets/40c542ef-8baa-40dd-97ef-0c73e91bdf65)
-# Parts Completed: 233/340 [68.5%]
+# Parts Completed: 237/340 [69.7%]
 
 This Wiki details the parts which RestockRecolour will be working with.  Because of the complicated nature of this mod, this list consists of **ALL** parts that would appear if a user were to install Kerbal Space Program, its expansions, Breaking Ground and Making History, and the mods Restock and Restock+.  The parts which are specifically affected by Restock/Restock+ are indicated with **BOLD PART NAMES**, while parts that Restock/Restock+ does not affect (aside from possibly adding depthmasks) are indicated with _italics_
 
@@ -528,7 +528,7 @@ ________________________________________________________________________________
 <details>
 <summary>▌ C O U P L I N G ▐</summary>
 
-### 26/32
+### 27/32
 
 ✔️❗	**Advanced Grabbing Unit**								[GrapplingDevice]
 
@@ -562,7 +562,7 @@ ________________________________________________________________________________
 
 🔲	**MK2 Clamp-O-Tron**									[mk2DockingPort]
 
-🔲	**Size 1.5 Decoupler**									[Size1p5_Strut_Decoupler]
+✔️	**Size 1.5 Decoupler**									[Size1p5_Strut_Decoupler]
 
 ✔️	**TD-06 Decoupler**						 				[Decoupler_0]
 
@@ -598,7 +598,7 @@ ________________________________________________________________________________
 <details>
 <summary>▌ P A Y L O A D ▐</summary>
 
-### 0/12
+### 3/12
 
 🔲	**AE-FF0 Airstream Protective Shell**					[restock-fairing-base-0625-1]
 
@@ -630,11 +630,11 @@ ________________________________________________________________________________
 
 🔲	**Service Bay (2.5m)**									[ServiceBay_250_v2]
 
-🔲	**SM-18 Service Module**								[ServiceModule18]
+✔️	**SM-18 Service Module**								[ServiceModule18]
 
-🔲	**SM-25 Service Module**								[ServiceModule25]
+✔️	**SM-25 Service Module**								[ServiceModule25]
 
-🔲	**SM-6A Service Module**								[Size1to0ServiceModule]
+✔️	**SM-6A Service Module**								[Size1to0ServiceModule]
 
 
 </details>
