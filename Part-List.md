@@ -33,7 +33,7 @@ ________________________________________________________________________________
 * 🔄 Indicates a part which has **working** recolors that is entirely missing recolors for one or more of its variants.  Such parts _may_ call for the more complicated 'VariantSwitch'-style recolors or Spartwo's method.  These parts need more attention.
 _________________________________________________________________________________
 <details>
-<summary>▌C O M M A N D▐</summary>
+<summary>✔️▌C O M M A N D▐</summary>
 
 ### 15/22
 
@@ -65,7 +65,7 @@ ________________________________________________________________________________
 		
 --	_MK2 Inline Cockpit_									[mk2Cockpit_Inline]
 	
-🔲	**MK2 Lander Can**										[mk2LanderCabin_v2]
+✔️	**MK2 Lander Can**										[mk2LanderCabin_v2]
 
 --	_MK3 Cockpit_											[mk3Cockpit_Shuttle]	
 
@@ -75,17 +75,17 @@ ________________________________________________________________________________
 	
 ✅	_Munar Excursion Module (M.E.M.)_						[MEMLander]
 		
-🔲	**Probodyne HECS**										[probeCoreHex_v2]
+✔️	**Probodyne HECS**										[probeCoreHex_v2]
 	
-🔲	**Probodyne HECS2**										[HECS2_ProbeCore]
+✔️	**Probodyne HECS2**										[HECS2_ProbeCore]
 		
-🔲	**Probodyne OCTO**										[probeCoreOcto_v2]
+✔️	**Probodyne OCTO**										[probeCoreOcto_v2]
 		
-🔲	**Probodyne OCTO2**										[probeCoreOcto2_v2]
+✔️	**Probodyne OCTO2**										[probeCoreOcto2_v2]
 		
-🔲	**Probodyne QBE**										[probeCoreCube]
+✔️	**Probodyne QBE**										[probeCoreCube]
 			
-🔲	**Probodyne RoveMate**									[roverBody_v2]	
+✔️	**Probodyne RoveMate**									[roverBody_v2]	
 		
 ✔️❗	**Probodyne Stayputnik**								[probeCoreSphere_v2]	
 	
@@ -526,7 +526,7 @@ ________________________________________________________________________________
 
 </details>
 <details>
-<summary>▌ C O U P L I N G ▐</summary>
+<summary>✔️▌ C O U P L I N G ▐</summary>
 
 ### 27/32
 
@@ -536,11 +536,11 @@ ________________________________________________________________________________
 
 ✔️	**Clamp-O-Tron Docking Port**							[dockingPort2]
 
-🔲	**Clamp-O-Tron Docking Port 'Grande'**					[restock-docking-375-1]
+✔️	**Clamp-O-Tron Docking Port 'Grande'**					[restock-docking-375-1]
 
 ✔️	**Clamp-O-Tron Docking Port Jr.**						[dockingPort3]
 
-🔲	**Clamp-O-Tron Docking Port Sr.**						[dockingPortLarge]
+✔️	**Clamp-O-Tron Docking Port Sr.**						[dockingPortLarge]
 
 ✔️	**Clamp-O-Tron Shielded Docking Port**					[dockingPort1]
 
@@ -556,11 +556,11 @@ ________________________________________________________________________________
 
 ✔️	**Hydraulic Detachment Manifold**						[radialDecoupler1-2]
 
-🔲	**Inflatable Airlock**									[InflatableAirlock]
+✔️	**Inflatable Airlock**									[InflatableAirlock]
 
 ✔️	**Inline Clamp-O-Tron**									[dockingPortLateral]
 
-🔲	**MK2 Clamp-O-Tron**									[mk2DockingPort]
+✔️	**MK2 Clamp-O-Tron**									[mk2DockingPort]
 
 ✔️	**Size 1.5 Decoupler**									[Size1p5_Strut_Decoupler]
 
