@@ -35,7 +35,7 @@ ________________________________________________________________________________
 <details>
 <summary>✔️▌C O M M A N D▐</summary>
 
-### 15/22
+### 22/22
 
 ✔️	**EAS-1 External Command Seat**							[seatExternalCmd]
 
@@ -528,7 +528,7 @@ ________________________________________________________________________________
 <details>
 <summary>✔️▌ C O U P L I N G ▐</summary>
 
-### 27/32
+### 32/32
 
 ✔️❗	**Advanced Grabbing Unit**								[GrapplingDevice]
 
