@@ -4,10 +4,10 @@
 
 This is going to become a gallery for the completed recolors.  The idea is that pictures of individual parts can be added as they are added as recolo(u)rs, to make things simpler for our system of multiple contributors.  Please note, as this is an open-development work-in-progress, this section will periodically fall behind the reality, but it will (once I've put some more work into it) give people an idea of what our recolored parts actually look like, and to give people a visual understanding of the magnitude of the work completed so far.
 
-## [Parts Completed: 237/340 [69.7%](https://github.com/likeproblem/RestockRecolour/wiki/Part-List)
+## [Parts Completed: 249/340 [73.2%](https://github.com/likeproblem/RestockRecolour/wiki/Part-List)
 
 <details>
-<summary>▌C O M M A N D▐ 68% </summary>
+<summary>▌C O M M A N D▐ 💯 </summary>
 
 ![image](https://github.com/user-attachments/assets/9d399e2d-c199-4be9-9530-48dcb92b3a47)
 ![screenshot52](https://github.com/user-attachments/assets/3425444a-2199-4d6a-859e-4eb0f44fe755)
@@ -42,7 +42,7 @@ This is going to become a gallery for the completed recolors.  The idea is that 
 
 </details>
 <details>
-<summary>▌ C O U P L I N G ▐ 81% </summary>
+<summary>▌ C O U P L I N G ▐ 💯 </summary>
 
 ![image](https://github.com/user-attachments/assets/274462fc-eb80-4a5c-9271-7997b9442c53)
 
