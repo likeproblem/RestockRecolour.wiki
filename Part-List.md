@@ -1,5 +1,5 @@
 ![image](https://github.com/user-attachments/assets/40c542ef-8baa-40dd-97ef-0c73e91bdf65)
-# Parts Completed: 252/340 [74.1%]
+# Parts Completed: 280/340(?, might be a miscount) [82%]
 
 This Wiki details the parts which RestockRecolour will be working with.  Because of the complicated nature of this mod, this list consists of **ALL** parts that would appear if a user were to install Kerbal Space Program, its expansions, Breaking Ground and Making History, and the mods Restock and Restock+.  The parts which are specifically affected by Restock/Restock+ are indicated with **BOLD PART NAMES**, while parts that Restock/Restock+ does not affect (aside from possibly adding depthmasks) are indicated with _italics_
 
@@ -268,19 +268,19 @@ ________________________________________________________________________________
 <details>
 <summary>▌ E N G I N E ▐</summary>
 
-### 7/43
+### 30/43
 
-🔲	**24-77 "Twitch" Liquid Fuel Engine**					[smallRadialEngine_v2]
+✔️	**24-77 "Twitch" Liquid Fuel Engine**					[smallRadialEngine_v2]
 
-🔲	**48-7S "Spark" Liquid Fuel Engine**					[liquidEngineMini_v2]
+✔️	**48-7S "Spark" Liquid Fuel Engine**					[liquidEngineMini_v2]
 
-🔲	**BACC "Thumper" Solid Fuel Booster**					[solidBooster1-1]
+✔️	**BACC "Thumper" Solid Fuel Booster**					[solidBooster1-1]
 
 ✔️	**CR-7 R.A.P.I.E.R. Engine**							[RAPIER]
 
-🔲	**F3S0 "Shrimp" Solid Fuel Booster**					[Shrimp]
+✔️	**F3S0 "Shrimp" Solid Fuel Booster**					[Shrimp]
 
-🔲	**FM1 "Mite" Solid Fuel Booster**						[Mite]
+✔️	**FM1 "Mite" Solid Fuel Booster**						[Mite]
 
 ✔️	**IX-6315 "Dawn" Electric Propulsion System**			[ionEngine]
 
@@ -302,35 +302,35 @@ ________________________________________________________________________________
 
 🔲	**KR-10A 'Corgi' Liquid Fuel Engine Cluster**			[restock-engine-375-corgi]
 
-🔲	**LFB KR-1x2 "Twin-Boar" Liquid Fuel Engine**			[Size2LFB_v2]
+✔️	**LFB KR-1x2 "Twin-Boar" Liquid Fuel Engine**			[Size2LFB_v2]
 
-🔲	**LV-1 "Ant" Liquid Fuel Engine**						[microEngine_v2]
+✔️	**LV-1 "Ant" Liquid Fuel Engine**						[microEngine_v2]
 
-🔲	**LV-1R "Spider" Liquid Fuel Engine**					[radialEngineMini_v2]
+✔️	**LV-1R "Spider" Liquid Fuel Engine**					[radialEngineMini_v2]
 
-🔲	**LV-303 "Pug" Liquid Fuel Engine**					[restock-engine-125-pug]
+✔️	**LV-303 "Pug" Liquid Fuel Engine**					[restock-engine-125-pug]
 
-🔲	**LV-909 "Terrier" Liquid Fuel Engine**					[liquidEngine3_v2]
+✔️	**LV-909 "Terrier" Liquid Fuel Engine**					[liquidEngine3_v2]
 
-🔲	**LV-N "Nerv" Atomic Rocket Motor**						[nuclearEngine]
+✔️	**LV-N "Nerv" Atomic Rocket Motor**						[nuclearEngine]
 
-🔲	**LV-N410 'Cherenkov' Atomic Rocket Motor**				[restock-engine-cherenkov]
+✔️	**LV-N410 'Cherenkov' Atomic Rocket Motor**				[restock-engine-cherenkov]
 
-🔲	**LV-T15 'Valiant' Liquid Fuel Engine**					[restock-engine-125-valiant]
+✔️	**LV-T15 'Valiant' Liquid Fuel Engine**					[restock-engine-125-valiant]
 
-🔲	**LV-T30 "Reliant" Liquid Fuel Engine**					[liquidEngine_v2]
+✔️	**LV-T30 "Reliant" Liquid Fuel Engine**					[liquidEngine_v2]
 
-🔲	**LV-T45 "Swivel" Liquid Fuel Engine** 					[liquidEngine2_v2]
+✔️	**LV-T45 "Swivel" Liquid Fuel Engine** 					[liquidEngine2_v2]
 
-🔲	**LV-T91 "Cheetah" Liquid Fuel Engine** 				[LiquidEngineLV-T91]
+✔️	**LV-T91 "Cheetah" Liquid Fuel Engine** 				[LiquidEngineLV-T91]
 
 🔲	**LV-TX87 "Bobcat" Liquid Fuel Engine**					[LiquidEngineLV-TX87]
 
-🔲	**Mk-1H 'Torch' Liquid Fuel Engine**					[restock-engine-torch]
+✔️	**Mk-1H 'Torch' Liquid Fuel Engine**					[restock-engine-torch]
 
-❓	_MK-55 "Thud" Liquid Fuel Engine_						[radialLiquidEngine1-2]
+✔️	_MK-55 "Thud" Liquid Fuel Engine_						[radialLiquidEngine1-2]
 
-🔲	**O-10 "Puff" MonoPropellant Fuel Engine**				[omsEngine]
+✔️	**O-10 "Puff" MonoPropellant Fuel Engine**				[omsEngine]
 
 🔲	**RE-I2 "Skiff" Liquid Fuel Engine**					[LiquidEngineRE-I2]
 
@@ -338,17 +338,17 @@ ________________________________________________________________________________
 
 🔲	**RE-J10 "Wolfhound" Liquid Fuel Engine**				[LiquidEngineRE-J10]
 
-🔲	**RE-L10 "Poodle"	Liquid Fuel Engine**					liquidEngine2-2_v2]
+✔️	**RE-L10 "Poodle"	Liquid Fuel Engine**					[liquidEngine2-2_v2]
 
 ✔️	**RE-M3 "Mainsail" Liquid Fuel Engine**					[liquidEngineMainsail_v2]
 
-🔲	**RK-7 "Kodiak" Liquid Fuel Engine**					[LiquidEngineRK-7]
+✔️	**RK-7 "Kodiak" Liquid Fuel Engine**					[LiquidEngineRK-7]
 
 ✔️	**RT-10 "Hammer" Solid Fuel Booster**					[solidBooster_v2]
 
 ✔️	**RT-5 "Flea" Solid Fuel Booster**						[solidBooster_sm_v2]
 
-🔲	**RV-1 "Cub" Vernier Engine**							[LiquidEngineRV-1]
+✔️	**RV-1 "Cub" Vernier Engine**							[LiquidEngineRV-1]
 
 🔲	**S1 SRB-K25k "Kickback" Solid Fuel Booster**			[MassiveBooster]
 
@@ -360,7 +360,7 @@ ________________________________________________________________________________
 
 🔲	**S3 KS-25x4 "Mammoth" Liquid Fuel Engine**				[Size3EngineCluster]
 
-🔲	**Sepratron I**											[sepMotor1]
+✔️	**Sepratron I**											[sepMotor1]
 
 ✔️	**T-1 Toroidal Aerospike "Dart" Liquid Fuel Engine**	[toroidalAerospike]
 
@@ -598,7 +598,7 @@ ________________________________________________________________________________
 <details>
 <summary>▌ P A Y L O A D ▐</summary>
 
-### 3/12
+### 6/12
 
 🔲	**AE-FF0 Airstream Protective Shell**					[restock-fairing-base-0625-1]
 
@@ -624,11 +624,11 @@ ________________________________________________________________________________
 
 --	_Mk3 Cargo Ramp_										[mk3CargoRamp]
 
-🔲	**Service Bay (1.25m)**									[ServiceBay_125_v2]
+✔️	**Service Bay (1.25m)**									[ServiceBay_125_v2]
 
-🔲	**Service Bay (1.875m)**								[restock-service-bay-1875-1]
+✔️	**Service Bay (1.875m)**								[restock-service-bay-1875-1]
 
-🔲	**Service Bay (2.5m)**									[ServiceBay_250_v2]
+✔️	**Service Bay (2.5m)**									[ServiceBay_250_v2]
 
 ✔️	**SM-18 Service Module**								[ServiceModule18]
 
@@ -655,7 +655,7 @@ ________________________________________________________________________________
 <details>
 <summary>▌ A E R O ▐</summary>
 
-### 7/13 
+### 8/13 
 
 --	_A.I.R.B.R.A.K.E.S._									[airbrake1]
 
@@ -723,19 +723,13 @@ ________________________________________________________________________________
 
 🔲	**Protective Rocket Nose Cone Mk7**					[rocketNoseCone_v3]
 
-🔲	**Protective Rocket Nose Cone Mk5A**					[Size_1_5_Cone]
+✔️	**Protective Rocket Nose Cone Mk5A**					[Size_1_5_Cone]
 
 --	_R-062 Ducted Fan Blade_							[smallFanBlade]
 
 --	_R-12 Ducted Fan Blade_								[mediumFanBlade]
 
 --	_R-25 Ducted Fan Blade_								[largeFanBlade]
-
---	_R-062 Ducted Fan Blade_								[smallFanBlade]
-
---	_R-062 Ducted Fan Blade_							[smallFanBlade]
-
---	_R-062 Ducted Fan Blade_								[smallFanBlade]
 
 --	_S-062 Fan Shroud_									[FanShroud_01]
 
