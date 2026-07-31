@@ -1,5 +1,5 @@
 ![image](https://github.com/user-attachments/assets/40c542ef-8baa-40dd-97ef-0c73e91bdf65)
-# Parts Completed: 280/340(?, might be a miscount) [82%]
+# Parts Completed: 282/340(?, might be a miscount) [83%]
 
 This Wiki details the parts which RestockRecolour will be working with.  Because of the complicated nature of this mod, this list consists of **ALL** parts that would appear if a user were to install Kerbal Space Program, its expansions, Breaking Ground and Making History, and the mods Restock and Restock+.  The parts which are specifically affected by Restock/Restock+ are indicated with **BOLD PART NAMES**, while parts that Restock/Restock+ does not affect (aside from possibly adding depthmasks) are indicated with _italics_
 
@@ -655,7 +655,7 @@ ________________________________________________________________________________
 <details>
 <summary>▌ A E R O ▐</summary>
 
-### 8/13 
+### 10/13 
 
 --	_A.I.R.B.R.A.K.E.S._									[airbrake1]
 
@@ -665,9 +665,9 @@ ________________________________________________________________________________
 
 --	_Advanced Canard	_									[AdvancedCanard]
 
-🔲	**Advanced Nose Cone - Type A**							[pointyNoseConeA]
+✔️	**Advanced Nose Cone - Type A**							[pointyNoseConeA]
 
-🔲	**Advanced Nose Cone - Type B**						[pointyNoseConeB]
+✔️	**Advanced Nose Cone - Type B**						[pointyNoseConeB]
 
 ✔️	**Aeroynamic Nose Cone**								[noseCone]
 
