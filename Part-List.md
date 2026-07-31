@@ -11,9 +11,9 @@ ________________________________________________________________________________
 
 * 🔲  Restock/Restock+ Part without a recolor
 
-* ✔️  Restock/Restock+ Part with completed recolor
+* ✔️  Restock/Restock+ Part with completed recolor AT LEAST for default variant
 
-* ✔️❗  Restock/Restock+ Part with completed recolor that has some kind of variant issue that needs fixing 
+* ✔️❗  Restock/Restock+ Part with completed recolor that has issues
 
 * 🔲❗ Restock/Restock+ Part without a recolor that has false TURD recolour, will need **!MODULE[KSPTextureSwitch],* {}**
 ____________________________________________________________________________________
@@ -47,7 +47,7 @@ ________________________________________________________________________________
 
 --	_MK1 Cockpit_											[Mark1Cockpit]
 
-✔️❗	**MK1 Command Pod**									[mk1pod_v2]
+✔️	**MK1 Command Pod**									[mk1pod_v2]
 
 --	_MK1 Inline Cockpit_									[Mark2Cockpit]
 
@@ -87,7 +87,7 @@ ________________________________________________________________________________
 			
 ✔️	**Probodyne RoveMate**									[roverBody_v2]	
 		
-✔️❗	**Probodyne Stayputnik**								[probeCoreSphere_v2]	
+✔️	**Probodyne Stayputnik**								[probeCoreSphere_v2]	
 	
 ✔️	**RC-001S Remote Guidance Unit**						[probeStackSmall]
 		
@@ -210,15 +210,15 @@ ________________________________________________________________________________
 
 --	_NCS Adapter_										[noseConeAdapter]
 
-✔️❗	**Oscar-A Liquid Fuel Tank**							[restock-fuel-tank-0625-5]
+✔️	**Oscar-A Liquid Fuel Tank**							[restock-fuel-tank-0625-5]
 
-✔️❗	**Oscar-B Liquid Fuel Tank**							[miniFuelTank]
+✔️	**Oscar-B Liquid Fuel Tank**							[miniFuelTank]
 
-✔️❗	**Oscar-C Liquid Fuel Tank**							[restock-fuel-tank-0625-3]
+✔️	**Oscar-C Liquid Fuel Tank**							[restock-fuel-tank-0625-3]
 
-✔️❗	**Oscar-D Liquid Fuel Tank**							[restock-fuel-tank-0625-2]
+✔️	**Oscar-D Liquid Fuel Tank**							[restock-fuel-tank-0625-2]
 
-✔️❗	**Oscar-E Liquid Fuel Tank**							[restock-fuel-tank-0625-1]
+✔️	**Oscar-E Liquid Fuel Tank**							[restock-fuel-tank-0625-1]
 
 🔲	**Oscar-O Liquid Fuel Tank Hemispherical Liquid Fuel Tank**     [restock-fueltank-sphere-0625-1]
 
@@ -304,9 +304,9 @@ ________________________________________________________________________________
 
 ✔️	**LFB KR-1x2 "Twin-Boar" Liquid Fuel Engine**			[Size2LFB_v2]
 
-✔️	**LV-1 "Ant" Liquid Fuel Engine**						[microEngine_v2]
+✔️❗	**LV-1 "Ant" Liquid Fuel Engine**						[microEngine_v2]
 
-✔️	**LV-1R "Spider" Liquid Fuel Engine**					[radialEngineMini_v2]
+✔️❗	**LV-1R "Spider" Liquid Fuel Engine**					[radialEngineMini_v2]
 
 ✔️	**LV-303 "Pug" Liquid Fuel Engine**					[restock-engine-125-pug]
 
@@ -314,7 +314,7 @@ ________________________________________________________________________________
 
 ✔️	**LV-N "Nerv" Atomic Rocket Motor**						[nuclearEngine]
 
-✔️	**LV-N410 'Cherenkov' Atomic Rocket Motor**				[restock-engine-cherenkov]
+✔️❗	**LV-N410 'Cherenkov' Atomic Rocket Motor**				[restock-engine-cherenkov]
 
 ✔️	**LV-T15 'Valiant' Liquid Fuel Engine**					[restock-engine-125-valiant]
 
@@ -384,13 +384,13 @@ ________________________________________________________________________________
 	
 ✔️	**Place Anywhere 7 Linear RCS Port**					[linearRcs]
 
-✔️❗	**RV-105 RCS Thruster Block**							[RCSBlock_v2]
+✔️	**RV-105 RCS Thruster Block**							[RCSBlock_v2]
 
 ✔️	**RV-105-A RCS Thruster Block**							[restock-rcs-block-multi-2]
 
 ✔️	**RV-1X Variable Thruster Block**						[RCSblock_01_small]
 
-✔️❗	**RV-1X-A RCS Thruster Block**							[restock-rcs-block-multi-mini-2]
+✔️	**RV-1X-A RCS Thruster Block**							[restock-rcs-block-multi-mini-2]
 
 ✔️	**Small Inline Reaction Wheel**							[sasModule]
 
@@ -723,7 +723,7 @@ ________________________________________________________________________________
 
 🔲	**Protective Rocket Nose Cone Mk7**					[rocketNoseCone_v3]
 
-✔️	**Protective Rocket Nose Cone Mk5A**					[Size_1_5_Cone]
+✔️❗❗	**Protective Rocket Nose Cone Mk5A**					[Size_1_5_Cone]
 
 --	_R-062 Ducted Fan Blade_							[smallFanBlade]
 
