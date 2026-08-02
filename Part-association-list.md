@@ -2,7 +2,6 @@
 
 * xenon tanks(and whatever fuel tanks at hand)
 * landing struts
-* look into the fairings
 
 # **UncleMateo**
 
