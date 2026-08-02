@@ -1,5 +1,5 @@
 ![image](https://github.com/user-attachments/assets/40c542ef-8baa-40dd-97ef-0c73e91bdf65)
-# Parts Completed: 288/340(?, might be a miscount) [85%]
+# Parts Completed: 289/340(?, might be a miscount) [85%]
 
 This Wiki details the parts which RestockRecolour will be working with.  Because of the complicated nature of this mod, this list consists of **ALL** parts that would appear if a user were to install Kerbal Space Program, its expansions, Breaking Ground and Making History, and the mods Restock and Restock+.  The parts which are specifically affected by Restock/Restock+ are indicated with **BOLD PART NAMES**, while parts that Restock/Restock+ does not affect (aside from possibly adding depthmasks) are indicated with _italics_
 
@@ -655,7 +655,7 @@ ________________________________________________________________________________
 <details>
 <summary>▌ A E R O ▐</summary>
 
-### 10/13 
+### 11/13 
 
 --	_A.I.R.B.R.A.K.E.S._									[airbrake1]
 
@@ -719,11 +719,11 @@ ________________________________________________________________________________
 
 🔲	**Protective Rocket Nose Cone Mk12A**					[rocketNoseConeSize3]
 
-🔲	**Protective Rocket Nose Cone Mk16A**					[rocketNoseConeSize4]
+✔️	**Protective Rocket Nose Cone Mk16A**					[rocketNoseConeSize4]
 
 🔲	**Protective Rocket Nose Cone Mk7**					[rocketNoseCone_v3]
 
-✔️❗❗	**Protective Rocket Nose Cone Mk5A**					[Size_1_5_Cone]
+✔️	**Protective Rocket Nose Cone Mk5A**					[Size_1_5_Cone]
 
 --	_R-062 Ducted Fan Blade_							[smallFanBlade]
 
