@@ -1,5 +1,5 @@
 ![image](https://github.com/user-attachments/assets/40c542ef-8baa-40dd-97ef-0c73e91bdf65)
-# Parts Completed: 283/340(?, might be a miscount) [83%]
+# Parts Completed: 288/340(?, might be a miscount) [85%]
 
 This Wiki details the parts which RestockRecolour will be working with.  Because of the complicated nature of this mod, this list consists of **ALL** parts that would appear if a user were to install Kerbal Space Program, its expansions, Breaking Ground and Making History, and the mods Restock and Restock+.  The parts which are specifically affected by Restock/Restock+ are indicated with **BOLD PART NAMES**, while parts that Restock/Restock+ does not affect (aside from possibly adding depthmasks) are indicated with _italics_
 
@@ -598,19 +598,19 @@ ________________________________________________________________________________
 <details>
 <summary>▌ P A Y L O A D ▐</summary>
 
-### 7/12
+### 12/12
 
-🔲	**AE-FF0 Airstream Protective Shell**					[restock-fairing-base-0625-1]
+✔️❗	**AE-FF0 Airstream Protective Shell**					[restock-fairing-base-0625-1]
 
 ✔️❗	**AE-FF1 Airstream Protective Shell**					[fairingSize1]
 
-🔲	**AE-FF1.5 Airstream Protective Shell**					[fairingSize1p5]
+✔️❗	**AE-FF1.5 Airstream Protective Shell**					[fairingSize1p5]
 
-🔲	**AE-FF2 Airstream Protective Shell**					[fairingSize2]
+✔️❗	**AE-FF2 Airstream Protective Shell**					[fairingSize2]
 
-🔲	**AE-FF3 Airstream Protective Shell**					[fairingSize3]
+✔️❗	**AE-FF3 Airstream Protective Shell**					[fairingSize3]
 
-🔲	**AE-FF5 Airstream Protective Shell**					[fairingSize4]
+✔️❗	**AE-FF5 Airstream Protective Shell**					[fairingSize4]
 
 --	_Mk2 Cargo Bay CRG-04_								[mk2CargoBayS]
 
