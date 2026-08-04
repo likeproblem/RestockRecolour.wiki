@@ -2,7 +2,6 @@
 
 * xenon tanks(and whatever fuel tanks at hand)
 * landing struts
-* rest of nose cones, if you don't mind
 
 # **UncleMateo**
 
