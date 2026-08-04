@@ -1,5 +1,5 @@
 ![image](https://github.com/user-attachments/assets/40c542ef-8baa-40dd-97ef-0c73e91bdf65)
-# Parts Completed: 304/340(?, might be a miscount) [89%]
+# Parts Completed: 304/349(?, might be a miscount) [87%]
 
 This Wiki details the parts which RestockRecolour will be working with.  Because of the complicated nature of this mod, this list consists of **ALL** parts that would appear if a user were to install Kerbal Space Program, its expansions, Breaking Ground and Making History, and the mods Restock and Restock+.  The parts which are specifically affected by Restock/Restock+ are indicated with **BOLD PART NAMES**, while parts that Restock/Restock+ does not affect (aside from possibly adding depthmasks) are indicated with _italics_
 
@@ -104,7 +104,7 @@ ________________________________________________________________________________
 <details>
 <summary>▌F U E L _ T A N K ▐</summary>
 
-### 52/55
+### 52/64
 
 --	_2.5m to MK2 Adapter_									[adapterSize2-Mk2]
 
@@ -263,6 +263,24 @@ ________________________________________________________________________________
 ✔️	**Stratus-V Minified Monopropellant Tank**				[monopropMiniSphere]
 
 ✔️	**Stratus-V Roundified Monopropellant Tank**			[radialRCSTank]
+
+🔲	**Kerbodyne S3-14400 Tank**								[Size3LargeTank]
+
+🔲	**Kerbodyne S3-7200 Tank**								[Size3MediumTank]
+
+🔲	**Kerbodyne S3-3600 Tank**								[Size3SmallTank]
+
+🔲	**Kerbodyne ADTP-2-3**								[Size3To2Adapter_v2]
+
+🔲	**Kerbodyne S3-S4 Adapter Tank**								[Size3_Size4_Adapter_01]
+
+🔲	**Kerbodyne Engine Cluster Adapter Tank**								[Size4_EngineAdapter_01]
+
+🔲	**Kerbodyne S3-1800 Tank**								[restock-fuel-tank-375-4]
+
+🔲	**Kerbodyne S3-900R Hemispherical Liquid Fuel Tank**								[restock-fueltank-sphere-375-1]
+
+🔲	**Kerbodyne S3-3600 Nosecone**								[restock-nosecone-375-1]
 
 </details>
 <details>
