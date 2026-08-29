@@ -3,7 +3,8 @@
 * landing struts
 
 # **UncleMateo**
-* Working on [fireworksLauncherBig],[fireworksLauncherSmall],[HeatShield0]&[HeatShield3], which have some issues
+* changing gears to work on the three remaining 'Payload' service modules:
+  [ServiceModule18][ServiceModule25][Size1to0ServiceModule]
 
 # **EmberSkyMedia**
 * UNKNOWN
