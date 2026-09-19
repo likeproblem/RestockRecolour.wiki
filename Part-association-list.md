@@ -3,8 +3,7 @@
 * landing struts
 
 # **UncleMateo**
-* changing gears to work on the three remaining 'Payload' service modules:
-  [ServiceModule18][ServiceModule25][Size1to0ServiceModule]
+* Finishing the SRB engine parts: (MassiveBooster, Thoroughbred, Clydesdale, Pollux)
 
 # **EmberSkyMedia**
 * UNKNOWN
