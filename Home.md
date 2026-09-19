@@ -1,5 +1,7 @@
 ![image](https://github.com/user-attachments/assets/40c542ef-8baa-40dd-97ef-0c73e91bdf65)
 
+# NOT UPDATED, USE https://github.com/likeproblem/RestockRecolour/wiki/Part-List
+
 # Click a category to see screenshots
 
 This is going to become a gallery for the completed recolors.  The idea is that pictures of individual parts can be added as they are added as recolo(u)rs, to make things simpler for our system of multiple contributors.  Please note, as this is an open-development work-in-progress, this section will periodically fall behind the reality, but it will (once I've put some more work into it) give people an idea of what our recolored parts actually look like, and to give people a visual understanding of the magnitude of the work completed so far.
