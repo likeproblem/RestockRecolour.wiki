@@ -1,12 +1,15 @@
 # **likeproblem**
-* TO BE DETERMINED
+* ? ? ?
 
 # **UncleMateo**
-* Reached an impasse with the wheels in ground and instead I am chipping away at the remaining Engines.  Feel free to take a crack at wheels if you want.  I am taking a break from parts I already attempted so I don't get bogged down.
-* "Boar" Engine is done, more incoming.
+* _ALL ENGINES ARE FINISHED‼_
+* _ALL LANDING LEGS FINISHED‼_
+* Basically, I got this.  I can take us to 100% recolorable parts.  I just need a few more days.  Trust your Uncle.
+
+* **At this point, if you are working on ANY of the 19 unfinished parts you must let me know.  I am slaving away at the last remaining parts, and do not expect anyone else to join in before the final push to 100% recolorable parts.  I would welcome it, but if you do not communicate your intent, you'll definitely be wasting both of our efforts.**
 
 # **EmberSkyMedia**
-* TO BE DETERMINED
+* ? ? ?
 
 # **Spartwo**
-* TO BE DETERMINED
+* ? ? ?
