@@ -1,5 +1,5 @@
-![image](https://github.com/user-attachments/assets/40c542ef-8baa-40dd-97ef-0c73e91bdf65)
-# Parts Completed: 453/494 [91%]
+![image](https://spacedock.info/content/MrShelter_142311/Restock_Recolour/Restock_Recolour-1792200077.png)
+# Parts Completed: 494/494 [100%]
 
 This Wiki details the parts which RestockRecolour will be working with.  Because of the complicated nature of this mod, this list consists of **ALL** parts that would appear if a user were to install Kerbal Space Program, its expansions, Breaking Ground and Making History, and the mods Restock and Restock+.  The parts which are specifically affected by Restock/Restock+ are indicated with **BOLD PART NAMES**, while parts that Restock/Restock+ does not affect (aside from possibly adding depthmasks) are indicated with _italics_
 
@@ -93,15 +93,15 @@ ________________________________________________________________________________
 
 </details>
 <details>
-<summary>▌F U E L _ T A N K ▐</summary>
+<summary>✔️▌F U E L _ T A N K ▐</summary>
 
-### 78/87
+### 87/87
 
 ✅[adapterSize2-Mk2]
  
-🔲[adapterSize2-Size1]
+✔️[adapterSize2-Size1]
  
-🔲[adapterSize2-Size1Slant]
+✔️[adapterSize2-Size1Slant]
  
 ✔️[Size1p5_Size0_Adapter_01]
  
@@ -149,23 +149,23 @@ ________________________________________________________________________________
  
 ✔️[restock-oretank-375-1]
  
-🔲[Size3To2Adapter_v2]
+✔️[Size3To2Adapter_v2]
  
-🔲[Size4_EngineAdapter_01]
+✔️[Size4_EngineAdapter_01]
  
-🔲[Size3LargeTank]
+✔️[Size3LargeTank]
  
-🔲[restock-fuel-tank-375-4]
+✔️[restock-fuel-tank-375-4]
  
-🔲[restock-nosecone-375-1]
+✔️[restock-nosecone-375-1]
  
-🔲[Size3SmallTank]
+✔️[Size3SmallTank]
  
-🔲[Size3MediumTank]
+✔️[Size3MediumTank]
  
 ✔️[restock-fueltank-sphere-375-1]
  
-🔲[Size3_Size4_Adapter_01]
+✔️[Size3_Size4_Adapter_01]
  
 ✔️[Size4_Tank_02]
  
@@ -274,9 +274,9 @@ ________________________________________________________________________________
 
 </details>
 <details>
-<summary>▌ E N G I N E ▐</summary>
+<summary>✔️▌ E N G I N E ▐</summary>
 
-### 35/48
+### 48/48
 
 ✔️[smallRadialEngine_v2]
  
@@ -302,13 +302,13 @@ ________________________________________________________________________________
  
 ✅[turboFanEngine]
  
-🔲[LiquidEngineKE-1]
+✔️[LiquidEngineKE-1]
  
-🔲[Size3AdvancedEngine]
+✔️[Size3AdvancedEngine]
  
-🔲[restock-engine-boar]
+✔️[restock-engine-boar]
  
-🔲[restock-engine-375-corgi]
+✔️[restock-engine-375-corgi]
  
 ✔️[Size2LFB_v2]
  
@@ -332,7 +332,7 @@ ________________________________________________________________________________
  
 ✔️[LiquidEngineLV-T91]
  
-🔲[LiquidEngineLV-TX87]
+✔️[LiquidEngineLV-TX87]
  
 ✔️[restock-engine-torch]
  
@@ -340,11 +340,11 @@ ________________________________________________________________________________
  
 ✔️[omsEngine]
  
-🔲[LiquidEngineRE-I2]
+✔️[LiquidEngineRE-I2]
  
-🔲[engineLargeSkipper_v2]
+✔️[engineLargeSkipper_v2]
  
-🔲[LiquidEngineRE-J10]
+✔️[LiquidEngineRE-J10]
  
 ✔️[liquidEngine2-2_v2]
  
@@ -358,21 +358,21 @@ ________________________________________________________________________________
  
 ✔️[LiquidEngineRV-1]
  
-🔲[MassiveBooster]
+✔️[MassiveBooster]
  
-🔲[Thoroughbred]
+✔️[Thoroughbred]
  
-🔲[Clydesdale]
+✔️[Clydesdale]
  
 ✔️[SSME]
  
-🔲[Size3EngineCluster]
+✔️[Size3EngineCluster]
  
 ✔️[sepMotor1]
  
 ✔️[toroidalAerospike]
  
-🔲[Pollux]
+✔️[Pollux]
  
 
 </details>
@@ -410,9 +410,9 @@ ________________________________________________________________________________
 
 </details>
 <details>
-<summary>▌ S T R U C T U R A L ▐</summary>
+<summary>✔️▌ S T R U C T U R A L ▐</summary>
 
-### 56/60
+### 60/60
 
 ✔️[restock-node-625-1]
  
@@ -442,9 +442,9 @@ ________________________________________________________________________________
  
 ✅[lGripStrip]
  
-🔲[restock-adapter-hollow-25-375-1]
+✔️[restock-adapter-hollow-25-375-1]
  
-🔲[restock-adapter-skeletal-25-375-1]
+✔️[restock-adapter-skeletal-25-375-1]
  
 ✔️[structuralPanel1]
  
@@ -472,9 +472,9 @@ ________________________________________________________________________________
  
 ✔️[strutOcto]
  
-🔲[largeAdapter]
+✔️[largeAdapter]
  
-🔲[largeAdapter2]
+✔️[largeAdapter2]
  
 ✔️[stationHub]
  
@@ -865,39 +865,39 @@ ________________________________________________________________________________
 
 </details>
 <details>
-<summary>▌ G R O U N D ▐</summary>
+<summary>✔️▌ G R O U N D ▐</summary>
 
-### 0/15
+### 15/15
 
-🔲[miniLandingLeg]
+✔️[miniLandingLeg]
  
-🔲[landingLeg1]
+✔️[landingLeg1]
  
-🔲[landingLeg1-2]
+✔️[landingLeg1-2]
  
-🔲[GearFixed]
+✔️[GearFixed]
  
-🔲[GearFree]
+✔️[GearFree]
  
-🔲[SmallGearBay]
+✔️[SmallGearBay]
  
-🔲[GearSmall]
+✔️[GearSmall]
  
-🔲[GearMedium]
+✔️[GearMedium]
  
-🔲[GearLarge]
+✔️[GearLarge]
  
-🔲[roverWheelM1-F]
+✔️[roverWheelM1-F]
  
-🔲[roverWheel1]
+✔️[roverWheel1]
  
-🔲[roverWheel2]
+✔️[roverWheel2]
  
-🔲[restock-wheel-1-T]
+✔️[restock-wheel-1-T]
  
-🔲[roverWheel3]
+✔️[roverWheel3]
  
-🔲[wheelMed]
+✔️[wheelMed]
  
 
 </details>
