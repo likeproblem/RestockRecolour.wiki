@@ -2,18 +2,8 @@
 * ? ? ?
 
 # **UncleMateo**
-**_IT IS ALL DONE BERATNAS‼_**
 
-
-**SORRY IT TOOK SO LONG..**
-
-**NOW I AM DOING A PART AUDIT WITH RESTOCK RECOLOUR ALONE**
-
-**THEN ANOTHER AUDIT WITH STOCK, MAKING HISTORY, AND BREAKING GROUND T.U.R.D.s **
-
-**ONCE I MAKE SURE (IN THE LATTER CASE) THAT THERE IS 100% PART COVERAGE, I'LL PUT IT ALL TOGETHER TO BE RELEASED**
-
-**SHOULD BE ABLE TO HAVE IT ALL TOGETHER BY FRIDAY**
+Part check complete.  We have actually got all the parts recolorable, though we are far from perfect and polihed.  Putting in a quick fix to a few parts before publishing.  This particular message will be short-lived.  I'll be updating it soon, once I've got the update pushed and I've published the 1.0 version.
 
 # **EmberSkyMedia**
 * ? ? ?
